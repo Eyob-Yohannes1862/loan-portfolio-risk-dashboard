@@ -1,0 +1,2601 @@
+customer_id,age,age_band,region,employment_status,monthly_income_usd,credit_score,customer_tenure_months,acquisition_channel,service_tickets_12m
+C00001,35,30-39,Oromia,Unemployed,118.7,723,3,Branch,0
+C00002,42,40-49,Amhara,Self-Employed,2629.96,743,7,Mobile,1
+C00003,33,30-39,Oromia,Salaried,593.92,582,23,Branch,1
+C00004,28,21-29,Oromia,Self-Employed,1113.57,645,66,Branch,0
+C00005,25,21-29,Oromia,Salaried,1039.49,763,35,Branch,2
+C00006,54,50+,Amhara,Salaried,228.29,801,7,Branch,2
+C00007,44,40-49,Addis Ababa,Salaried,1579.87,695,92,Branch,2
+C00008,40,40-49,Amhara,Salaried,1214.53,677,3,Mobile,0
+C00009,47,40-49,Oromia,Salaried,1571.84,704,11,Branch,2
+C00010,44,40-49,Amhara,Self-Employed,394.06,596,33,Web,2
+C00011,49,40-49,Addis Ababa,Self-Employed,2324.98,820,66,Mobile,0
+C00012,58,50+,Amhara,Salaried,2350.45,736,25,Branch,2
+C00013,36,30-39,Amhara,Contract,533.66,631,6,Mobile,0
+C00014,26,21-29,Sidama,Self-Employed,1188.56,671,47,Branch,1
+C00015,48,40-49,Amhara,Self-Employed,486.98,581,38,Web,0
+C00016,42,40-49,Oromia,Salaried,745.43,652,71,Mobile,0
+C00017,50,50+,Amhara,Salaried,477.4,688,15,Mobile,2
+C00018,28,21-29,Sidama,Unemployed,679.9,638,2,Mobile,2
+C00019,34,30-39,Addis Ababa,Salaried,818.32,734,48,Branch,4
+C00020,28,21-29,Sidama,Contract,1253.61,736,28,Branch,4
+C00021,43,40-49,Addis Ababa,Contract,1658.21,636,27,Mobile,0
+C00022,40,40-49,Oromia,Unemployed,348.42,820,56,Mobile,2
+C00023,34,30-39,Amhara,Salaried,1055.83,654,21,Branch,1
+C00024,29,21-29,Addis Ababa,Contract,766.36,727,40,Branch,0
+C00025,21,21-29,Amhara,Salaried,1741.21,820,19,Branch,1
+C00026,21,21-29,Oromia,Self-Employed,1514.19,604,90,Mobile,1
+C00027,31,30-39,Sidama,Self-Employed,525.39,643,44,Branch,0
+C00028,37,30-39,Amhara,Salaried,673.68,741,6,Web,2
+C00029,46,40-49,Amhara,Self-Employed,333.99,718,58,Branch,1
+C00030,21,21-29,Dire Dawa,Self-Employed,469.15,526,38,Mobile,3
+C00031,29,21-29,Addis Ababa,Salaried,377.26,637,26,Web,1
+C00032,48,40-49,Amhara,Self-Employed,523.41,595,91,Mobile,0
+C00033,42,40-49,Amhara,Salaried,2367.44,763,36,Mobile,3
+C00034,64,50+,Sidama,Salaried,1041.24,529,5,Agent,2
+C00035,35,30-39,Addis Ababa,Contract,2343.36,700,23,Mobile,2
+C00036,58,50+,Dire Dawa,Contract,778.93,699,6,Mobile,2
+C00037,30,30-39,Addis Ababa,Self-Employed,571.68,655,62,Branch,1
+C00038,36,30-39,Amhara,Salaried,608.71,617,12,Mobile,3
+C00039,35,30-39,Addis Ababa,Self-Employed,772.03,670,70,Web,1
+C00040,26,21-29,Amhara,Salaried,452.95,503,12,Mobile,1
+C00041,41,40-49,Oromia,Self-Employed,930.7,636,3,Agent,1
+C00042,38,30-39,Dire Dawa,Salaried,874.74,681,80,Branch,2
+C00043,27,21-29,Oromia,Self-Employed,561.27,801,70,Agent,1
+C00044,41,40-49,Amhara,Contract,1829.81,696,35,Mobile,1
+C00045,59,50+,Addis Ababa,Salaried,1308.01,484,95,Mobile,0
+C00046,23,21-29,Addis Ababa,Unemployed,100.36,597,20,Agent,1
+C00047,32,30-39,Addis Ababa,Self-Employed,931.86,577,76,Branch,4
+C00048,21,21-29,Oromia,Salaried,447.14,622,81,Branch,1
+C00049,21,21-29,Amhara,Contract,626.32,566,29,Branch,1
+C00050,21,21-29,Sidama,Self-Employed,1253.37,729,88,Agent,1
+C00051,35,30-39,Addis Ababa,Self-Employed,688.7,631,26,Mobile,0
+C00052,33,30-39,Amhara,Salaried,629.0,612,30,Branch,1
+C00053,21,21-29,Amhara,Unemployed,282.74,561,66,Branch,1
+C00054,33,30-39,Sidama,Contract,262.12,639,38,Mobile,2
+C00055,47,40-49,Oromia,Self-Employed,391.33,556,11,Mobile,2
+C00056,33,30-39,Addis Ababa,Self-Employed,924.77,529,24,Web,1
+C00057,59,50+,Oromia,Salaried,791.75,644,96,Web,1
+C00058,34,30-39,Addis Ababa,Contract,654.34,752,7,Branch,1
+C00059,29,21-29,Addis Ababa,Contract,474.93,584,32,Web,1
+C00060,45,40-49,Dire Dawa,Salaried,614.51,584,53,Web,1
+C00061,21,21-29,Dire Dawa,Salaried,742.9,626,24,Branch,0
+C00062,24,21-29,Addis Ababa,Salaried,1492.94,681,51,Branch,2
+C00063,34,30-39,Dire Dawa,Self-Employed,1351.47,677,33,Branch,0
+C00064,21,21-29,Oromia,Salaried,495.15,820,42,Branch,0
+C00065,21,21-29,Addis Ababa,Salaried,427.8,679,40,Web,0
+C00066,28,21-29,Dire Dawa,Salaried,659.39,713,19,Web,1
+C00067,48,40-49,Addis Ababa,Self-Employed,798.93,644,77,Agent,2
+C00068,33,30-39,Dire Dawa,Contract,1197.05,739,5,Mobile,4
+C00069,44,40-49,Amhara,Salaried,659.02,534,73,Web,4
+C00070,27,21-29,Sidama,Salaried,757.71,543,34,Web,1
+C00071,41,40-49,Oromia,Salaried,1561.6,690,38,Branch,2
+C00072,29,21-29,Addis Ababa,Self-Employed,591.45,539,19,Mobile,0
+C00073,44,40-49,Dire Dawa,Salaried,1004.46,586,30,Branch,1
+C00074,51,50+,Addis Ababa,Salaried,3134.67,746,77,Mobile,1
+C00075,45,40-49,Amhara,Salaried,2468.45,690,95,Web,0
+C00076,43,40-49,Sidama,Contract,2331.67,660,25,Web,0
+C00077,44,40-49,Amhara,Self-Employed,642.57,634,46,Mobile,1
+C00078,59,50+,Amhara,Self-Employed,952.26,641,41,Mobile,1
+C00079,29,21-29,Addis Ababa,Contract,489.9,665,94,Branch,1
+C00080,57,50+,Amhara,Salaried,644.77,642,95,Branch,1
+C00081,24,21-29,Oromia,Salaried,3700.59,713,78,Agent,3
+C00082,39,30-39,Oromia,Salaried,937.36,581,14,Branch,2
+C00083,21,21-29,Dire Dawa,Contract,582.01,587,78,Agent,2
+C00084,34,30-39,Amhara,Self-Employed,612.48,551,74,Branch,0
+C00085,35,30-39,Amhara,Contract,866.94,650,7,Mobile,0
+C00086,43,40-49,Oromia,Self-Employed,1539.35,696,57,Mobile,0
+C00087,40,40-49,Amhara,Self-Employed,2670.11,747,38,Mobile,0
+C00088,44,40-49,Oromia,Self-Employed,659.31,554,96,Mobile,1
+C00089,56,50+,Oromia,Self-Employed,389.96,647,95,Web,2
+C00090,28,21-29,Addis Ababa,Self-Employed,608.27,664,44,Web,1
+C00091,46,40-49,Addis Ababa,Salaried,1161.94,581,81,Branch,2
+C00092,49,40-49,Sidama,Self-Employed,302.45,689,17,Web,2
+C00093,44,40-49,Oromia,Self-Employed,806.28,660,87,Web,0
+C00094,36,30-39,Addis Ababa,Salaried,472.17,601,14,Mobile,3
+C00095,32,30-39,Addis Ababa,Self-Employed,824.37,609,42,Web,1
+C00096,32,30-39,Amhara,Self-Employed,798.59,530,32,Web,6
+C00097,29,21-29,Dire Dawa,Salaried,429.5,735,32,Mobile,1
+C00098,45,40-49,Amhara,Salaried,3011.93,697,88,Branch,0
+C00099,41,40-49,Oromia,Salaried,400.61,669,61,Web,0
+C00100,29,21-29,Addis Ababa,Salaried,3583.43,721,11,Mobile,3
+C00101,47,40-49,Addis Ababa,Salaried,1756.68,820,96,Mobile,1
+C00102,25,21-29,Addis Ababa,Salaried,646.44,665,39,Branch,1
+C00103,21,21-29,Addis Ababa,Self-Employed,1588.6,660,86,Branch,0
+C00104,37,30-39,Addis Ababa,Salaried,949.34,656,91,Web,0
+C00105,42,40-49,Addis Ababa,Self-Employed,621.25,699,54,Web,2
+C00106,45,40-49,Oromia,Self-Employed,611.75,675,60,Agent,1
+C00107,51,50+,Addis Ababa,Self-Employed,330.05,475,77,Mobile,0
+C00108,42,40-49,Dire Dawa,Unemployed,850.82,770,90,Agent,0
+C00109,45,40-49,Addis Ababa,Salaried,1229.32,629,44,Mobile,1
+C00110,30,30-39,Oromia,Salaried,1418.09,654,79,Mobile,2
+C00111,47,40-49,Addis Ababa,Salaried,336.61,515,26,Agent,1
+C00112,30,30-39,Addis Ababa,Unemployed,454.14,780,7,Web,1
+C00113,21,21-29,Sidama,Contract,1004.55,604,80,Mobile,2
+C00114,55,50+,Addis Ababa,Unemployed,631.83,520,63,Mobile,2
+C00115,42,40-49,Addis Ababa,Self-Employed,632.37,553,13,Agent,2
+C00116,34,30-39,Oromia,Self-Employed,618.65,568,36,Branch,0
+C00117,39,30-39,Oromia,Unemployed,141.83,565,11,Branch,1
+C00118,24,21-29,Oromia,Unemployed,279.7,576,23,Mobile,1
+C00119,31,30-39,Amhara,Self-Employed,489.66,667,95,Mobile,0
+C00120,31,30-39,Addis Ababa,Salaried,788.53,583,7,Mobile,1
+C00121,59,50+,Oromia,Salaried,1198.91,735,76,Agent,0
+C00122,36,30-39,Amhara,Self-Employed,696.91,671,27,Agent,1
+C00123,44,40-49,Amhara,Contract,3103.2,671,8,Branch,3
+C00124,33,30-39,Addis Ababa,Salaried,1811.2,640,50,Web,0
+C00125,50,50+,Addis Ababa,Self-Employed,519.53,639,76,Agent,1
+C00126,41,40-49,Addis Ababa,Salaried,744.01,678,36,Mobile,1
+C00127,43,40-49,Addis Ababa,Salaried,638.25,667,30,Mobile,2
+C00128,37,30-39,Addis Ababa,Unemployed,421.76,570,48,Branch,3
+C00129,40,40-49,Addis Ababa,Unemployed,259.34,565,72,Web,1
+C00130,47,40-49,Sidama,Salaried,2262.1,744,25,Branch,1
+C00131,41,40-49,Amhara,Salaried,902.22,589,38,Mobile,0
+C00132,67,50+,Addis Ababa,Salaried,368.5,647,52,Mobile,2
+C00133,26,21-29,Amhara,Salaried,399.8,543,22,Mobile,1
+C00134,22,21-29,Sidama,Self-Employed,857.63,573,51,Mobile,1
+C00135,58,50+,Amhara,Salaried,847.77,736,77,Branch,1
+C00136,38,30-39,Amhara,Contract,697.35,576,10,Web,0
+C00137,32,30-39,Oromia,Self-Employed,705.37,567,76,Agent,0
+C00138,37,30-39,Addis Ababa,Salaried,714.58,622,5,Web,1
+C00139,47,40-49,Oromia,Salaried,343.31,604,95,Agent,1
+C00140,45,40-49,Dire Dawa,Salaried,2575.76,744,30,Mobile,1
+C00141,38,30-39,Oromia,Salaried,205.71,728,17,Agent,3
+C00142,35,30-39,Amhara,Salaried,1295.49,545,67,Mobile,1
+C00143,21,21-29,Addis Ababa,Contract,846.11,589,48,Mobile,0
+C00144,28,21-29,Addis Ababa,Salaried,1303.02,670,32,Mobile,1
+C00145,21,21-29,Addis Ababa,Contract,708.47,633,32,Web,1
+C00146,41,40-49,Addis Ababa,Salaried,1002.2,599,41,Web,2
+C00147,34,30-39,Amhara,Unemployed,706.46,645,93,Branch,1
+C00148,35,30-39,Addis Ababa,Self-Employed,1114.94,730,54,Agent,3
+C00149,21,21-29,Addis Ababa,Self-Employed,320.6,671,83,Web,0
+C00150,47,40-49,Oromia,Salaried,638.67,559,59,Agent,1
+C00151,48,40-49,Addis Ababa,Unemployed,363.71,578,26,Web,2
+C00152,42,40-49,Oromia,Salaried,444.02,671,47,Branch,1
+C00153,36,30-39,Amhara,Salaried,962.61,680,22,Agent,1
+C00154,37,30-39,Addis Ababa,Contract,1654.53,764,40,Branch,1
+C00155,42,40-49,Dire Dawa,Self-Employed,461.56,716,83,Mobile,1
+C00156,34,30-39,Addis Ababa,Salaried,615.73,606,86,Branch,1
+C00157,32,30-39,Amhara,Salaried,1016.13,528,2,Branch,0
+C00158,43,40-49,Amhara,Contract,1163.65,638,63,Mobile,0
+C00159,44,40-49,Addis Ababa,Self-Employed,697.38,697,85,Agent,1
+C00160,38,30-39,Sidama,Contract,276.88,451,58,Branch,0
+C00161,21,21-29,Addis Ababa,Contract,753.61,593,74,Branch,2
+C00162,22,21-29,Sidama,Salaried,800.9,589,23,Agent,2
+C00163,28,21-29,Addis Ababa,Contract,1666.64,690,12,Agent,1
+C00164,37,30-39,Sidama,Self-Employed,841.27,658,62,Mobile,1
+C00165,36,30-39,Oromia,Salaried,811.5,547,22,Web,0
+C00166,32,30-39,Oromia,Unemployed,408.3,681,29,Mobile,2
+C00167,36,30-39,Addis Ababa,Self-Employed,628.95,745,54,Agent,1
+C00168,41,40-49,Addis Ababa,Salaried,1150.21,681,93,Mobile,2
+C00169,40,40-49,Addis Ababa,Salaried,1647.32,624,68,Branch,1
+C00170,43,40-49,Oromia,Salaried,607.0,749,31,Mobile,1
+C00171,36,30-39,Addis Ababa,Contract,609.66,719,50,Branch,3
+C00172,29,21-29,Amhara,Salaried,1580.39,643,66,Branch,3
+C00173,27,21-29,Oromia,Self-Employed,1050.96,646,95,Agent,1
+C00174,34,30-39,Oromia,Self-Employed,736.42,609,37,Branch,0
+C00175,39,30-39,Addis Ababa,Salaried,1423.02,698,71,Agent,1
+C00176,30,30-39,Addis Ababa,Salaried,1125.33,766,37,Branch,1
+C00177,53,50+,Addis Ababa,Self-Employed,2211.46,799,75,Mobile,0
+C00178,36,30-39,Sidama,Self-Employed,2501.06,687,36,Mobile,2
+C00179,45,40-49,Dire Dawa,Salaried,650.81,763,86,Branch,0
+C00180,22,21-29,Oromia,Self-Employed,880.54,700,76,Mobile,2
+C00181,31,30-39,Oromia,Unemployed,162.17,653,23,Agent,4
+C00182,29,21-29,Addis Ababa,Salaried,1519.24,653,73,Mobile,1
+C00183,40,40-49,Dire Dawa,Self-Employed,976.95,590,36,Branch,3
+C00184,21,21-29,Dire Dawa,Self-Employed,2503.48,715,15,Web,1
+C00185,43,40-49,Oromia,Salaried,462.01,636,50,Web,0
+C00186,51,50+,Sidama,Contract,331.91,759,66,Mobile,5
+C00187,41,40-49,Oromia,Contract,2450.82,644,75,Mobile,4
+C00188,44,40-49,Addis Ababa,Salaried,838.04,723,81,Web,1
+C00189,37,30-39,Amhara,Salaried,1246.58,740,93,Branch,0
+C00190,31,30-39,Dire Dawa,Salaried,1411.77,601,29,Mobile,1
+C00191,41,40-49,Addis Ababa,Unemployed,704.54,776,91,Web,2
+C00192,25,21-29,Amhara,Salaried,736.57,655,21,Branch,1
+C00193,64,50+,Oromia,Salaried,646.54,567,79,Branch,1
+C00194,21,21-29,Oromia,Salaried,842.83,680,34,Branch,0
+C00195,26,21-29,Addis Ababa,Self-Employed,561.19,544,90,Web,1
+C00196,35,30-39,Oromia,Salaried,938.07,671,16,Web,1
+C00197,41,40-49,Addis Ababa,Contract,1334.92,487,81,Agent,2
+C00198,37,30-39,Sidama,Contract,428.08,686,10,Branch,1
+C00199,55,50+,Amhara,Salaried,667.47,655,6,Agent,2
+C00200,31,30-39,Addis Ababa,Contract,708.63,706,27,Branch,0
+C00201,47,40-49,Oromia,Salaried,2716.17,744,12,Branch,0
+C00202,36,30-39,Oromia,Self-Employed,824.85,714,55,Agent,2
+C00203,37,30-39,Oromia,Salaried,870.38,623,68,Branch,1
+C00204,48,40-49,Oromia,Self-Employed,828.98,698,4,Agent,2
+C00205,41,40-49,Sidama,Salaried,480.19,604,25,Agent,0
+C00206,32,30-39,Sidama,Salaried,5495.15,673,21,Mobile,0
+C00207,48,40-49,Sidama,Salaried,402.92,582,52,Mobile,3
+C00208,55,50+,Sidama,Contract,410.75,552,3,Agent,2
+C00209,56,50+,Addis Ababa,Contract,346.29,786,39,Mobile,1
+C00210,39,30-39,Amhara,Salaried,382.54,607,71,Branch,0
+C00211,40,40-49,Oromia,Salaried,698.41,581,22,Branch,2
+C00212,32,30-39,Oromia,Salaried,1506.08,601,56,Web,1
+C00213,21,21-29,Amhara,Self-Employed,576.27,667,79,Mobile,3
+C00214,34,30-39,Sidama,Self-Employed,1636.1,665,74,Web,1
+C00215,45,40-49,Addis Ababa,Salaried,789.43,696,44,Agent,0
+C00216,31,30-39,Amhara,Salaried,893.11,543,8,Mobile,2
+C00217,32,30-39,Addis Ababa,Contract,1470.93,646,22,Web,2
+C00218,33,30-39,Dire Dawa,Salaried,1241.43,543,8,Agent,1
+C00219,45,40-49,Addis Ababa,Self-Employed,917.94,620,75,Web,2
+C00220,39,30-39,Addis Ababa,Contract,494.63,635,64,Web,1
+C00221,53,50+,Amhara,Self-Employed,576.15,641,62,Mobile,2
+C00222,30,30-39,Oromia,Salaried,582.58,728,87,Mobile,1
+C00223,23,21-29,Addis Ababa,Contract,1244.58,594,63,Branch,3
+C00224,29,21-29,Dire Dawa,Salaried,929.82,701,77,Agent,1
+C00225,50,50+,Addis Ababa,Salaried,4335.56,583,24,Mobile,4
+C00226,51,50+,Oromia,Salaried,2309.42,520,9,Mobile,0
+C00227,43,40-49,Oromia,Self-Employed,1477.07,751,33,Agent,1
+C00228,21,21-29,Sidama,Self-Employed,1985.45,686,85,Branch,4
+C00229,47,40-49,Dire Dawa,Contract,834.06,679,54,Mobile,1
+C00230,21,21-29,Oromia,Salaried,398.27,720,42,Branch,2
+C00231,31,30-39,Amhara,Salaried,382.76,661,75,Mobile,1
+C00232,43,40-49,Amhara,Salaried,2102.75,750,10,Mobile,1
+C00233,30,30-39,Addis Ababa,Unemployed,314.78,615,79,Branch,5
+C00234,56,50+,Amhara,Salaried,1449.63,642,80,Branch,2
+C00235,32,30-39,Sidama,Salaried,1351.81,644,82,Mobile,0
+C00236,52,50+,Oromia,Self-Employed,180,732,64,Branch,1
+C00237,55,50+,Addis Ababa,Salaried,1590.12,492,38,Mobile,0
+C00238,43,40-49,Amhara,Salaried,685.87,734,47,Branch,1
+C00239,52,50+,Amhara,Salaried,971.24,633,11,Agent,0
+C00240,24,21-29,Amhara,Salaried,1057.35,526,64,Mobile,2
+C00241,26,21-29,Amhara,Self-Employed,1067.39,649,15,Web,1
+C00242,34,30-39,Oromia,Salaried,810.54,566,93,Mobile,2
+C00243,25,21-29,Addis Ababa,Self-Employed,621.01,526,70,Agent,2
+C00244,41,40-49,Addis Ababa,Salaried,796.72,668,69,Mobile,1
+C00245,32,30-39,Sidama,Self-Employed,1108.41,566,75,Branch,4
+C00246,45,40-49,Addis Ababa,Self-Employed,977.44,640,7,Agent,1
+C00247,45,40-49,Oromia,Salaried,621.84,738,4,Mobile,1
+C00248,37,30-39,Oromia,Salaried,2135.7,655,16,Agent,0
+C00249,37,30-39,Addis Ababa,Self-Employed,733.25,685,12,Mobile,2
+C00250,50,50+,Oromia,Unemployed,381.61,582,39,Mobile,4
+C00251,64,50+,Oromia,Salaried,933.77,729,40,Web,1
+C00252,27,21-29,Amhara,Self-Employed,1067.52,820,59,Mobile,1
+C00253,65,50+,Oromia,Salaried,1109.54,638,72,Branch,3
+C00254,40,40-49,Dire Dawa,Self-Employed,1030.2,515,24,Branch,1
+C00255,42,40-49,Addis Ababa,Self-Employed,406.73,561,47,Mobile,2
+C00256,29,21-29,Amhara,Contract,2076.87,591,75,Agent,1
+C00257,45,40-49,Amhara,Salaried,1285.21,745,22,Branch,1
+C00258,37,30-39,Amhara,Contract,578.25,627,94,Branch,1
+C00259,60,50+,Amhara,Salaried,807.9,671,55,Mobile,0
+C00260,50,50+,Oromia,Self-Employed,2987.21,677,33,Mobile,1
+C00261,30,30-39,Addis Ababa,Unemployed,487.22,633,9,Branch,2
+C00262,41,40-49,Oromia,Contract,1024.82,682,41,Branch,1
+C00263,21,21-29,Addis Ababa,Salaried,1610.89,690,48,Branch,2
+C00264,41,40-49,Oromia,Contract,381.07,673,71,Mobile,1
+C00265,22,21-29,Amhara,Salaried,180.15,644,85,Web,3
+C00266,41,40-49,Addis Ababa,Self-Employed,1973.52,630,47,Branch,1
+C00267,43,40-49,Oromia,Unemployed,241.17,540,33,Web,0
+C00268,21,21-29,Addis Ababa,Self-Employed,2640.46,651,83,Web,2
+C00269,45,40-49,Oromia,Contract,619.25,554,80,Mobile,0
+C00270,28,21-29,Sidama,Salaried,547.95,619,24,Mobile,2
+C00271,41,40-49,Amhara,Contract,2554.93,694,57,Mobile,2
+C00272,39,30-39,Amhara,Self-Employed,987.41,538,10,Branch,2
+C00273,31,30-39,Dire Dawa,Salaried,536.1,747,9,Branch,2
+C00274,23,21-29,Addis Ababa,Contract,1152.33,696,41,Mobile,0
+C00275,37,30-39,Sidama,Self-Employed,1194.76,698,28,Mobile,1
+C00276,21,21-29,Addis Ababa,Salaried,749.05,737,44,Branch,0
+C00277,35,30-39,Dire Dawa,Contract,604.96,747,53,Branch,1
+C00278,61,50+,Addis Ababa,Contract,665.38,583,8,Agent,0
+C00279,30,30-39,Dire Dawa,Contract,1934.64,678,62,Mobile,1
+C00280,27,21-29,Dire Dawa,Salaried,778.77,550,32,Web,1
+C00281,54,50+,Addis Ababa,Salaried,1179.88,605,6,Mobile,0
+C00282,42,40-49,Oromia,Salaried,789.57,592,84,Agent,2
+C00283,24,21-29,Oromia,Salaried,506.47,748,41,Mobile,0
+C00284,21,21-29,Oromia,Self-Employed,734.61,781,88,Agent,1
+C00285,43,40-49,Oromia,Contract,1673.54,774,41,Mobile,1
+C00286,46,40-49,Dire Dawa,Salaried,723.9,622,34,Mobile,2
+C00287,42,40-49,Addis Ababa,Contract,443.33,765,13,Branch,1
+C00288,29,21-29,Dire Dawa,Contract,760.1,701,42,Agent,2
+C00289,27,21-29,Amhara,Self-Employed,604.96,586,81,Agent,2
+C00290,64,50+,Oromia,Salaried,1074.15,659,37,Branch,0
+C00291,28,21-29,Dire Dawa,Self-Employed,1195.79,694,37,Web,1
+C00292,21,21-29,Sidama,Salaried,664.13,692,41,Mobile,1
+C00293,45,40-49,Addis Ababa,Salaried,353.02,769,62,Mobile,1
+C00294,21,21-29,Amhara,Self-Employed,444.65,517,25,Web,1
+C00295,21,21-29,Amhara,Self-Employed,663.77,705,77,Mobile,0
+C00296,27,21-29,Addis Ababa,Self-Employed,1172.76,671,21,Branch,1
+C00297,26,21-29,Sidama,Salaried,1008.76,630,84,Mobile,2
+C00298,24,21-29,Addis Ababa,Salaried,576.91,747,90,Branch,2
+C00299,40,40-49,Oromia,Self-Employed,931.4,572,18,Web,0
+C00300,37,30-39,Dire Dawa,Self-Employed,701.57,548,73,Branch,1
+C00301,46,40-49,Sidama,Salaried,1117.72,604,11,Mobile,2
+C00302,21,21-29,Addis Ababa,Salaried,359.44,771,79,Web,3
+C00303,25,21-29,Amhara,Contract,705.92,648,88,Branch,1
+C00304,21,21-29,Addis Ababa,Salaried,414.63,533,59,Branch,1
+C00305,39,30-39,Oromia,Salaried,931.2,577,96,Mobile,2
+C00306,28,21-29,Oromia,Self-Employed,202.59,674,41,Mobile,0
+C00307,23,21-29,Sidama,Self-Employed,815.07,719,15,Branch,0
+C00308,36,30-39,Dire Dawa,Salaried,1358.3,648,6,Branch,1
+C00309,48,40-49,Dire Dawa,Salaried,633.7,569,52,Mobile,1
+C00310,29,21-29,Amhara,Unemployed,230.44,606,8,Branch,0
+C00311,21,21-29,Oromia,Salaried,506.41,647,95,Web,2
+C00312,38,30-39,Oromia,Contract,1155.12,686,94,Mobile,0
+C00313,50,50+,Oromia,Salaried,766.58,612,95,Agent,4
+C00314,32,30-39,Addis Ababa,Salaried,1557.67,694,50,Agent,0
+C00315,29,21-29,Addis Ababa,Salaried,687.75,727,6,Agent,2
+C00316,42,40-49,Oromia,Salaried,1100.82,779,46,Branch,3
+C00317,35,30-39,Sidama,Self-Employed,1625.41,651,96,Agent,0
+C00318,40,40-49,Amhara,Self-Employed,1069.43,682,9,Mobile,0
+C00319,21,21-29,Amhara,Self-Employed,654.74,658,80,Web,0
+C00320,37,30-39,Addis Ababa,Self-Employed,1166.84,702,5,Mobile,2
+C00321,40,40-49,Addis Ababa,Salaried,1184.03,588,71,Branch,1
+C00322,41,40-49,Amhara,Salaried,953.31,732,45,Branch,2
+C00323,29,21-29,Sidama,Self-Employed,1049.59,764,30,Agent,3
+C00324,21,21-29,Addis Ababa,Salaried,509.36,739,86,Agent,0
+C00325,36,30-39,Addis Ababa,Salaried,728.19,687,37,Web,1
+C00326,42,40-49,Oromia,Salaried,454.77,645,28,Agent,2
+C00327,42,40-49,Sidama,Self-Employed,771.81,609,36,Branch,2
+C00328,48,40-49,Addis Ababa,Unemployed,724.73,553,31,Mobile,4
+C00329,32,30-39,Oromia,Contract,299.81,820,94,Agent,2
+C00330,61,50+,Dire Dawa,Salaried,589.78,709,95,Mobile,4
+C00331,33,30-39,Dire Dawa,Self-Employed,1302.06,772,24,Agent,1
+C00332,59,50+,Amhara,Salaried,629.01,743,24,Branch,2
+C00333,32,30-39,Dire Dawa,Self-Employed,780.85,647,5,Branch,1
+C00334,32,30-39,Oromia,Salaried,984.79,687,55,Branch,1
+C00335,46,40-49,Amhara,Unemployed,488.29,605,77,Branch,0
+C00336,21,21-29,Sidama,Salaried,405.47,579,26,Agent,1
+C00337,35,30-39,Oromia,Self-Employed,1430.28,662,56,Agent,1
+C00338,34,30-39,Oromia,Self-Employed,660.26,723,36,Web,3
+C00339,36,30-39,Addis Ababa,Self-Employed,367.28,613,70,Branch,1
+C00340,45,40-49,Oromia,Salaried,837.09,716,44,Web,3
+C00341,21,21-29,Oromia,Salaried,1219.19,577,47,Branch,4
+C00342,45,40-49,Oromia,Contract,1368.8,775,40,Branch,0
+C00343,33,30-39,Addis Ababa,Self-Employed,513.3,612,34,Agent,0
+C00344,38,30-39,Oromia,Salaried,1120.66,647,39,Agent,1
+C00345,38,30-39,Amhara,Unemployed,327.64,667,25,Mobile,0
+C00346,40,40-49,Amhara,Contract,584.25,596,6,Agent,2
+C00347,51,50+,Oromia,Self-Employed,859.3,605,73,Mobile,0
+C00348,43,40-49,Amhara,Salaried,1665.91,780,52,Branch,1
+C00349,30,30-39,Oromia,Salaried,1216.01,541,81,Branch,0
+C00350,29,21-29,Addis Ababa,Contract,220.65,658,6,Branch,2
+C00351,57,50+,Addis Ababa,Salaried,1466.42,627,59,Branch,2
+C00352,44,40-49,Oromia,Unemployed,1272.15,603,68,Branch,2
+C00353,44,40-49,Addis Ababa,Self-Employed,809.82,610,72,Branch,0
+C00354,34,30-39,Oromia,Salaried,1232.33,660,42,Mobile,2
+C00355,25,21-29,Oromia,Self-Employed,729.95,700,62,Mobile,3
+C00356,53,50+,Oromia,Self-Employed,815.87,598,64,Agent,2
+C00357,21,21-29,Oromia,Salaried,1157.65,609,71,Branch,3
+C00358,44,40-49,Addis Ababa,Salaried,1645.38,629,10,Agent,0
+C00359,45,40-49,Addis Ababa,Contract,2378.41,623,13,Mobile,1
+C00360,21,21-29,Addis Ababa,Salaried,1157.55,718,25,Mobile,0
+C00361,29,21-29,Dire Dawa,Contract,526.72,622,85,Branch,1
+C00362,29,21-29,Oromia,Contract,461.39,594,45,Mobile,3
+C00363,39,30-39,Addis Ababa,Unemployed,179.09,653,10,Agent,0
+C00364,35,30-39,Amhara,Self-Employed,622.6,590,30,Web,1
+C00365,46,40-49,Oromia,Self-Employed,551.95,606,27,Branch,1
+C00366,22,21-29,Addis Ababa,Self-Employed,1328.38,777,26,Branch,0
+C00367,43,40-49,Amhara,Self-Employed,1030.56,681,25,Agent,0
+C00368,45,40-49,Oromia,Salaried,1206.67,479,48,Mobile,1
+C00369,31,30-39,Sidama,Salaried,235.93,748,79,Branch,3
+C00370,44,40-49,Addis Ababa,Salaried,802.0,538,73,Mobile,1
+C00371,21,21-29,Oromia,Salaried,1557.91,609,24,Mobile,2
+C00372,37,30-39,Dire Dawa,Salaried,334.2,606,3,Branch,0
+C00373,27,21-29,Amhara,Salaried,927.84,761,77,Web,0
+C00374,26,21-29,Addis Ababa,Self-Employed,493.93,627,59,Agent,2
+C00375,36,30-39,Addis Ababa,Salaried,803.59,625,17,Branch,0
+C00376,26,21-29,Oromia,Salaried,1133.19,637,45,Agent,2
+C00377,24,21-29,Amhara,Contract,578.95,612,30,Agent,0
+C00378,42,40-49,Addis Ababa,Contract,2805.7,751,44,Branch,2
+C00379,42,40-49,Amhara,Self-Employed,1507.66,634,80,Branch,0
+C00380,34,30-39,Addis Ababa,Self-Employed,1193.02,610,46,Mobile,3
+C00381,26,21-29,Amhara,Salaried,467.76,507,32,Agent,0
+C00382,36,30-39,Addis Ababa,Contract,918.09,666,84,Web,1
+C00383,41,40-49,Addis Ababa,Salaried,967.26,562,42,Mobile,1
+C00384,21,21-29,Addis Ababa,Contract,614.45,508,10,Agent,2
+C00385,29,21-29,Addis Ababa,Salaried,1513.7,602,93,Agent,1
+C00386,44,40-49,Addis Ababa,Salaried,961.94,623,60,Branch,0
+C00387,24,21-29,Addis Ababa,Contract,443.34,514,4,Mobile,1
+C00388,25,21-29,Amhara,Self-Employed,636.29,597,94,Mobile,2
+C00389,41,40-49,Addis Ababa,Unemployed,346.16,501,68,Agent,1
+C00390,44,40-49,Oromia,Salaried,558.75,705,2,Branch,1
+C00391,40,40-49,Oromia,Unemployed,198.43,553,72,Branch,1
+C00392,52,50+,Dire Dawa,Self-Employed,420.12,764,6,Mobile,1
+C00393,64,50+,Addis Ababa,Unemployed,223.62,763,85,Mobile,4
+C00394,36,30-39,Addis Ababa,Salaried,1671.48,635,79,Mobile,1
+C00395,25,21-29,Oromia,Self-Employed,976.67,589,19,Web,2
+C00396,21,21-29,Addis Ababa,Self-Employed,448.57,645,46,Branch,4
+C00397,35,30-39,Dire Dawa,Self-Employed,1332.3,661,75,Agent,0
+C00398,35,30-39,Oromia,Salaried,1823.47,656,63,Branch,3
+C00399,41,40-49,Amhara,Salaried,366.78,512,6,Branch,0
+C00400,48,40-49,Oromia,Salaried,726.88,749,47,Mobile,0
+C00401,29,21-29,Addis Ababa,Salaried,673.47,708,81,Branch,3
+C00402,28,21-29,Dire Dawa,Unemployed,308.78,664,89,Branch,0
+C00403,21,21-29,Oromia,Self-Employed,1121.26,681,34,Mobile,2
+C00404,41,40-49,Addis Ababa,Contract,1207.43,648,94,Agent,1
+C00405,39,30-39,Addis Ababa,Self-Employed,326.17,708,90,Mobile,3
+C00406,47,40-49,Addis Ababa,Unemployed,371.49,611,14,Mobile,0
+C00407,51,50+,Amhara,Contract,1593.9,563,50,Mobile,1
+C00408,37,30-39,Amhara,Salaried,1742.27,770,73,Mobile,1
+C00409,21,21-29,Addis Ababa,Self-Employed,1009.51,786,29,Branch,0
+C00410,53,50+,Addis Ababa,Self-Employed,1090.4,782,31,Branch,0
+C00411,49,40-49,Oromia,Self-Employed,2104.54,679,60,Mobile,0
+C00412,46,40-49,Oromia,Contract,507.88,619,64,Mobile,1
+C00413,30,30-39,Oromia,Unemployed,223.45,561,19,Mobile,1
+C00414,30,30-39,Addis Ababa,Unemployed,367.41,646,3,Mobile,0
+C00415,33,30-39,Addis Ababa,Salaried,380.32,651,84,Mobile,4
+C00416,38,30-39,Oromia,Self-Employed,1281.67,765,73,Branch,0
+C00417,46,40-49,Sidama,Salaried,1586.31,614,39,Web,1
+C00418,43,40-49,Oromia,Self-Employed,668.19,601,44,Branch,0
+C00419,22,21-29,Addis Ababa,Self-Employed,959.26,696,5,Branch,3
+C00420,46,40-49,Amhara,Salaried,899.54,698,18,Mobile,1
+C00421,23,21-29,Amhara,Contract,593.93,524,84,Branch,1
+C00422,35,30-39,Amhara,Salaried,1097.37,741,19,Branch,1
+C00423,39,30-39,Addis Ababa,Salaried,2296.28,689,27,Branch,1
+C00424,36,30-39,Addis Ababa,Unemployed,401.16,644,40,Agent,1
+C00425,32,30-39,Addis Ababa,Contract,1735.51,657,86,Web,1
+C00426,26,21-29,Amhara,Self-Employed,399.1,705,30,Branch,1
+C00427,45,40-49,Addis Ababa,Salaried,2465.55,734,40,Agent,0
+C00428,22,21-29,Oromia,Self-Employed,925.64,642,35,Web,4
+C00429,52,50+,Oromia,Salaried,609.87,646,57,Mobile,1
+C00430,32,30-39,Addis Ababa,Salaried,1471.14,712,83,Mobile,1
+C00431,41,40-49,Oromia,Contract,1177.98,713,93,Agent,0
+C00432,36,30-39,Addis Ababa,Salaried,577.55,716,15,Mobile,0
+C00433,49,40-49,Amhara,Unemployed,514.67,758,18,Mobile,1
+C00434,50,50+,Addis Ababa,Self-Employed,731.75,645,38,Branch,4
+C00435,40,40-49,Addis Ababa,Salaried,749.79,558,88,Branch,0
+C00436,48,40-49,Dire Dawa,Self-Employed,461.92,535,11,Branch,1
+C00437,47,40-49,Sidama,Salaried,700.21,681,72,Web,1
+C00438,40,40-49,Sidama,Salaried,2129.1,612,4,Web,0
+C00439,41,40-49,Oromia,Self-Employed,613.21,656,77,Branch,0
+C00440,30,30-39,Sidama,Self-Employed,1101.3,568,27,Branch,0
+C00441,37,30-39,Sidama,Contract,1087.42,726,59,Branch,2
+C00442,40,40-49,Amhara,Salaried,574.17,595,40,Branch,3
+C00443,48,40-49,Oromia,Salaried,784.62,623,2,Branch,0
+C00444,25,21-29,Addis Ababa,Contract,453.74,632,21,Mobile,2
+C00445,34,30-39,Oromia,Self-Employed,848.64,684,15,Web,3
+C00446,47,40-49,Addis Ababa,Unemployed,418.85,524,74,Branch,1
+C00447,46,40-49,Oromia,Salaried,2473.48,635,66,Mobile,1
+C00448,26,21-29,Addis Ababa,Salaried,1362.57,590,77,Mobile,2
+C00449,38,30-39,Sidama,Self-Employed,415.49,745,43,Mobile,1
+C00450,52,50+,Oromia,Contract,935.65,733,72,Branch,1
+C00451,40,40-49,Sidama,Salaried,782.7,589,38,Mobile,1
+C00452,41,40-49,Addis Ababa,Self-Employed,1111.58,680,88,Branch,2
+C00453,26,21-29,Sidama,Salaried,512.91,579,49,Web,2
+C00454,61,50+,Addis Ababa,Unemployed,461.22,509,71,Branch,1
+C00455,42,40-49,Amhara,Self-Employed,1967.56,564,13,Branch,0
+C00456,21,21-29,Oromia,Salaried,635.35,623,59,Branch,1
+C00457,38,30-39,Addis Ababa,Salaried,685.01,593,18,Branch,2
+C00458,37,30-39,Addis Ababa,Salaried,694.41,679,62,Web,1
+C00459,26,21-29,Addis Ababa,Self-Employed,1604.83,717,48,Branch,1
+C00460,31,30-39,Amhara,Contract,978.78,529,60,Branch,1
+C00461,35,30-39,Oromia,Salaried,369.29,608,79,Branch,1
+C00462,60,50+,Oromia,Salaried,2508.86,600,25,Branch,1
+C00463,21,21-29,Amhara,Self-Employed,905.14,743,71,Branch,1
+C00464,57,50+,Sidama,Salaried,910.5,593,23,Mobile,0
+C00465,40,40-49,Amhara,Salaried,544.39,603,10,Branch,0
+C00466,40,40-49,Oromia,Self-Employed,1288.84,671,41,Mobile,0
+C00467,31,30-39,Addis Ababa,Self-Employed,343.1,650,36,Mobile,1
+C00468,51,50+,Dire Dawa,Salaried,488.76,633,47,Branch,2
+C00469,33,30-39,Addis Ababa,Self-Employed,2056.98,615,92,Mobile,0
+C00470,34,30-39,Amhara,Self-Employed,688.51,641,32,Branch,1
+C00471,28,21-29,Addis Ababa,Salaried,2265.79,687,54,Mobile,0
+C00472,21,21-29,Amhara,Salaried,492.84,716,23,Branch,0
+C00473,25,21-29,Sidama,Contract,340.35,688,59,Branch,1
+C00474,50,50+,Addis Ababa,Contract,556.2,599,38,Branch,2
+C00475,21,21-29,Dire Dawa,Salaried,2702.7,702,7,Agent,1
+C00476,40,40-49,Sidama,Salaried,1039.64,666,42,Mobile,1
+C00477,52,50+,Addis Ababa,Unemployed,197.35,547,4,Mobile,0
+C00478,33,30-39,Addis Ababa,Salaried,858.76,743,12,Web,0
+C00479,27,21-29,Oromia,Salaried,503.43,621,71,Mobile,3
+C00480,52,50+,Addis Ababa,Salaried,360.23,591,4,Web,0
+C00481,52,50+,Addis Ababa,Unemployed,268.82,716,54,Branch,1
+C00482,48,40-49,Oromia,Salaried,873.07,642,12,Branch,1
+C00483,21,21-29,Dire Dawa,Self-Employed,749.75,687,28,Branch,2
+C00484,44,40-49,Addis Ababa,Salaried,299.98,600,42,Branch,1
+C00485,33,30-39,Oromia,Self-Employed,844.98,583,19,Branch,3
+C00486,22,21-29,Addis Ababa,Contract,977.27,650,50,Branch,0
+C00487,30,30-39,Addis Ababa,Contract,302.46,648,25,Mobile,4
+C00488,44,40-49,Dire Dawa,Unemployed,103.69,689,55,Web,0
+C00489,21,21-29,Amhara,Contract,640.9,805,55,Branch,1
+C00490,29,21-29,Amhara,Salaried,671.01,679,15,Mobile,1
+C00491,36,30-39,Oromia,Self-Employed,1378.6,599,32,Branch,1
+C00492,31,30-39,Addis Ababa,Contract,987.7,681,36,Branch,0
+C00493,37,30-39,Oromia,Salaried,1184.62,640,85,Mobile,1
+C00494,29,21-29,Oromia,Salaried,330.85,703,37,Mobile,2
+C00495,21,21-29,Addis Ababa,Self-Employed,1102.06,802,14,Mobile,2
+C00496,56,50+,Addis Ababa,Self-Employed,1326.46,730,42,Mobile,1
+C00497,41,40-49,Oromia,Self-Employed,1014.86,636,17,Mobile,1
+C00498,26,21-29,Addis Ababa,Self-Employed,246.72,595,68,Mobile,2
+C00499,35,30-39,Oromia,Salaried,446.34,670,31,Agent,0
+C00500,56,50+,Addis Ababa,Salaried,794.77,660,62,Branch,4
+C00501,41,40-49,Amhara,Self-Employed,480.42,778,66,Mobile,2
+C00502,45,40-49,Addis Ababa,Salaried,885.55,622,63,Branch,1
+C00503,44,40-49,Amhara,Self-Employed,490.89,576,7,Mobile,2
+C00504,26,21-29,Addis Ababa,Salaried,1099.85,666,88,Mobile,0
+C00505,46,40-49,Sidama,Self-Employed,615.68,615,74,Web,0
+C00506,28,21-29,Amhara,Salaried,645.53,707,6,Branch,2
+C00507,48,40-49,Amhara,Self-Employed,1278.66,724,31,Mobile,0
+C00508,21,21-29,Oromia,Self-Employed,1261.83,685,17,Agent,1
+C00509,43,40-49,Sidama,Contract,1039.19,764,79,Branch,2
+C00510,43,40-49,Dire Dawa,Self-Employed,1306.35,600,56,Mobile,0
+C00511,39,30-39,Oromia,Self-Employed,1864.84,769,44,Agent,0
+C00512,37,30-39,Oromia,Self-Employed,1047.47,641,56,Branch,0
+C00513,33,30-39,Addis Ababa,Contract,1243.94,715,38,Web,2
+C00514,34,30-39,Sidama,Self-Employed,1652.74,703,67,Web,0
+C00515,44,40-49,Oromia,Contract,1203.13,610,79,Branch,3
+C00516,37,30-39,Addis Ababa,Contract,645.5,650,73,Mobile,1
+C00517,67,50+,Addis Ababa,Salaried,312.54,716,90,Mobile,2
+C00518,43,40-49,Addis Ababa,Self-Employed,1916.91,600,73,Branch,2
+C00519,41,40-49,Amhara,Self-Employed,870.02,738,87,Web,1
+C00520,42,40-49,Amhara,Salaried,484.66,515,47,Mobile,1
+C00521,55,50+,Amhara,Salaried,1432.19,544,82,Mobile,1
+C00522,46,40-49,Oromia,Salaried,690.43,616,71,Branch,4
+C00523,43,40-49,Amhara,Contract,473.38,695,50,Agent,1
+C00524,31,30-39,Amhara,Self-Employed,1755.42,820,67,Agent,1
+C00525,50,50+,Addis Ababa,Salaried,893.15,597,54,Mobile,2
+C00526,21,21-29,Oromia,Self-Employed,754.22,712,35,Branch,1
+C00527,37,30-39,Oromia,Salaried,756.13,646,34,Mobile,2
+C00528,42,40-49,Oromia,Contract,1156.1,596,81,Agent,0
+C00529,26,21-29,Oromia,Self-Employed,1088.83,747,62,Branch,0
+C00530,38,30-39,Amhara,Salaried,891.05,712,92,Mobile,0
+C00531,54,50+,Amhara,Contract,1221.31,812,10,Branch,1
+C00532,21,21-29,Amhara,Salaried,477.84,593,72,Branch,0
+C00533,39,30-39,Sidama,Unemployed,291.53,649,91,Branch,1
+C00534,51,50+,Oromia,Self-Employed,543.36,652,78,Branch,3
+C00535,42,40-49,Addis Ababa,Salaried,854.81,683,3,Mobile,1
+C00536,52,50+,Sidama,Unemployed,193.71,684,13,Branch,1
+C00537,44,40-49,Addis Ababa,Salaried,392.02,633,53,Branch,0
+C00538,33,30-39,Addis Ababa,Unemployed,326.76,612,61,Branch,1
+C00539,41,40-49,Oromia,Contract,4224.75,711,43,Agent,0
+C00540,44,40-49,Addis Ababa,Salaried,1103.45,663,26,Agent,4
+C00541,28,21-29,Amhara,Salaried,1319.81,762,10,Agent,3
+C00542,40,40-49,Oromia,Self-Employed,1067.1,672,44,Mobile,3
+C00543,50,50+,Amhara,Self-Employed,908.91,575,16,Mobile,0
+C00544,22,21-29,Oromia,Salaried,1384.4,796,36,Branch,1
+C00545,44,40-49,Oromia,Self-Employed,673.51,653,68,Agent,1
+C00546,40,40-49,Addis Ababa,Contract,618.47,667,45,Web,1
+C00547,35,30-39,Sidama,Salaried,658.54,592,23,Mobile,0
+C00548,46,40-49,Oromia,Salaried,254.68,626,77,Agent,0
+C00549,39,30-39,Sidama,Salaried,588.49,665,27,Mobile,2
+C00550,32,30-39,Addis Ababa,Salaried,1412.87,523,25,Agent,2
+C00551,48,40-49,Oromia,Self-Employed,774.23,659,41,Agent,2
+C00552,53,50+,Amhara,Salaried,621.27,648,29,Branch,3
+C00553,37,30-39,Oromia,Unemployed,458.52,820,18,Branch,0
+C00554,43,40-49,Addis Ababa,Self-Employed,1225.74,664,76,Mobile,3
+C00555,34,30-39,Addis Ababa,Unemployed,102.33,737,23,Agent,2
+C00556,35,30-39,Dire Dawa,Contract,1503.3,663,35,Mobile,1
+C00557,51,50+,Addis Ababa,Salaried,505.16,597,77,Branch,2
+C00558,21,21-29,Oromia,Salaried,2332.04,572,41,Mobile,0
+C00559,41,40-49,Oromia,Salaried,1572.06,726,92,Mobile,0
+C00560,35,30-39,Amhara,Salaried,859.92,667,77,Agent,1
+C00561,43,40-49,Sidama,Salaried,2816.89,820,47,Agent,1
+C00562,54,50+,Addis Ababa,Self-Employed,1096.53,665,25,Branch,0
+C00563,49,40-49,Sidama,Salaried,343.52,602,23,Mobile,1
+C00564,44,40-49,Addis Ababa,Salaried,735.17,662,4,Mobile,2
+C00565,55,50+,Sidama,Salaried,1997.68,772,91,Branch,0
+C00566,40,40-49,Amhara,Salaried,450.37,700,15,Mobile,0
+C00567,38,30-39,Addis Ababa,Salaried,462.59,652,55,Mobile,2
+C00568,28,21-29,Amhara,Self-Employed,1216.74,647,86,Branch,2
+C00569,38,30-39,Amhara,Salaried,1600.95,634,42,Branch,2
+C00570,41,40-49,Addis Ababa,Salaried,644.85,681,52,Branch,0
+C00571,36,30-39,Amhara,Salaried,596.06,649,70,Mobile,1
+C00572,47,40-49,Oromia,Salaried,390.21,614,61,Branch,1
+C00573,52,50+,Oromia,Unemployed,304.06,583,92,Mobile,1
+C00574,39,30-39,Dire Dawa,Salaried,1090.88,656,62,Mobile,1
+C00575,34,30-39,Amhara,Self-Employed,1363.48,559,60,Agent,0
+C00576,21,21-29,Dire Dawa,Unemployed,398.12,612,82,Mobile,2
+C00577,33,30-39,Dire Dawa,Salaried,486.24,608,19,Branch,3
+C00578,36,30-39,Oromia,Salaried,1526.7,738,46,Web,1
+C00579,36,30-39,Dire Dawa,Contract,778.1,629,76,Branch,1
+C00580,26,21-29,Addis Ababa,Self-Employed,473.54,595,9,Agent,3
+C00581,54,50+,Amhara,Self-Employed,472.2,669,58,Agent,1
+C00582,36,30-39,Addis Ababa,Unemployed,345.37,613,56,Branch,0
+C00583,28,21-29,Addis Ababa,Salaried,478.86,722,42,Mobile,2
+C00584,39,30-39,Addis Ababa,Self-Employed,1082.66,520,65,Mobile,1
+C00585,43,40-49,Addis Ababa,Salaried,626.94,691,8,Mobile,0
+C00586,22,21-29,Sidama,Salaried,489.41,634,63,Mobile,0
+C00587,50,50+,Amhara,Contract,1030.89,710,46,Mobile,2
+C00588,44,40-49,Oromia,Contract,1074.56,700,51,Branch,2
+C00589,35,30-39,Amhara,Salaried,612.5,797,21,Branch,1
+C00590,57,50+,Amhara,Contract,455.84,632,57,Branch,2
+C00591,42,40-49,Addis Ababa,Contract,1977.45,638,68,Mobile,1
+C00592,36,30-39,Addis Ababa,Salaried,612.3,726,76,Web,1
+C00593,34,30-39,Dire Dawa,Salaried,366.12,698,25,Web,0
+C00594,57,50+,Oromia,Self-Employed,2343.76,685,85,Branch,0
+C00595,45,40-49,Oromia,Salaried,223.51,757,90,Mobile,2
+C00596,53,50+,Oromia,Salaried,968.76,623,57,Mobile,2
+C00597,50,50+,Amhara,Salaried,1118.17,569,18,Web,0
+C00598,33,30-39,Amhara,Contract,1241.28,671,35,Branch,1
+C00599,35,30-39,Addis Ababa,Salaried,670.99,654,75,Web,2
+C00600,37,30-39,Addis Ababa,Contract,1144.68,640,27,Web,0
+C00601,42,40-49,Oromia,Contract,452.77,678,28,Agent,1
+C00602,29,21-29,Addis Ababa,Self-Employed,876.67,523,8,Branch,1
+C00603,50,50+,Amhara,Contract,1673.02,678,5,Agent,0
+C00604,21,21-29,Addis Ababa,Self-Employed,742.72,672,64,Branch,1
+C00605,35,30-39,Oromia,Self-Employed,1805.11,675,12,Mobile,2
+C00606,46,40-49,Addis Ababa,Salaried,1412.11,733,64,Mobile,1
+C00607,40,40-49,Amhara,Salaried,1118.62,674,41,Branch,1
+C00608,52,50+,Oromia,Salaried,356.55,598,61,Agent,2
+C00609,41,40-49,Amhara,Salaried,724.32,612,34,Mobile,0
+C00610,30,30-39,Addis Ababa,Unemployed,438.71,747,89,Branch,4
+C00611,37,30-39,Addis Ababa,Self-Employed,709.14,732,29,Web,1
+C00612,28,21-29,Oromia,Salaried,628.36,519,42,Web,1
+C00613,25,21-29,Amhara,Salaried,411.98,705,67,Mobile,2
+C00614,21,21-29,Addis Ababa,Salaried,517.89,644,50,Agent,3
+C00615,31,30-39,Oromia,Unemployed,617.98,606,42,Branch,3
+C00616,41,40-49,Oromia,Salaried,669.47,605,7,Web,0
+C00617,36,30-39,Addis Ababa,Self-Employed,1283.38,718,83,Branch,1
+C00618,35,30-39,Dire Dawa,Salaried,1361.36,628,74,Agent,1
+C00619,26,21-29,Dire Dawa,Salaried,1350.67,807,3,Branch,0
+C00620,41,40-49,Addis Ababa,Salaried,652.74,597,59,Mobile,1
+C00621,30,30-39,Oromia,Contract,637.1,643,8,Web,3
+C00622,47,40-49,Sidama,Self-Employed,1192.64,680,33,Web,1
+C00623,40,40-49,Amhara,Contract,856.96,592,2,Agent,3
+C00624,38,30-39,Oromia,Contract,1335.82,649,6,Agent,1
+C00625,41,40-49,Addis Ababa,Contract,712.03,510,56,Branch,0
+C00626,34,30-39,Oromia,Self-Employed,332.68,606,64,Agent,1
+C00627,43,40-49,Addis Ababa,Unemployed,192.12,598,22,Agent,1
+C00628,41,40-49,Addis Ababa,Salaried,517.05,569,49,Branch,3
+C00629,47,40-49,Sidama,Contract,1058.03,702,5,Web,0
+C00630,26,21-29,Oromia,Self-Employed,1289.82,733,86,Mobile,1
+C00631,41,40-49,Sidama,Contract,980.45,423,8,Agent,2
+C00632,44,40-49,Oromia,Unemployed,89.69,672,70,Mobile,1
+C00633,49,40-49,Dire Dawa,Unemployed,528.03,628,58,Web,0
+C00634,51,50+,Addis Ababa,Salaried,322.34,595,72,Agent,1
+C00635,39,30-39,Oromia,Salaried,792.68,519,25,Mobile,5
+C00636,33,30-39,Oromia,Salaried,1370.89,653,39,Agent,1
+C00637,24,21-29,Addis Ababa,Self-Employed,382.42,679,10,Mobile,0
+C00638,39,30-39,Addis Ababa,Self-Employed,1295.52,784,7,Mobile,1
+C00639,32,30-39,Amhara,Salaried,578.76,600,29,Agent,0
+C00640,25,21-29,Addis Ababa,Salaried,400.47,544,30,Web,2
+C00641,39,30-39,Oromia,Self-Employed,792.13,695,92,Branch,3
+C00642,49,40-49,Oromia,Unemployed,457.59,547,27,Mobile,1
+C00643,21,21-29,Addis Ababa,Salaried,647.8,620,2,Branch,0
+C00644,21,21-29,Addis Ababa,Contract,448.32,597,2,Agent,1
+C00645,50,50+,Oromia,Salaried,1478.68,599,25,Branch,1
+C00646,31,30-39,Addis Ababa,Self-Employed,512.72,699,12,Web,3
+C00647,21,21-29,Oromia,Salaried,559.26,604,33,Agent,1
+C00648,51,50+,Addis Ababa,Self-Employed,984.46,613,66,Branch,1
+C00649,37,30-39,Sidama,Salaried,1163.9,626,71,Agent,0
+C00650,32,30-39,Addis Ababa,Salaried,733.3,600,85,Web,0
+C00651,40,40-49,Addis Ababa,Salaried,1287.15,680,60,Agent,0
+C00652,42,40-49,Oromia,Self-Employed,1157.59,667,13,Web,1
+C00653,50,50+,Addis Ababa,Self-Employed,461.53,634,70,Mobile,1
+C00654,45,40-49,Amhara,Contract,816.62,679,44,Web,0
+C00655,46,40-49,Oromia,Self-Employed,469.2,629,50,Mobile,1
+C00656,22,21-29,Oromia,Salaried,941.97,775,89,Mobile,1
+C00657,33,30-39,Oromia,Salaried,667.69,587,35,Web,2
+C00658,53,50+,Oromia,Salaried,1367.59,689,41,Web,0
+C00659,35,30-39,Dire Dawa,Self-Employed,957.73,760,88,Branch,1
+C00660,22,21-29,Addis Ababa,Contract,1064.93,599,89,Agent,5
+C00661,21,21-29,Oromia,Salaried,1489.57,666,89,Mobile,3
+C00662,39,30-39,Sidama,Salaried,806.15,725,4,Mobile,0
+C00663,47,40-49,Addis Ababa,Salaried,729.68,682,35,Web,0
+C00664,48,40-49,Dire Dawa,Contract,1950.37,739,63,Web,2
+C00665,26,21-29,Addis Ababa,Self-Employed,719.44,740,57,Mobile,1
+C00666,38,30-39,Addis Ababa,Unemployed,557.67,618,14,Web,1
+C00667,35,30-39,Amhara,Salaried,1218.16,681,91,Web,1
+C00668,46,40-49,Sidama,Salaried,1123.79,716,41,Mobile,0
+C00669,52,50+,Sidama,Salaried,817.31,666,85,Agent,3
+C00670,35,30-39,Sidama,Contract,817.76,689,75,Branch,0
+C00671,48,40-49,Oromia,Self-Employed,1152.47,567,56,Mobile,1
+C00672,38,30-39,Dire Dawa,Contract,861.77,689,42,Mobile,2
+C00673,27,21-29,Oromia,Contract,541.12,633,96,Web,2
+C00674,21,21-29,Amhara,Self-Employed,951.06,763,57,Agent,1
+C00675,37,30-39,Addis Ababa,Salaried,1114.27,634,41,Agent,1
+C00676,32,30-39,Dire Dawa,Unemployed,1103.22,609,83,Branch,1
+C00677,34,30-39,Oromia,Salaried,1078.09,641,34,Mobile,2
+C00678,39,30-39,Sidama,Contract,486.24,647,11,Mobile,5
+C00679,42,40-49,Oromia,Salaried,979.93,693,58,Branch,0
+C00680,21,21-29,Addis Ababa,Salaried,575.54,617,31,Branch,0
+C00681,38,30-39,Addis Ababa,Salaried,449.54,759,24,Branch,3
+C00682,36,30-39,Oromia,Self-Employed,480.04,689,37,Agent,2
+C00683,33,30-39,Amhara,Salaried,293.54,590,90,Agent,1
+C00684,52,50+,Addis Ababa,Salaried,934.79,717,4,Agent,4
+C00685,43,40-49,Addis Ababa,Salaried,496.77,679,75,Web,1
+C00686,45,40-49,Oromia,Contract,595.07,799,23,Branch,0
+C00687,55,50+,Oromia,Self-Employed,793.02,536,86,Branch,2
+C00688,36,30-39,Addis Ababa,Salaried,349.32,660,63,Agent,2
+C00689,31,30-39,Addis Ababa,Salaried,537.13,628,6,Web,0
+C00690,21,21-29,Oromia,Salaried,1589.8,618,6,Branch,0
+C00691,42,40-49,Amhara,Salaried,522.14,674,94,Branch,2
+C00692,39,30-39,Addis Ababa,Self-Employed,1153.74,643,32,Web,2
+C00693,27,21-29,Addis Ababa,Self-Employed,1497.19,613,50,Agent,2
+C00694,35,30-39,Sidama,Salaried,1143.47,697,13,Branch,1
+C00695,29,21-29,Addis Ababa,Salaried,440.76,516,69,Web,0
+C00696,51,50+,Addis Ababa,Salaried,425.36,717,58,Branch,0
+C00697,47,40-49,Oromia,Salaried,838.83,748,89,Branch,0
+C00698,45,40-49,Addis Ababa,Salaried,1360.59,738,79,Branch,1
+C00699,50,50+,Amhara,Salaried,1361.57,574,25,Web,0
+C00700,43,40-49,Sidama,Contract,550.91,570,2,Mobile,3
+C00701,28,21-29,Amhara,Contract,1234.94,715,18,Mobile,1
+C00702,40,40-49,Oromia,Self-Employed,637.61,530,28,Branch,1
+C00703,54,50+,Oromia,Self-Employed,2174.67,758,40,Branch,1
+C00704,57,50+,Addis Ababa,Self-Employed,504.05,776,75,Web,1
+C00705,39,30-39,Amhara,Salaried,990.86,590,70,Branch,2
+C00706,48,40-49,Addis Ababa,Salaried,883.61,626,26,Web,0
+C00707,31,30-39,Addis Ababa,Contract,1942.93,707,45,Agent,1
+C00708,48,40-49,Oromia,Salaried,413.83,616,26,Agent,2
+C00709,49,40-49,Addis Ababa,Salaried,821.75,767,92,Mobile,4
+C00710,38,30-39,Oromia,Contract,269.14,558,48,Mobile,1
+C00711,33,30-39,Dire Dawa,Self-Employed,1263.18,585,55,Branch,1
+C00712,36,30-39,Amhara,Self-Employed,365.6,663,96,Mobile,1
+C00713,37,30-39,Amhara,Salaried,383.66,600,30,Mobile,2
+C00714,21,21-29,Addis Ababa,Self-Employed,868.34,728,44,Web,0
+C00715,34,30-39,Amhara,Salaried,470.84,654,50,Branch,0
+C00716,35,30-39,Dire Dawa,Salaried,521.45,597,61,Agent,2
+C00717,50,50+,Dire Dawa,Self-Employed,217.53,757,77,Mobile,3
+C00718,53,50+,Sidama,Salaried,389.75,627,3,Branch,2
+C00719,37,30-39,Oromia,Salaried,1044.87,689,54,Mobile,1
+C00720,21,21-29,Addis Ababa,Unemployed,491.43,628,22,Web,0
+C00721,50,50+,Addis Ababa,Salaried,410.77,628,67,Mobile,2
+C00722,57,50+,Oromia,Self-Employed,280.55,545,54,Web,3
+C00723,21,21-29,Oromia,Salaried,415.17,728,11,Mobile,1
+C00724,38,30-39,Addis Ababa,Salaried,502.02,658,48,Agent,1
+C00725,40,40-49,Oromia,Unemployed,392.7,750,91,Branch,0
+C00726,31,30-39,Oromia,Self-Employed,748.87,620,72,Agent,0
+C00727,34,30-39,Addis Ababa,Salaried,707.34,650,92,Mobile,2
+C00728,37,30-39,Addis Ababa,Salaried,936.43,699,21,Agent,5
+C00729,52,50+,Oromia,Salaried,466.06,635,7,Agent,1
+C00730,40,40-49,Oromia,Self-Employed,1429.05,702,10,Mobile,2
+C00731,27,21-29,Amhara,Contract,1103.51,638,86,Agent,3
+C00732,47,40-49,Oromia,Contract,1204.13,661,30,Agent,1
+C00733,30,30-39,Oromia,Self-Employed,1218.43,767,52,Branch,0
+C00734,22,21-29,Oromia,Contract,867.02,604,14,Agent,0
+C00735,59,50+,Addis Ababa,Salaried,1314.64,573,59,Branch,0
+C00736,21,21-29,Addis Ababa,Salaried,915.61,677,96,Branch,1
+C00737,30,30-39,Addis Ababa,Unemployed,413.38,594,41,Branch,1
+C00738,34,30-39,Oromia,Self-Employed,1440.4,564,72,Mobile,0
+C00739,21,21-29,Oromia,Unemployed,201.15,586,93,Agent,0
+C00740,23,21-29,Addis Ababa,Self-Employed,1125.77,747,24,Branch,1
+C00741,49,40-49,Addis Ababa,Self-Employed,307.0,572,58,Agent,3
+C00742,49,40-49,Addis Ababa,Contract,387.03,636,64,Web,2
+C00743,32,30-39,Oromia,Salaried,831.79,791,8,Web,2
+C00744,22,21-29,Amhara,Self-Employed,841.12,598,64,Branch,2
+C00745,30,30-39,Oromia,Contract,663.97,602,13,Mobile,0
+C00746,22,21-29,Addis Ababa,Salaried,567.03,618,76,Agent,0
+C00747,21,21-29,Oromia,Self-Employed,1043.73,595,26,Branch,0
+C00748,50,50+,Addis Ababa,Unemployed,309.28,584,35,Mobile,2
+C00749,40,40-49,Oromia,Salaried,480.24,695,13,Branch,2
+C00750,30,30-39,Addis Ababa,Salaried,492.45,572,52,Mobile,3
+C00751,35,30-39,Amhara,Contract,1311.27,625,89,Branch,1
+C00752,49,40-49,Addis Ababa,Salaried,697.58,681,85,Agent,1
+C00753,35,30-39,Sidama,Salaried,1164.31,533,83,Mobile,2
+C00754,28,21-29,Amhara,Contract,659.72,780,91,Branch,0
+C00755,39,30-39,Amhara,Self-Employed,278.12,552,7,Mobile,1
+C00756,44,40-49,Sidama,Salaried,783.68,612,57,Agent,2
+C00757,44,40-49,Addis Ababa,Salaried,497.86,677,28,Branch,3
+C00758,34,30-39,Addis Ababa,Salaried,325.32,694,81,Branch,0
+C00759,41,40-49,Addis Ababa,Contract,828.9,598,64,Web,3
+C00760,29,21-29,Addis Ababa,Salaried,935.63,726,88,Web,1
+C00761,45,40-49,Sidama,Salaried,967.77,671,65,Agent,4
+C00762,28,21-29,Addis Ababa,Self-Employed,1112.11,673,74,Branch,0
+C00763,36,30-39,Oromia,Self-Employed,1585.0,523,8,Mobile,1
+C00764,53,50+,Oromia,Salaried,1075.12,691,63,Agent,0
+C00765,27,21-29,Addis Ababa,Self-Employed,732.83,652,18,Agent,1
+C00766,37,30-39,Addis Ababa,Self-Employed,903.46,687,48,Agent,3
+C00767,50,50+,Addis Ababa,Salaried,941.55,580,37,Web,1
+C00768,53,50+,Amhara,Salaried,584.46,695,69,Agent,1
+C00769,36,30-39,Addis Ababa,Salaried,215.78,637,82,Mobile,3
+C00770,58,50+,Oromia,Salaried,1305.71,662,32,Branch,1
+C00771,43,40-49,Addis Ababa,Salaried,772.04,608,32,Mobile,0
+C00772,31,30-39,Amhara,Self-Employed,901.48,642,69,Mobile,5
+C00773,34,30-39,Addis Ababa,Salaried,801.04,712,78,Agent,1
+C00774,35,30-39,Amhara,Salaried,772.67,663,83,Agent,1
+C00775,36,30-39,Addis Ababa,Contract,858.47,658,5,Agent,0
+C00776,44,40-49,Addis Ababa,Salaried,387.81,632,36,Agent,1
+C00777,22,21-29,Amhara,Self-Employed,926.97,569,22,Mobile,0
+C00778,48,40-49,Sidama,Salaried,220.77,595,26,Mobile,1
+C00779,46,40-49,Addis Ababa,Contract,978.94,597,29,Mobile,3
+C00780,39,30-39,Addis Ababa,Self-Employed,1084.71,693,68,Branch,1
+C00781,27,21-29,Dire Dawa,Salaried,720.76,587,30,Mobile,1
+C00782,42,40-49,Oromia,Self-Employed,2048.43,781,32,Branch,1
+C00783,41,40-49,Amhara,Salaried,854.25,581,27,Branch,3
+C00784,24,21-29,Addis Ababa,Self-Employed,280.61,708,48,Web,1
+C00785,43,40-49,Addis Ababa,Salaried,1571.23,578,28,Agent,0
+C00786,46,40-49,Addis Ababa,Salaried,657.45,665,65,Branch,1
+C00787,29,21-29,Addis Ababa,Self-Employed,1085.94,656,85,Mobile,0
+C00788,56,50+,Addis Ababa,Self-Employed,2079.44,769,20,Branch,3
+C00789,28,21-29,Amhara,Salaried,896.45,645,12,Branch,2
+C00790,38,30-39,Sidama,Salaried,482.76,645,23,Mobile,0
+C00791,40,40-49,Addis Ababa,Contract,672.98,666,83,Agent,0
+C00792,36,30-39,Addis Ababa,Self-Employed,850.93,638,11,Branch,1
+C00793,51,50+,Addis Ababa,Salaried,3007.05,591,83,Mobile,0
+C00794,41,40-49,Amhara,Contract,2853.91,603,57,Mobile,0
+C00795,46,40-49,Sidama,Salaried,266.43,678,79,Branch,1
+C00796,27,21-29,Addis Ababa,Salaried,970.56,617,58,Agent,1
+C00797,34,30-39,Oromia,Salaried,1519.6,774,63,Branch,3
+C00798,37,30-39,Addis Ababa,Salaried,458.74,716,43,Branch,3
+C00799,50,50+,Oromia,Self-Employed,1303.63,718,26,Branch,1
+C00800,34,30-39,Sidama,Contract,559.78,744,32,Branch,1
+C00801,59,50+,Amhara,Self-Employed,664.19,609,48,Branch,1
+C00802,39,30-39,Addis Ababa,Salaried,635.32,609,44,Branch,1
+C00803,53,50+,Sidama,Self-Employed,277.04,627,40,Branch,0
+C00804,32,30-39,Amhara,Salaried,994.88,694,92,Web,4
+C00805,52,50+,Addis Ababa,Salaried,552.78,563,18,Web,2
+C00806,30,30-39,Oromia,Contract,483.76,682,36,Branch,5
+C00807,42,40-49,Amhara,Salaried,916.68,628,63,Branch,4
+C00808,47,40-49,Amhara,Self-Employed,2300.7,712,39,Mobile,1
+C00809,37,30-39,Oromia,Contract,318.42,602,78,Branch,2
+C00810,39,30-39,Addis Ababa,Self-Employed,351.35,784,60,Agent,2
+C00811,30,30-39,Addis Ababa,Contract,1053.21,768,39,Branch,0
+C00812,36,30-39,Addis Ababa,Self-Employed,1063.36,693,6,Branch,3
+C00813,47,40-49,Amhara,Contract,1061.14,670,36,Web,2
+C00814,43,40-49,Oromia,Salaried,506.75,667,25,Mobile,1
+C00815,39,30-39,Amhara,Salaried,1364.4,641,30,Branch,0
+C00816,39,30-39,Amhara,Unemployed,239.58,613,65,Agent,2
+C00817,42,40-49,Addis Ababa,Salaried,355.99,625,22,Agent,1
+C00818,52,50+,Oromia,Contract,1360.52,685,45,Branch,1
+C00819,34,30-39,Dire Dawa,Contract,1290.37,779,51,Mobile,0
+C00820,27,21-29,Oromia,Unemployed,350.48,711,22,Mobile,1
+C00821,40,40-49,Addis Ababa,Unemployed,274.16,606,36,Mobile,2
+C00822,56,50+,Addis Ababa,Salaried,453.41,738,87,Mobile,1
+C00823,38,30-39,Amhara,Contract,639.67,615,47,Agent,1
+C00824,34,30-39,Oromia,Unemployed,274.26,748,75,Mobile,1
+C00825,32,30-39,Sidama,Self-Employed,908.86,746,76,Branch,0
+C00826,41,40-49,Addis Ababa,Salaried,1955.83,660,59,Mobile,0
+C00827,47,40-49,Addis Ababa,Self-Employed,1242.5,703,95,Agent,2
+C00828,31,30-39,Addis Ababa,Salaried,2860.41,820,75,Branch,2
+C00829,54,50+,Addis Ababa,Self-Employed,455.54,477,6,Mobile,0
+C00830,50,50+,Oromia,Self-Employed,525.02,527,46,Agent,2
+C00831,32,30-39,Addis Ababa,Contract,1363.05,592,95,Mobile,3
+C00832,22,21-29,Addis Ababa,Self-Employed,1939.75,693,34,Agent,2
+C00833,30,30-39,Addis Ababa,Self-Employed,758.9,596,26,Agent,2
+C00834,38,30-39,Oromia,Salaried,994.87,597,28,Agent,1
+C00835,25,21-29,Oromia,Self-Employed,611.94,598,26,Mobile,1
+C00836,27,21-29,Addis Ababa,Self-Employed,654.69,620,45,Agent,0
+C00837,27,21-29,Dire Dawa,Salaried,391.0,647,74,Mobile,1
+C00838,45,40-49,Oromia,Salaried,1016.91,710,33,Web,0
+C00839,51,50+,Dire Dawa,Contract,728.31,683,35,Agent,0
+C00840,26,21-29,Amhara,Salaried,195.18,567,21,Mobile,2
+C00841,41,40-49,Oromia,Salaried,1400.3,589,45,Branch,1
+C00842,43,40-49,Sidama,Contract,1627.22,643,47,Mobile,0
+C00843,26,21-29,Addis Ababa,Self-Employed,406.04,775,37,Mobile,0
+C00844,45,40-49,Dire Dawa,Salaried,449.92,666,67,Web,3
+C00845,34,30-39,Sidama,Salaried,782.76,570,13,Mobile,1
+C00846,50,50+,Oromia,Salaried,1252.8,770,20,Branch,2
+C00847,33,30-39,Sidama,Salaried,527.36,706,29,Agent,1
+C00848,34,30-39,Sidama,Salaried,1020.78,712,21,Web,1
+C00849,33,30-39,Dire Dawa,Self-Employed,842.66,658,71,Agent,1
+C00850,53,50+,Amhara,Salaried,1088.94,650,9,Mobile,0
+C00851,53,50+,Amhara,Self-Employed,611.07,652,42,Mobile,0
+C00852,29,21-29,Dire Dawa,Salaried,2763.45,592,27,Web,0
+C00853,42,40-49,Oromia,Salaried,567.62,554,79,Agent,2
+C00854,40,40-49,Addis Ababa,Salaried,1006.59,638,39,Web,0
+C00855,35,30-39,Addis Ababa,Self-Employed,1737.26,633,75,Web,1
+C00856,21,21-29,Sidama,Salaried,974.51,636,35,Web,0
+C00857,33,30-39,Addis Ababa,Contract,1270.69,628,25,Branch,1
+C00858,50,50+,Oromia,Contract,1478.11,653,35,Web,0
+C00859,32,30-39,Oromia,Self-Employed,584.76,528,3,Mobile,0
+C00860,27,21-29,Dire Dawa,Contract,266.52,653,6,Mobile,1
+C00861,27,21-29,Addis Ababa,Salaried,1284.31,677,65,Web,0
+C00862,42,40-49,Oromia,Self-Employed,657.73,689,87,Branch,1
+C00863,33,30-39,Addis Ababa,Salaried,608.17,646,14,Web,1
+C00864,22,21-29,Dire Dawa,Contract,1498.26,635,6,Mobile,1
+C00865,68,50+,Addis Ababa,Unemployed,707.37,788,32,Mobile,0
+C00866,42,40-49,Addis Ababa,Salaried,1117.18,599,65,Branch,1
+C00867,41,40-49,Sidama,Self-Employed,1966.47,763,70,Mobile,0
+C00868,57,50+,Oromia,Salaried,1250.26,643,52,Mobile,1
+C00869,32,30-39,Oromia,Self-Employed,1443.41,677,28,Web,2
+C00870,42,40-49,Addis Ababa,Self-Employed,1326.99,634,44,Branch,0
+C00871,21,21-29,Amhara,Self-Employed,1542.02,707,22,Branch,0
+C00872,37,30-39,Oromia,Salaried,1014.75,639,52,Branch,0
+C00873,32,30-39,Oromia,Salaried,1332.83,564,88,Web,0
+C00874,38,30-39,Addis Ababa,Contract,625.19,657,67,Branch,2
+C00875,41,40-49,Addis Ababa,Salaried,1115.26,594,13,Agent,1
+C00876,27,21-29,Sidama,Self-Employed,713.67,675,51,Branch,0
+C00877,42,40-49,Amhara,Contract,784.14,665,95,Mobile,2
+C00878,46,40-49,Addis Ababa,Contract,494.2,588,49,Agent,2
+C00879,34,30-39,Addis Ababa,Salaried,494.4,668,55,Mobile,1
+C00880,29,21-29,Addis Ababa,Self-Employed,648.86,701,25,Mobile,1
+C00881,41,40-49,Oromia,Salaried,1122.94,628,4,Branch,1
+C00882,32,30-39,Dire Dawa,Contract,774.45,655,34,Web,1
+C00883,36,30-39,Addis Ababa,Salaried,741.85,609,44,Branch,2
+C00884,58,50+,Oromia,Salaried,611.51,558,13,Branch,0
+C00885,41,40-49,Addis Ababa,Self-Employed,1670.44,647,21,Mobile,0
+C00886,44,40-49,Addis Ababa,Salaried,355.01,728,31,Mobile,0
+C00887,28,21-29,Amhara,Salaried,2084.91,819,87,Mobile,2
+C00888,21,21-29,Sidama,Contract,967.6,643,59,Agent,1
+C00889,38,30-39,Amhara,Salaried,1037.75,516,9,Mobile,1
+C00890,48,40-49,Amhara,Salaried,426.81,559,59,Branch,1
+C00891,43,40-49,Addis Ababa,Salaried,567.59,676,41,Web,1
+C00892,22,21-29,Addis Ababa,Salaried,1741.55,585,94,Mobile,3
+C00893,46,40-49,Addis Ababa,Self-Employed,1392.82,626,67,Mobile,1
+C00894,46,40-49,Amhara,Salaried,505.33,633,26,Mobile,1
+C00895,34,30-39,Oromia,Contract,1122.65,683,25,Mobile,2
+C00896,47,40-49,Addis Ababa,Salaried,2683.69,478,87,Web,0
+C00897,41,40-49,Addis Ababa,Self-Employed,1392.37,529,93,Branch,3
+C00898,50,50+,Addis Ababa,Self-Employed,1107.92,745,29,Agent,3
+C00899,55,50+,Oromia,Self-Employed,443.25,683,75,Mobile,0
+C00900,43,40-49,Oromia,Salaried,712.1,656,89,Mobile,0
+C00901,21,21-29,Addis Ababa,Self-Employed,831.47,623,2,Mobile,1
+C00902,33,30-39,Oromia,Salaried,1895.74,770,76,Branch,0
+C00903,29,21-29,Addis Ababa,Contract,2042.39,655,13,Agent,3
+C00904,21,21-29,Addis Ababa,Self-Employed,1122.77,612,75,Agent,0
+C00905,21,21-29,Oromia,Salaried,554.78,771,14,Branch,4
+C00906,54,50+,Oromia,Self-Employed,1193.87,626,5,Mobile,1
+C00907,36,30-39,Oromia,Salaried,1046.86,655,60,Branch,2
+C00908,46,40-49,Dire Dawa,Contract,1144.68,626,44,Mobile,1
+C00909,58,50+,Addis Ababa,Salaried,828.51,614,57,Mobile,1
+C00910,21,21-29,Addis Ababa,Self-Employed,1219.03,790,22,Mobile,1
+C00911,22,21-29,Addis Ababa,Salaried,910.21,620,2,Branch,1
+C00912,33,30-39,Addis Ababa,Self-Employed,676.99,637,89,Agent,2
+C00913,37,30-39,Addis Ababa,Salaried,1434.28,713,21,Branch,1
+C00914,44,40-49,Oromia,Self-Employed,819.65,679,13,Web,0
+C00915,21,21-29,Oromia,Contract,973.76,547,13,Branch,2
+C00916,42,40-49,Oromia,Salaried,1012.31,627,45,Mobile,0
+C00917,51,50+,Sidama,Salaried,703.85,537,92,Agent,0
+C00918,39,30-39,Sidama,Self-Employed,872.86,764,67,Mobile,2
+C00919,40,40-49,Addis Ababa,Self-Employed,2677.98,646,59,Web,1
+C00920,52,50+,Amhara,Contract,900.46,712,8,Mobile,2
+C00921,68,50+,Sidama,Salaried,305.38,616,28,Mobile,0
+C00922,38,30-39,Oromia,Salaried,1092.63,737,71,Web,0
+C00923,59,50+,Oromia,Salaried,744.51,613,80,Mobile,1
+C00924,25,21-29,Oromia,Salaried,405.73,818,66,Mobile,0
+C00925,55,50+,Oromia,Contract,1130.98,661,86,Mobile,3
+C00926,45,40-49,Oromia,Contract,603.65,698,79,Branch,4
+C00927,46,40-49,Dire Dawa,Salaried,391.22,696,19,Branch,0
+C00928,21,21-29,Addis Ababa,Unemployed,149.94,718,48,Branch,0
+C00929,50,50+,Amhara,Self-Employed,403.29,714,4,Branch,4
+C00930,49,40-49,Addis Ababa,Salaried,876.61,597,84,Branch,1
+C00931,22,21-29,Oromia,Salaried,2401.4,766,31,Mobile,2
+C00932,62,50+,Addis Ababa,Salaried,443.47,541,41,Agent,2
+C00933,57,50+,Amhara,Salaried,1083.44,666,66,Mobile,1
+C00934,41,40-49,Dire Dawa,Salaried,477.4,586,78,Agent,0
+C00935,24,21-29,Addis Ababa,Self-Employed,1334.01,595,86,Mobile,0
+C00936,62,50+,Addis Ababa,Salaried,1817.68,636,6,Mobile,4
+C00937,43,40-49,Sidama,Self-Employed,402.73,615,80,Mobile,0
+C00938,21,21-29,Addis Ababa,Salaried,1349.77,725,7,Branch,2
+C00939,33,30-39,Oromia,Salaried,967.39,571,76,Branch,0
+C00940,29,21-29,Amhara,Salaried,1045.17,659,27,Branch,1
+C00941,44,40-49,Addis Ababa,Salaried,469.58,662,22,Branch,3
+C00942,21,21-29,Addis Ababa,Salaried,850.01,493,79,Mobile,5
+C00943,56,50+,Oromia,Salaried,663.85,721,33,Agent,0
+C00944,55,50+,Oromia,Contract,1100.95,572,89,Branch,3
+C00945,38,30-39,Amhara,Salaried,541.51,627,64,Agent,1
+C00946,30,30-39,Dire Dawa,Self-Employed,442.53,703,62,Mobile,3
+C00947,21,21-29,Addis Ababa,Self-Employed,396.23,731,40,Agent,1
+C00948,34,30-39,Amhara,Unemployed,268.68,662,92,Mobile,1
+C00949,46,40-49,Addis Ababa,Salaried,411.49,757,14,Mobile,1
+C00950,43,40-49,Oromia,Self-Employed,1219.4,690,71,Mobile,0
+C00951,44,40-49,Dire Dawa,Contract,549.78,716,67,Web,0
+C00952,21,21-29,Addis Ababa,Self-Employed,754.96,465,19,Mobile,3
+C00953,28,21-29,Amhara,Salaried,858.62,671,81,Mobile,0
+C00954,47,40-49,Addis Ababa,Contract,1987.92,690,94,Mobile,1
+C00955,39,30-39,Addis Ababa,Salaried,709.85,718,44,Mobile,2
+C00956,37,30-39,Amhara,Contract,1319.27,633,30,Mobile,0
+C00957,43,40-49,Addis Ababa,Self-Employed,468.76,744,27,Mobile,0
+C00958,27,21-29,Amhara,Contract,261.04,733,72,Branch,0
+C00959,21,21-29,Amhara,Salaried,448.7,613,86,Web,1
+C00960,21,21-29,Oromia,Unemployed,513.24,474,55,Branch,3
+C00961,31,30-39,Oromia,Self-Employed,558.97,748,4,Mobile,1
+C00962,33,30-39,Addis Ababa,Contract,295.4,683,24,Agent,0
+C00963,61,50+,Amhara,Contract,1670.63,606,14,Branch,1
+C00964,21,21-29,Addis Ababa,Self-Employed,847.94,541,80,Mobile,0
+C00965,53,50+,Amhara,Self-Employed,336.94,785,42,Agent,1
+C00966,24,21-29,Oromia,Salaried,928.37,677,68,Branch,0
+C00967,36,30-39,Amhara,Salaried,1189.23,790,3,Mobile,3
+C00968,33,30-39,Oromia,Self-Employed,1052.29,801,95,Mobile,3
+C00969,30,30-39,Amhara,Unemployed,1289.11,715,19,Agent,2
+C00970,35,30-39,Addis Ababa,Self-Employed,1007.68,590,85,Web,3
+C00971,32,30-39,Sidama,Salaried,583.52,624,50,Agent,1
+C00972,25,21-29,Dire Dawa,Salaried,309.99,734,51,Mobile,1
+C00973,25,21-29,Addis Ababa,Contract,445.52,522,12,Branch,2
+C00974,21,21-29,Addis Ababa,Self-Employed,3498.89,658,29,Agent,1
+C00975,36,30-39,Addis Ababa,Salaried,571.91,674,91,Mobile,0
+C00976,54,50+,Addis Ababa,Salaried,962.24,663,54,Agent,2
+C00977,52,50+,Oromia,Self-Employed,864.21,556,85,Branch,1
+C00978,54,50+,Oromia,Contract,669.71,649,20,Web,1
+C00979,39,30-39,Amhara,Self-Employed,412.94,714,77,Mobile,2
+C00980,48,40-49,Addis Ababa,Self-Employed,543.54,658,7,Mobile,4
+C00981,30,30-39,Addis Ababa,Salaried,474.57,671,68,Branch,2
+C00982,42,40-49,Addis Ababa,Salaried,636.39,545,9,Branch,1
+C00983,29,21-29,Dire Dawa,Contract,1183.93,536,6,Web,0
+C00984,30,30-39,Amhara,Salaried,691.13,503,96,Agent,0
+C00985,49,40-49,Amhara,Contract,502.82,685,31,Branch,1
+C00986,47,40-49,Addis Ababa,Salaried,616.6,663,2,Branch,2
+C00987,41,40-49,Amhara,Salaried,1137.51,729,96,Mobile,2
+C00988,34,30-39,Addis Ababa,Salaried,732.03,717,52,Web,6
+C00989,21,21-29,Addis Ababa,Salaried,355.61,519,40,Branch,3
+C00990,43,40-49,Oromia,Salaried,747.09,742,79,Web,0
+C00991,40,40-49,Addis Ababa,Salaried,1725.47,598,21,Branch,2
+C00992,44,40-49,Addis Ababa,Self-Employed,1797.61,605,93,Mobile,1
+C00993,36,30-39,Addis Ababa,Contract,818.28,633,18,Branch,1
+C00994,48,40-49,Addis Ababa,Salaried,1396.15,758,23,Mobile,0
+C00995,40,40-49,Addis Ababa,Salaried,251.79,615,31,Web,0
+C00996,24,21-29,Amhara,Unemployed,140.88,670,7,Mobile,0
+C00997,49,40-49,Oromia,Salaried,1086.24,563,90,Branch,1
+C00998,38,30-39,Oromia,Salaried,1413.95,588,80,Web,1
+C00999,54,50+,Oromia,Salaried,192.0,592,78,Agent,0
+C01000,36,30-39,Addis Ababa,Contract,1209.26,604,2,Branch,1
+C01001,52,50+,Sidama,Salaried,913.47,680,73,Branch,1
+C01002,37,30-39,Amhara,Self-Employed,492.92,668,44,Web,3
+C01003,32,30-39,Dire Dawa,Salaried,988.52,495,51,Agent,0
+C01004,30,30-39,Amhara,Self-Employed,672.86,725,46,Mobile,0
+C01005,34,30-39,Amhara,Salaried,1611.1,717,84,Branch,1
+C01006,35,30-39,Oromia,Salaried,1471.88,771,52,Branch,1
+C01007,37,30-39,Amhara,Contract,703.21,668,52,Mobile,3
+C01008,35,30-39,Dire Dawa,Self-Employed,973.5,712,6,Mobile,1
+C01009,34,30-39,Addis Ababa,Unemployed,259.15,664,22,Web,1
+C01010,37,30-39,Sidama,Salaried,1081.15,693,3,Web,0
+C01011,51,50+,Addis Ababa,Self-Employed,1028.19,615,93,Branch,1
+C01012,39,30-39,Addis Ababa,Salaried,651.59,611,43,Agent,2
+C01013,21,21-29,Oromia,Self-Employed,631.58,546,10,Agent,3
+C01014,48,40-49,Addis Ababa,Salaried,925.55,605,23,Web,1
+C01015,28,21-29,Amhara,Self-Employed,834.54,643,59,Branch,2
+C01016,52,50+,Addis Ababa,Salaried,991.91,674,11,Agent,1
+C01017,27,21-29,Dire Dawa,Contract,667.25,662,52,Mobile,0
+C01018,29,21-29,Oromia,Contract,957.19,591,24,Branch,0
+C01019,24,21-29,Addis Ababa,Salaried,550.72,673,55,Agent,0
+C01020,29,21-29,Oromia,Contract,711.22,621,81,Branch,0
+C01021,40,40-49,Addis Ababa,Salaried,217.71,665,67,Mobile,3
+C01022,37,30-39,Amhara,Salaried,930.14,724,39,Mobile,1
+C01023,29,21-29,Oromia,Salaried,955.65,765,18,Branch,2
+C01024,39,30-39,Amhara,Salaried,1184.9,736,38,Branch,2
+C01025,39,30-39,Addis Ababa,Salaried,1171.07,704,36,Branch,1
+C01026,41,40-49,Amhara,Salaried,1022.46,758,41,Web,2
+C01027,63,50+,Addis Ababa,Salaried,776.18,628,12,Branch,5
+C01028,47,40-49,Dire Dawa,Contract,1600.68,561,34,Web,0
+C01029,43,40-49,Addis Ababa,Self-Employed,852.15,768,26,Mobile,0
+C01030,52,50+,Addis Ababa,Salaried,1457.5,742,59,Branch,2
+C01031,33,30-39,Amhara,Salaried,529.82,612,93,Agent,1
+C01032,23,21-29,Addis Ababa,Contract,775.55,662,79,Branch,1
+C01033,29,21-29,Sidama,Self-Employed,1145.22,632,93,Mobile,2
+C01034,30,30-39,Amhara,Unemployed,428.3,553,49,Web,1
+C01035,44,40-49,Oromia,Self-Employed,728.58,622,87,Branch,1
+C01036,21,21-29,Oromia,Self-Employed,697.87,701,3,Mobile,1
+C01037,30,30-39,Oromia,Salaried,2181.09,792,58,Agent,0
+C01038,42,40-49,Addis Ababa,Salaried,297.32,576,48,Web,1
+C01039,44,40-49,Oromia,Contract,1604.65,660,78,Branch,0
+C01040,36,30-39,Dire Dawa,Salaried,629.93,569,19,Agent,1
+C01041,61,50+,Addis Ababa,Salaried,2145.5,733,24,Web,2
+C01042,28,21-29,Amhara,Self-Employed,1810.56,748,71,Mobile,0
+C01043,30,30-39,Amhara,Salaried,309.97,614,31,Mobile,3
+C01044,46,40-49,Addis Ababa,Contract,563.44,638,24,Branch,1
+C01045,31,30-39,Amhara,Salaried,574.13,665,71,Web,0
+C01046,43,40-49,Sidama,Salaried,954.94,512,59,Branch,1
+C01047,50,50+,Addis Ababa,Salaried,1267.19,645,30,Branch,2
+C01048,50,50+,Addis Ababa,Contract,1198.4,563,73,Mobile,0
+C01049,41,40-49,Addis Ababa,Self-Employed,588.35,621,82,Mobile,2
+C01050,42,40-49,Addis Ababa,Salaried,864.23,583,35,Mobile,3
+C01051,30,30-39,Addis Ababa,Salaried,1120.47,653,6,Web,1
+C01052,41,40-49,Addis Ababa,Salaried,773.95,730,68,Agent,0
+C01053,25,21-29,Addis Ababa,Salaried,781.97,656,26,Mobile,1
+C01054,45,40-49,Oromia,Salaried,1973.16,684,92,Agent,1
+C01055,40,40-49,Addis Ababa,Salaried,1098.34,728,22,Mobile,0
+C01056,33,30-39,Oromia,Salaried,763.99,751,6,Branch,0
+C01057,46,40-49,Addis Ababa,Self-Employed,2817.6,641,46,Branch,1
+C01058,38,30-39,Addis Ababa,Salaried,1576.46,576,59,Agent,4
+C01059,61,50+,Addis Ababa,Contract,1406.98,686,11,Mobile,0
+C01060,33,30-39,Sidama,Self-Employed,1015.58,605,85,Web,0
+C01061,37,30-39,Amhara,Salaried,832.07,632,50,Web,2
+C01062,36,30-39,Dire Dawa,Contract,1364.58,678,75,Mobile,0
+C01063,41,40-49,Addis Ababa,Contract,853.79,712,19,Branch,3
+C01064,34,30-39,Addis Ababa,Salaried,734.88,581,86,Mobile,2
+C01065,39,30-39,Addis Ababa,Salaried,1482.03,452,37,Branch,2
+C01066,40,40-49,Dire Dawa,Contract,2205.0,679,32,Agent,2
+C01067,25,21-29,Amhara,Self-Employed,600.95,618,59,Agent,3
+C01068,47,40-49,Sidama,Salaried,724.1,553,10,Branch,0
+C01069,47,40-49,Addis Ababa,Contract,261.16,638,44,Branch,2
+C01070,31,30-39,Addis Ababa,Self-Employed,1186.63,677,72,Branch,2
+C01071,40,40-49,Addis Ababa,Contract,2361.72,592,18,Mobile,0
+C01072,39,30-39,Addis Ababa,Self-Employed,494.58,527,77,Agent,1
+C01073,35,30-39,Sidama,Self-Employed,910.92,644,37,Branch,1
+C01074,32,30-39,Oromia,Salaried,1273.35,564,44,Branch,1
+C01075,22,21-29,Sidama,Salaried,790.35,635,73,Branch,2
+C01076,29,21-29,Addis Ababa,Self-Employed,942.24,602,9,Web,1
+C01077,31,30-39,Addis Ababa,Contract,1390.19,725,17,Web,1
+C01078,32,30-39,Dire Dawa,Salaried,1194.27,672,18,Branch,1
+C01079,36,30-39,Addis Ababa,Self-Employed,1832.9,695,57,Mobile,3
+C01080,38,30-39,Amhara,Salaried,951.12,656,16,Mobile,1
+C01081,67,50+,Addis Ababa,Self-Employed,594.2,820,11,Agent,2
+C01082,40,40-49,Addis Ababa,Self-Employed,1161.54,643,30,Mobile,0
+C01083,21,21-29,Oromia,Salaried,1018.85,599,83,Mobile,1
+C01084,22,21-29,Addis Ababa,Self-Employed,1293.05,646,48,Mobile,1
+C01085,23,21-29,Oromia,Self-Employed,917.83,710,75,Branch,0
+C01086,53,50+,Addis Ababa,Self-Employed,720.41,694,96,Agent,0
+C01087,29,21-29,Addis Ababa,Salaried,932.6,652,54,Agent,3
+C01088,23,21-29,Addis Ababa,Unemployed,523.8,578,10,Mobile,0
+C01089,48,40-49,Oromia,Contract,838.79,738,66,Mobile,1
+C01090,33,30-39,Oromia,Contract,802.42,722,85,Mobile,1
+C01091,21,21-29,Sidama,Salaried,180,710,38,Web,2
+C01092,40,40-49,Dire Dawa,Salaried,730.44,649,44,Mobile,1
+C01093,32,30-39,Oromia,Salaried,550.02,739,59,Web,2
+C01094,21,21-29,Sidama,Self-Employed,1021.51,698,65,Branch,0
+C01095,44,40-49,Amhara,Salaried,1920.25,597,83,Mobile,1
+C01096,32,30-39,Oromia,Self-Employed,1140.98,610,96,Web,4
+C01097,40,40-49,Amhara,Salaried,1430.72,541,73,Branch,4
+C01098,29,21-29,Addis Ababa,Salaried,824.35,598,17,Mobile,1
+C01099,59,50+,Addis Ababa,Salaried,774.22,591,91,Web,0
+C01100,28,21-29,Dire Dawa,Salaried,655.72,754,11,Web,0
+C01101,29,21-29,Dire Dawa,Salaried,586.28,558,56,Mobile,2
+C01102,41,40-49,Oromia,Contract,1153.05,609,43,Branch,1
+C01103,33,30-39,Oromia,Salaried,947.82,426,90,Mobile,1
+C01104,55,50+,Dire Dawa,Self-Employed,544.13,504,39,Branch,0
+C01105,43,40-49,Oromia,Salaried,1027.62,542,82,Web,3
+C01106,29,21-29,Dire Dawa,Self-Employed,579.76,670,52,Branch,2
+C01107,33,30-39,Amhara,Contract,943.92,619,41,Mobile,0
+C01108,33,30-39,Oromia,Salaried,828.12,521,90,Branch,0
+C01109,36,30-39,Addis Ababa,Contract,1148.53,620,14,Mobile,3
+C01110,39,30-39,Addis Ababa,Salaried,826.3,547,80,Web,0
+C01111,65,50+,Dire Dawa,Unemployed,305.59,594,43,Mobile,2
+C01112,40,40-49,Oromia,Self-Employed,841.2,611,13,Mobile,0
+C01113,44,40-49,Addis Ababa,Contract,2054.11,702,75,Web,0
+C01114,45,40-49,Oromia,Salaried,364.48,661,69,Branch,0
+C01115,40,40-49,Sidama,Self-Employed,518.15,642,62,Branch,0
+C01116,21,21-29,Addis Ababa,Salaried,397.23,661,73,Mobile,1
+C01117,39,30-39,Addis Ababa,Self-Employed,495.25,761,54,Branch,1
+C01118,37,30-39,Addis Ababa,Salaried,670.07,639,5,Mobile,1
+C01119,27,21-29,Sidama,Salaried,729.84,543,14,Mobile,0
+C01120,22,21-29,Sidama,Contract,1375.57,751,3,Web,1
+C01121,22,21-29,Addis Ababa,Salaried,914.25,591,15,Branch,1
+C01122,32,30-39,Addis Ababa,Salaried,424.78,646,90,Branch,0
+C01123,37,30-39,Dire Dawa,Salaried,632.05,587,6,Agent,1
+C01124,51,50+,Sidama,Unemployed,368.85,631,26,Branch,1
+C01125,22,21-29,Oromia,Self-Employed,1202.59,615,15,Web,0
+C01126,43,40-49,Addis Ababa,Salaried,546.71,539,6,Web,2
+C01127,42,40-49,Addis Ababa,Self-Employed,870.94,652,47,Mobile,0
+C01128,45,40-49,Addis Ababa,Contract,399.87,618,14,Mobile,0
+C01129,35,30-39,Oromia,Salaried,803.44,733,6,Branch,1
+C01130,33,30-39,Oromia,Unemployed,203.74,620,67,Agent,0
+C01131,35,30-39,Addis Ababa,Self-Employed,1475.33,687,91,Agent,1
+C01132,48,40-49,Addis Ababa,Salaried,894.72,700,88,Mobile,2
+C01133,65,50+,Oromia,Salaried,527.23,661,47,Agent,1
+C01134,21,21-29,Oromia,Contract,1541.55,679,58,Agent,2
+C01135,37,30-39,Oromia,Salaried,261.82,543,70,Web,0
+C01136,43,40-49,Amhara,Salaried,543.34,725,51,Mobile,0
+C01137,34,30-39,Addis Ababa,Salaried,1270.63,595,44,Web,1
+C01138,43,40-49,Oromia,Salaried,1109.17,672,78,Agent,3
+C01139,27,21-29,Amhara,Contract,332.36,592,51,Branch,0
+C01140,24,21-29,Addis Ababa,Self-Employed,1317.45,663,73,Mobile,2
+C01141,21,21-29,Oromia,Salaried,180,553,67,Agent,0
+C01142,43,40-49,Addis Ababa,Salaried,991.08,649,15,Web,1
+C01143,30,30-39,Oromia,Salaried,1132.24,564,67,Web,1
+C01144,33,30-39,Addis Ababa,Salaried,586.48,706,52,Web,1
+C01145,37,30-39,Sidama,Salaried,706.08,616,34,Web,1
+C01146,34,30-39,Addis Ababa,Self-Employed,921.77,715,68,Mobile,0
+C01147,52,50+,Addis Ababa,Salaried,380.83,722,41,Web,1
+C01148,27,21-29,Addis Ababa,Contract,812.18,435,50,Branch,2
+C01149,36,30-39,Addis Ababa,Salaried,516.93,698,64,Web,2
+C01150,37,30-39,Sidama,Self-Employed,818.9,527,48,Mobile,2
+C01151,25,21-29,Addis Ababa,Salaried,1627.28,644,28,Branch,2
+C01152,61,50+,Oromia,Contract,333.13,795,58,Mobile,0
+C01153,48,40-49,Amhara,Self-Employed,461.16,653,57,Branch,4
+C01154,39,30-39,Oromia,Unemployed,298.03,649,41,Branch,1
+C01155,49,40-49,Addis Ababa,Self-Employed,901.14,601,20,Mobile,2
+C01156,54,50+,Addis Ababa,Contract,1054.58,765,45,Mobile,1
+C01157,56,50+,Addis Ababa,Salaried,845.84,739,78,Web,0
+C01158,54,50+,Dire Dawa,Self-Employed,399.27,622,5,Mobile,0
+C01159,25,21-29,Amhara,Salaried,829.99,603,14,Branch,1
+C01160,36,30-39,Amhara,Contract,3046.72,820,72,Web,2
+C01161,36,30-39,Amhara,Salaried,842.72,652,51,Branch,2
+C01162,43,40-49,Dire Dawa,Salaried,1096.1,539,70,Mobile,1
+C01163,40,40-49,Dire Dawa,Salaried,581.84,694,47,Mobile,2
+C01164,34,30-39,Addis Ababa,Salaried,328.28,604,40,Mobile,0
+C01165,40,40-49,Addis Ababa,Salaried,445.7,610,18,Agent,0
+C01166,26,21-29,Dire Dawa,Contract,959.43,709,65,Branch,0
+C01167,39,30-39,Addis Ababa,Unemployed,314.45,730,64,Branch,1
+C01168,27,21-29,Oromia,Contract,447.68,651,11,Mobile,1
+C01169,33,30-39,Oromia,Unemployed,476.97,513,95,Web,0
+C01170,46,40-49,Amhara,Salaried,762.94,590,26,Web,1
+C01171,26,21-29,Oromia,Salaried,464.29,681,11,Web,3
+C01172,46,40-49,Amhara,Salaried,1596.47,753,19,Web,0
+C01173,54,50+,Amhara,Self-Employed,507.92,589,82,Agent,2
+C01174,42,40-49,Oromia,Self-Employed,676.33,643,25,Agent,0
+C01175,61,50+,Amhara,Salaried,664.4,772,49,Web,1
+C01176,21,21-29,Addis Ababa,Salaried,1265.27,643,70,Mobile,0
+C01177,33,30-39,Addis Ababa,Contract,534.28,696,79,Branch,1
+C01178,60,50+,Amhara,Salaried,1132.9,599,14,Branch,0
+C01179,29,21-29,Addis Ababa,Contract,869.78,767,91,Web,3
+C01180,43,40-49,Addis Ababa,Salaried,750.9,544,18,Agent,2
+C01181,52,50+,Amhara,Salaried,641.29,572,23,Mobile,0
+C01182,48,40-49,Oromia,Self-Employed,594.44,507,68,Branch,1
+C01183,51,50+,Dire Dawa,Salaried,790.17,686,73,Branch,1
+C01184,39,30-39,Amhara,Self-Employed,1352.78,647,90,Mobile,1
+C01185,36,30-39,Addis Ababa,Self-Employed,1789.32,598,54,Web,0
+C01186,37,30-39,Sidama,Salaried,1440.88,629,39,Web,2
+C01187,42,40-49,Oromia,Salaried,996.92,522,34,Branch,0
+C01188,35,30-39,Amhara,Self-Employed,836.32,625,19,Agent,1
+C01189,47,40-49,Oromia,Self-Employed,339.91,592,39,Web,1
+C01190,43,40-49,Sidama,Contract,579.28,561,64,Mobile,0
+C01191,24,21-29,Addis Ababa,Salaried,545.6,590,80,Mobile,4
+C01192,32,30-39,Addis Ababa,Contract,458.55,699,29,Branch,1
+C01193,44,40-49,Oromia,Self-Employed,342.62,731,13,Branch,0
+C01194,21,21-29,Dire Dawa,Self-Employed,1416.07,575,11,Mobile,0
+C01195,57,50+,Addis Ababa,Salaried,679.86,685,88,Web,0
+C01196,60,50+,Oromia,Salaried,710.07,626,50,Agent,4
+C01197,49,40-49,Addis Ababa,Contract,865.89,559,40,Mobile,3
+C01198,40,40-49,Oromia,Salaried,932.6,708,52,Web,0
+C01199,53,50+,Addis Ababa,Self-Employed,1276.61,626,3,Mobile,4
+C01200,31,30-39,Dire Dawa,Unemployed,105.16,685,35,Mobile,0
+C01201,25,21-29,Addis Ababa,Salaried,1563.72,641,65,Branch,1
+C01202,30,30-39,Amhara,Salaried,1074.83,631,4,Branch,1
+C01203,37,30-39,Sidama,Contract,446.79,653,77,Branch,0
+C01204,43,40-49,Oromia,Salaried,729.72,695,87,Branch,1
+C01205,45,40-49,Addis Ababa,Contract,766.98,713,60,Mobile,1
+C01206,37,30-39,Oromia,Self-Employed,1037.57,572,89,Agent,3
+C01207,41,40-49,Addis Ababa,Contract,599.17,722,38,Branch,0
+C01208,22,21-29,Addis Ababa,Self-Employed,1237.15,594,19,Agent,0
+C01209,51,50+,Amhara,Salaried,1315.8,741,72,Agent,4
+C01210,21,21-29,Addis Ababa,Contract,391.2,652,63,Branch,2
+C01211,27,21-29,Sidama,Salaried,927.56,700,19,Agent,1
+C01212,38,30-39,Amhara,Salaried,574.09,723,41,Branch,0
+C01213,42,40-49,Amhara,Salaried,2665.0,716,25,Web,1
+C01214,23,21-29,Addis Ababa,Salaried,1117.9,686,9,Mobile,1
+C01215,30,30-39,Addis Ababa,Self-Employed,1231.54,537,33,Agent,2
+C01216,22,21-29,Addis Ababa,Contract,641.93,626,15,Branch,1
+C01217,40,40-49,Addis Ababa,Salaried,1183.41,656,71,Branch,1
+C01218,38,30-39,Addis Ababa,Contract,723.81,678,29,Agent,2
+C01219,39,30-39,Oromia,Salaried,1095.56,653,68,Branch,1
+C01220,49,40-49,Addis Ababa,Self-Employed,522.66,758,33,Branch,0
+C01221,35,30-39,Dire Dawa,Contract,1038.38,662,89,Mobile,4
+C01222,51,50+,Amhara,Salaried,303.86,596,46,Mobile,0
+C01223,45,40-49,Sidama,Salaried,631.18,585,19,Mobile,1
+C01224,34,30-39,Addis Ababa,Contract,969.02,526,36,Branch,1
+C01225,34,30-39,Addis Ababa,Salaried,1197.44,720,46,Mobile,0
+C01226,51,50+,Sidama,Self-Employed,812.0,593,27,Branch,0
+C01227,36,30-39,Addis Ababa,Salaried,301.74,679,57,Mobile,4
+C01228,34,30-39,Oromia,Contract,894.19,714,72,Branch,1
+C01229,40,40-49,Oromia,Salaried,956.27,683,39,Branch,1
+C01230,25,21-29,Amhara,Salaried,1941.89,576,11,Web,4
+C01231,45,40-49,Oromia,Self-Employed,1697.61,616,79,Mobile,2
+C01232,42,40-49,Addis Ababa,Contract,1373.53,620,85,Agent,0
+C01233,42,40-49,Addis Ababa,Salaried,225.77,663,75,Mobile,0
+C01234,34,30-39,Amhara,Contract,359.5,690,85,Agent,0
+C01235,34,30-39,Addis Ababa,Salaried,873.7,710,27,Branch,1
+C01236,26,21-29,Oromia,Self-Employed,1056.14,688,26,Branch,1
+C01237,23,21-29,Amhara,Self-Employed,1020.35,658,27,Mobile,1
+C01238,43,40-49,Addis Ababa,Self-Employed,1234.39,699,40,Web,1
+C01239,35,30-39,Addis Ababa,Self-Employed,906.1,626,55,Branch,3
+C01240,57,50+,Addis Ababa,Contract,596.24,511,65,Branch,3
+C01241,35,30-39,Addis Ababa,Salaried,1258.68,737,46,Mobile,1
+C01242,46,40-49,Addis Ababa,Salaried,662.44,643,13,Branch,3
+C01243,26,21-29,Sidama,Salaried,718.81,749,41,Mobile,2
+C01244,47,40-49,Amhara,Salaried,931.15,667,76,Branch,0
+C01245,26,21-29,Sidama,Self-Employed,538.74,716,20,Branch,2
+C01246,50,50+,Addis Ababa,Contract,1747.12,697,22,Mobile,0
+C01247,40,40-49,Addis Ababa,Self-Employed,2647.84,659,25,Branch,2
+C01248,35,30-39,Addis Ababa,Salaried,905.08,709,55,Branch,0
+C01249,44,40-49,Sidama,Salaried,702.42,656,42,Web,3
+C01250,30,30-39,Amhara,Contract,1325.95,743,79,Branch,2
+C01251,35,30-39,Oromia,Salaried,746.09,656,90,Mobile,1
+C01252,38,30-39,Oromia,Contract,338.58,724,23,Web,2
+C01253,53,50+,Dire Dawa,Salaried,977.78,687,92,Agent,0
+C01254,44,40-49,Oromia,Salaried,1366.86,709,37,Web,1
+C01255,46,40-49,Addis Ababa,Self-Employed,1268.5,608,52,Branch,1
+C01256,46,40-49,Dire Dawa,Salaried,871.2,573,35,Branch,0
+C01257,45,40-49,Amhara,Contract,1049.19,638,29,Mobile,2
+C01258,54,50+,Addis Ababa,Contract,421.18,533,74,Branch,0
+C01259,34,30-39,Amhara,Salaried,1092.71,714,13,Branch,0
+C01260,36,30-39,Amhara,Salaried,598.43,611,16,Branch,1
+C01261,61,50+,Addis Ababa,Unemployed,677.94,670,66,Web,2
+C01262,63,50+,Oromia,Salaried,893.95,556,78,Mobile,0
+C01263,44,40-49,Addis Ababa,Self-Employed,1403.27,710,41,Branch,0
+C01264,29,21-29,Dire Dawa,Contract,1202.91,698,27,Branch,0
+C01265,45,40-49,Addis Ababa,Self-Employed,1357.07,611,92,Branch,1
+C01266,38,30-39,Addis Ababa,Unemployed,341.11,631,56,Mobile,3
+C01267,21,21-29,Oromia,Unemployed,343.81,650,66,Agent,0
+C01268,21,21-29,Dire Dawa,Salaried,411.07,631,56,Branch,2
+C01269,45,40-49,Addis Ababa,Self-Employed,1282.75,659,12,Web,4
+C01270,43,40-49,Sidama,Salaried,628.55,745,93,Branch,1
+C01271,51,50+,Oromia,Contract,727.04,516,7,Mobile,0
+C01272,40,40-49,Addis Ababa,Salaried,326.03,701,83,Mobile,3
+C01273,42,40-49,Addis Ababa,Unemployed,185.03,604,25,Mobile,0
+C01274,43,40-49,Addis Ababa,Salaried,712.58,697,55,Agent,2
+C01275,32,30-39,Dire Dawa,Salaried,1900.4,585,79,Agent,2
+C01276,44,40-49,Addis Ababa,Self-Employed,1942.78,703,45,Branch,0
+C01277,35,30-39,Dire Dawa,Salaried,926.35,612,22,Mobile,2
+C01278,44,40-49,Amhara,Salaried,805.45,570,54,Mobile,1
+C01279,46,40-49,Addis Ababa,Salaried,2350.5,667,73,Web,1
+C01280,36,30-39,Amhara,Salaried,616.78,563,75,Mobile,2
+C01281,58,50+,Addis Ababa,Salaried,1599.88,720,95,Mobile,4
+C01282,21,21-29,Oromia,Salaried,1318.02,633,22,Mobile,1
+C01283,30,30-39,Dire Dawa,Salaried,1076.43,690,60,Agent,2
+C01284,21,21-29,Oromia,Salaried,1457.52,543,13,Branch,2
+C01285,42,40-49,Sidama,Unemployed,517.59,667,45,Mobile,2
+C01286,41,40-49,Addis Ababa,Self-Employed,1159.48,686,27,Branch,1
+C01287,30,30-39,Addis Ababa,Unemployed,549.94,583,42,Branch,2
+C01288,40,40-49,Addis Ababa,Salaried,653.1,571,70,Agent,2
+C01289,38,30-39,Oromia,Salaried,452.31,627,86,Branch,1
+C01290,54,50+,Oromia,Self-Employed,1029.39,529,49,Branch,0
+C01291,39,30-39,Oromia,Salaried,1260.33,604,35,Mobile,1
+C01292,31,30-39,Sidama,Contract,490.65,526,76,Mobile,1
+C01293,47,40-49,Addis Ababa,Salaried,807.2,508,28,Mobile,1
+C01294,43,40-49,Amhara,Salaried,862.6,636,34,Web,1
+C01295,49,40-49,Addis Ababa,Self-Employed,608.61,697,87,Agent,1
+C01296,35,30-39,Oromia,Self-Employed,353.28,634,91,Mobile,1
+C01297,47,40-49,Sidama,Self-Employed,722.12,711,14,Web,1
+C01298,52,50+,Addis Ababa,Self-Employed,1210.09,527,5,Web,1
+C01299,54,50+,Addis Ababa,Self-Employed,1799.09,626,8,Agent,0
+C01300,28,21-29,Addis Ababa,Self-Employed,427.33,663,95,Web,4
+C01301,51,50+,Addis Ababa,Self-Employed,1575.77,573,17,Branch,2
+C01302,30,30-39,Sidama,Self-Employed,965.62,564,44,Web,0
+C01303,52,50+,Oromia,Contract,711.79,665,20,Branch,0
+C01304,39,30-39,Addis Ababa,Salaried,696.24,649,10,Agent,1
+C01305,32,30-39,Oromia,Self-Employed,2450.93,632,94,Web,1
+C01306,38,30-39,Amhara,Unemployed,153.4,659,44,Mobile,0
+C01307,23,21-29,Addis Ababa,Salaried,628.32,553,74,Agent,1
+C01308,27,21-29,Addis Ababa,Salaried,1201.7,632,32,Branch,2
+C01309,47,40-49,Addis Ababa,Salaried,2489.48,681,6,Mobile,1
+C01310,37,30-39,Sidama,Salaried,809.68,623,92,Web,4
+C01311,32,30-39,Amhara,Salaried,654.37,685,13,Mobile,0
+C01312,34,30-39,Oromia,Unemployed,158.58,642,38,Mobile,1
+C01313,43,40-49,Amhara,Contract,541.29,698,44,Branch,1
+C01314,32,30-39,Addis Ababa,Contract,897.88,662,24,Agent,1
+C01315,50,50+,Addis Ababa,Salaried,1098.18,597,29,Web,2
+C01316,30,30-39,Addis Ababa,Salaried,2106.32,729,56,Branch,1
+C01317,51,50+,Addis Ababa,Contract,1028.73,598,39,Branch,2
+C01318,21,21-29,Addis Ababa,Contract,968.44,639,72,Agent,1
+C01319,34,30-39,Addis Ababa,Salaried,558.46,647,48,Agent,0
+C01320,43,40-49,Oromia,Contract,1891.91,639,41,Agent,1
+C01321,30,30-39,Amhara,Contract,1067.4,713,54,Mobile,0
+C01322,26,21-29,Amhara,Salaried,1458.13,681,36,Agent,0
+C01323,45,40-49,Sidama,Unemployed,663.0,612,42,Agent,0
+C01324,26,21-29,Addis Ababa,Self-Employed,767.18,670,19,Branch,4
+C01325,41,40-49,Sidama,Salaried,489.36,606,77,Web,1
+C01326,22,21-29,Amhara,Self-Employed,1546.21,679,49,Web,2
+C01327,50,50+,Oromia,Salaried,1089.85,548,72,Branch,0
+C01328,39,30-39,Addis Ababa,Salaried,479.56,645,10,Branch,2
+C01329,49,40-49,Addis Ababa,Contract,214.9,661,53,Branch,1
+C01330,21,21-29,Sidama,Salaried,1686.2,726,16,Mobile,3
+C01331,37,30-39,Addis Ababa,Contract,1017.8,616,86,Web,1
+C01332,43,40-49,Addis Ababa,Self-Employed,763.37,500,83,Branch,1
+C01333,57,50+,Addis Ababa,Self-Employed,1339.92,606,41,Branch,2
+C01334,26,21-29,Addis Ababa,Self-Employed,1044.99,641,13,Branch,1
+C01335,49,40-49,Addis Ababa,Self-Employed,1072.26,602,18,Branch,1
+C01336,48,40-49,Addis Ababa,Unemployed,454.49,631,64,Agent,1
+C01337,33,30-39,Amhara,Contract,1518.35,659,34,Mobile,1
+C01338,62,50+,Amhara,Unemployed,306.33,672,7,Branch,0
+C01339,68,50+,Addis Ababa,Self-Employed,1184.45,820,29,Agent,1
+C01340,39,30-39,Oromia,Contract,528.2,542,62,Mobile,0
+C01341,33,30-39,Oromia,Contract,1383.19,590,70,Branch,0
+C01342,55,50+,Amhara,Unemployed,281.39,641,46,Agent,0
+C01343,23,21-29,Amhara,Salaried,595.36,798,52,Branch,1
+C01344,45,40-49,Sidama,Contract,999.39,575,18,Mobile,1
+C01345,58,50+,Oromia,Salaried,1025.15,637,53,Mobile,2
+C01346,31,30-39,Addis Ababa,Self-Employed,1380.6,609,87,Branch,0
+C01347,28,21-29,Amhara,Salaried,870.73,577,83,Mobile,1
+C01348,33,30-39,Sidama,Self-Employed,1195.84,820,65,Branch,1
+C01349,40,40-49,Amhara,Contract,1683.84,648,76,Mobile,3
+C01350,34,30-39,Addis Ababa,Salaried,1125.54,599,75,Agent,0
+C01351,37,30-39,Amhara,Salaried,740.82,669,13,Branch,2
+C01352,30,30-39,Oromia,Self-Employed,1740.39,617,68,Agent,2
+C01353,38,30-39,Oromia,Contract,1928.4,732,64,Agent,1
+C01354,38,30-39,Oromia,Salaried,433.79,630,39,Branch,2
+C01355,55,50+,Sidama,Self-Employed,1638.62,558,19,Branch,2
+C01356,57,50+,Amhara,Salaried,1108.79,718,33,Agent,2
+C01357,51,50+,Addis Ababa,Contract,1208.94,713,8,Mobile,0
+C01358,28,21-29,Addis Ababa,Salaried,743.67,629,17,Mobile,1
+C01359,33,30-39,Oromia,Contract,269.53,556,60,Branch,0
+C01360,48,40-49,Addis Ababa,Self-Employed,1624.88,732,42,Agent,2
+C01361,38,30-39,Amhara,Salaried,874.04,803,66,Web,2
+C01362,48,40-49,Addis Ababa,Salaried,304.91,678,22,Branch,1
+C01363,36,30-39,Addis Ababa,Contract,545.5,735,18,Branch,2
+C01364,66,50+,Amhara,Salaried,755.6,636,16,Mobile,3
+C01365,28,21-29,Addis Ababa,Salaried,557.56,590,20,Branch,0
+C01366,38,30-39,Oromia,Self-Employed,771.54,752,65,Branch,1
+C01367,25,21-29,Addis Ababa,Salaried,826.02,762,59,Mobile,2
+C01368,46,40-49,Amhara,Self-Employed,309.36,703,18,Branch,0
+C01369,40,40-49,Oromia,Salaried,709.58,639,75,Branch,0
+C01370,43,40-49,Oromia,Contract,930.59,621,37,Branch,2
+C01371,48,40-49,Addis Ababa,Salaried,995.44,760,88,Branch,0
+C01372,39,30-39,Addis Ababa,Salaried,761.02,753,4,Mobile,0
+C01373,28,21-29,Addis Ababa,Salaried,933.1,658,10,Branch,2
+C01374,32,30-39,Oromia,Self-Employed,773.29,544,11,Web,0
+C01375,49,40-49,Amhara,Salaried,1422.99,716,6,Branch,0
+C01376,39,30-39,Amhara,Salaried,319.07,634,78,Agent,2
+C01377,35,30-39,Addis Ababa,Unemployed,1730.44,712,12,Branch,0
+C01378,39,30-39,Amhara,Salaried,1420.92,727,41,Web,1
+C01379,46,40-49,Dire Dawa,Salaried,1610.65,692,55,Web,1
+C01380,31,30-39,Amhara,Self-Employed,2194.34,764,2,Branch,3
+C01381,34,30-39,Oromia,Self-Employed,605.69,676,24,Mobile,1
+C01382,45,40-49,Oromia,Salaried,894.64,637,41,Mobile,2
+C01383,46,40-49,Dire Dawa,Salaried,993.25,717,82,Branch,1
+C01384,41,40-49,Addis Ababa,Self-Employed,804.79,599,30,Web,0
+C01385,42,40-49,Addis Ababa,Salaried,1828.83,687,70,Branch,2
+C01386,43,40-49,Amhara,Salaried,1088.84,766,71,Mobile,0
+C01387,51,50+,Addis Ababa,Contract,648.09,744,89,Branch,0
+C01388,35,30-39,Addis Ababa,Salaried,768.82,573,9,Mobile,1
+C01389,35,30-39,Oromia,Unemployed,324.74,602,6,Mobile,3
+C01390,28,21-29,Addis Ababa,Contract,1442.65,740,46,Web,0
+C01391,34,30-39,Addis Ababa,Salaried,945.28,649,16,Web,3
+C01392,33,30-39,Sidama,Salaried,940.88,696,32,Branch,0
+C01393,33,30-39,Addis Ababa,Self-Employed,1128.19,773,89,Branch,2
+C01394,24,21-29,Sidama,Salaried,1085.52,657,43,Agent,1
+C01395,37,30-39,Addis Ababa,Salaried,975.98,790,30,Agent,0
+C01396,55,50+,Addis Ababa,Salaried,861.35,582,54,Web,2
+C01397,49,40-49,Amhara,Self-Employed,837.48,625,59,Branch,1
+C01398,31,30-39,Oromia,Salaried,355.21,562,55,Agent,2
+C01399,36,30-39,Sidama,Contract,647.52,633,95,Agent,1
+C01400,21,21-29,Amhara,Salaried,991.09,465,7,Branch,1
+C01401,30,30-39,Oromia,Contract,680.95,659,54,Branch,1
+C01402,33,30-39,Dire Dawa,Salaried,1414.3,597,25,Web,2
+C01403,24,21-29,Amhara,Salaried,773.23,645,88,Mobile,1
+C01404,50,50+,Addis Ababa,Unemployed,313.05,637,49,Agent,0
+C01405,40,40-49,Addis Ababa,Unemployed,219.18,683,49,Branch,0
+C01406,58,50+,Dire Dawa,Salaried,413.17,697,38,Mobile,1
+C01407,31,30-39,Amhara,Salaried,1056.21,716,35,Branch,1
+C01408,26,21-29,Addis Ababa,Contract,644.18,577,82,Agent,1
+C01409,46,40-49,Amhara,Contract,764.47,736,6,Branch,0
+C01410,42,40-49,Sidama,Salaried,507.7,563,87,Branch,0
+C01411,36,30-39,Oromia,Unemployed,274.26,681,42,Web,1
+C01412,51,50+,Oromia,Salaried,607.37,697,9,Agent,0
+C01413,27,21-29,Addis Ababa,Self-Employed,2934.52,638,48,Branch,0
+C01414,32,30-39,Oromia,Salaried,202.55,646,91,Mobile,3
+C01415,49,40-49,Amhara,Contract,1200.93,618,81,Branch,2
+C01416,49,40-49,Oromia,Salaried,514.0,693,50,Web,1
+C01417,41,40-49,Addis Ababa,Self-Employed,568.23,468,84,Agent,1
+C01418,21,21-29,Amhara,Salaried,795.96,593,39,Web,2
+C01419,40,40-49,Addis Ababa,Self-Employed,373.81,656,37,Mobile,1
+C01420,49,40-49,Sidama,Self-Employed,288.5,744,72,Branch,1
+C01421,39,30-39,Dire Dawa,Salaried,651.58,535,23,Mobile,1
+C01422,28,21-29,Addis Ababa,Salaried,907.93,633,36,Mobile,0
+C01423,38,30-39,Amhara,Salaried,905.88,705,48,Web,1
+C01424,37,30-39,Addis Ababa,Salaried,467.31,640,91,Branch,1
+C01425,28,21-29,Amhara,Salaried,904.59,692,91,Mobile,4
+C01426,26,21-29,Oromia,Salaried,252.55,588,26,Branch,2
+C01427,21,21-29,Oromia,Salaried,575.79,567,8,Mobile,0
+C01428,29,21-29,Amhara,Self-Employed,2000.84,642,16,Branch,1
+C01429,33,30-39,Addis Ababa,Unemployed,594.29,714,6,Mobile,1
+C01430,42,40-49,Amhara,Contract,955.17,574,92,Branch,0
+C01431,48,40-49,Sidama,Salaried,1363.23,646,13,Branch,1
+C01432,44,40-49,Dire Dawa,Salaried,1210.97,683,41,Agent,0
+C01433,36,30-39,Amhara,Unemployed,217.22,588,79,Mobile,0
+C01434,38,30-39,Oromia,Salaried,1795.15,582,70,Web,3
+C01435,57,50+,Oromia,Self-Employed,1288.91,796,72,Agent,3
+C01436,32,30-39,Sidama,Salaried,981.03,658,50,Agent,2
+C01437,42,40-49,Addis Ababa,Self-Employed,561.63,683,59,Web,2
+C01438,45,40-49,Addis Ababa,Self-Employed,919.78,628,79,Branch,1
+C01439,38,30-39,Addis Ababa,Salaried,478.88,570,30,Branch,1
+C01440,26,21-29,Dire Dawa,Contract,180,557,84,Branch,2
+C01441,33,30-39,Oromia,Contract,930.8,685,11,Mobile,0
+C01442,30,30-39,Addis Ababa,Unemployed,136.52,706,66,Agent,0
+C01443,26,21-29,Addis Ababa,Self-Employed,676.76,600,30,Web,0
+C01444,59,50+,Oromia,Self-Employed,655.28,776,79,Branch,0
+C01445,38,30-39,Oromia,Salaried,636.6,597,66,Web,0
+C01446,38,30-39,Sidama,Salaried,810.71,642,8,Agent,2
+C01447,32,30-39,Oromia,Salaried,405.34,580,91,Web,4
+C01448,47,40-49,Oromia,Contract,919.32,559,10,Branch,1
+C01449,43,40-49,Addis Ababa,Salaried,631.05,588,93,Mobile,1
+C01450,33,30-39,Addis Ababa,Salaried,835.22,568,60,Web,0
+C01451,21,21-29,Amhara,Salaried,822.01,755,8,Branch,0
+C01452,41,40-49,Oromia,Salaried,423.84,662,82,Branch,0
+C01453,35,30-39,Oromia,Salaried,1295.81,631,72,Branch,0
+C01454,36,30-39,Amhara,Self-Employed,630.7,705,53,Branch,1
+C01455,57,50+,Addis Ababa,Salaried,719.87,610,50,Mobile,0
+C01456,58,50+,Amhara,Self-Employed,297.36,634,18,Agent,2
+C01457,31,30-39,Oromia,Self-Employed,601.58,738,91,Branch,2
+C01458,42,40-49,Amhara,Contract,1167.54,700,14,Branch,0
+C01459,36,30-39,Addis Ababa,Salaried,2235.82,731,23,Mobile,0
+C01460,33,30-39,Addis Ababa,Salaried,1257.46,661,72,Agent,1
+C01461,41,40-49,Oromia,Self-Employed,393.62,757,41,Branch,1
+C01462,39,30-39,Addis Ababa,Self-Employed,1035.32,729,71,Branch,1
+C01463,46,40-49,Addis Ababa,Contract,452.11,619,66,Web,0
+C01464,34,30-39,Addis Ababa,Contract,1631.36,584,50,Agent,1
+C01465,30,30-39,Amhara,Salaried,996.31,746,28,Mobile,0
+C01466,56,50+,Addis Ababa,Self-Employed,1176.18,711,45,Mobile,1
+C01467,38,30-39,Oromia,Contract,909.28,652,32,Agent,2
+C01468,36,30-39,Amhara,Unemployed,345.69,563,17,Mobile,1
+C01469,35,30-39,Oromia,Contract,2062.52,733,85,Branch,2
+C01470,51,50+,Addis Ababa,Salaried,2446.83,645,10,Branch,1
+C01471,45,40-49,Addis Ababa,Salaried,706.01,449,17,Branch,0
+C01472,37,30-39,Amhara,Salaried,373.09,708,46,Agent,1
+C01473,57,50+,Sidama,Salaried,1343.27,614,90,Mobile,1
+C01474,44,40-49,Oromia,Self-Employed,1670.38,691,35,Agent,0
+C01475,36,30-39,Oromia,Self-Employed,1335.48,710,54,Web,0
+C01476,26,21-29,Sidama,Contract,993.73,709,47,Agent,1
+C01477,26,21-29,Oromia,Contract,1158.7,687,28,Web,3
+C01478,34,30-39,Addis Ababa,Contract,515.17,704,58,Mobile,3
+C01479,56,50+,Amhara,Salaried,510.53,759,92,Mobile,1
+C01480,35,30-39,Addis Ababa,Unemployed,204.32,681,70,Mobile,2
+C01481,21,21-29,Amhara,Self-Employed,1015.59,654,62,Web,1
+C01482,47,40-49,Addis Ababa,Contract,1132.54,621,42,Web,0
+C01483,34,30-39,Oromia,Salaried,623.65,724,20,Web,2
+C01484,27,21-29,Addis Ababa,Salaried,626.7,808,55,Mobile,1
+C01485,61,50+,Addis Ababa,Salaried,921.1,710,44,Agent,0
+C01486,43,40-49,Dire Dawa,Self-Employed,1495.9,629,11,Mobile,3
+C01487,40,40-49,Amhara,Contract,927.88,604,38,Mobile,4
+C01488,24,21-29,Addis Ababa,Self-Employed,1117.64,679,49,Web,3
+C01489,44,40-49,Oromia,Self-Employed,1245.3,542,38,Mobile,3
+C01490,23,21-29,Sidama,Salaried,1109.39,611,89,Branch,2
+C01491,32,30-39,Oromia,Contract,1057.3,605,91,Branch,0
+C01492,34,30-39,Oromia,Contract,1104.18,633,31,Branch,1
+C01493,21,21-29,Dire Dawa,Salaried,488.34,641,80,Mobile,2
+C01494,42,40-49,Dire Dawa,Unemployed,236.14,664,4,Mobile,2
+C01495,21,21-29,Addis Ababa,Contract,1118.37,691,71,Web,1
+C01496,27,21-29,Oromia,Salaried,892.26,687,93,Agent,0
+C01497,43,40-49,Amhara,Salaried,592.37,699,31,Mobile,0
+C01498,37,30-39,Dire Dawa,Salaried,342.45,635,10,Mobile,2
+C01499,45,40-49,Oromia,Contract,521.08,614,9,Branch,1
+C01500,52,50+,Addis Ababa,Self-Employed,842.1,634,55,Mobile,2
+C01501,41,40-49,Dire Dawa,Self-Employed,773.88,621,50,Web,1
+C01502,21,21-29,Addis Ababa,Salaried,1004.06,633,11,Mobile,1
+C01503,26,21-29,Oromia,Salaried,798.64,579,35,Mobile,2
+C01504,21,21-29,Oromia,Salaried,1796.43,739,51,Mobile,1
+C01505,28,21-29,Addis Ababa,Salaried,936.61,815,85,Web,0
+C01506,26,21-29,Oromia,Salaried,3232.09,665,58,Agent,0
+C01507,30,30-39,Oromia,Self-Employed,723.28,630,70,Mobile,0
+C01508,39,30-39,Addis Ababa,Salaried,630.6,580,47,Branch,1
+C01509,36,30-39,Addis Ababa,Contract,1947.88,606,33,Branch,0
+C01510,30,30-39,Addis Ababa,Salaried,471.38,580,3,Agent,2
+C01511,26,21-29,Dire Dawa,Self-Employed,951.12,672,29,Web,1
+C01512,25,21-29,Oromia,Salaried,1274.91,651,7,Agent,0
+C01513,40,40-49,Sidama,Self-Employed,1177.02,809,53,Branch,2
+C01514,26,21-29,Addis Ababa,Self-Employed,884.51,672,34,Mobile,0
+C01515,36,30-39,Dire Dawa,Salaried,382.81,583,79,Branch,3
+C01516,21,21-29,Addis Ababa,Self-Employed,1595.69,721,57,Mobile,1
+C01517,48,40-49,Dire Dawa,Salaried,334.23,658,33,Mobile,0
+C01518,32,30-39,Addis Ababa,Self-Employed,1462.04,728,54,Mobile,0
+C01519,53,50+,Addis Ababa,Contract,2239.48,545,48,Branch,1
+C01520,43,40-49,Oromia,Salaried,1510.38,716,79,Branch,0
+C01521,33,30-39,Oromia,Self-Employed,1225.53,655,17,Agent,1
+C01522,34,30-39,Addis Ababa,Self-Employed,541.25,644,62,Mobile,1
+C01523,31,30-39,Oromia,Self-Employed,1210.3,696,43,Mobile,0
+C01524,54,50+,Amhara,Contract,1512.57,600,61,Branch,0
+C01525,41,40-49,Dire Dawa,Salaried,532.88,755,65,Mobile,2
+C01526,22,21-29,Amhara,Salaried,705.17,571,91,Branch,1
+C01527,33,30-39,Oromia,Contract,1001.56,735,15,Mobile,5
+C01528,50,50+,Amhara,Salaried,605.66,634,7,Branch,2
+C01529,25,21-29,Oromia,Self-Employed,975.01,717,38,Branch,0
+C01530,25,21-29,Sidama,Salaried,497.37,611,31,Agent,2
+C01531,34,30-39,Addis Ababa,Contract,446.26,607,63,Branch,1
+C01532,27,21-29,Addis Ababa,Salaried,649.07,716,84,Web,1
+C01533,36,30-39,Addis Ababa,Self-Employed,454.91,697,11,Web,1
+C01534,34,30-39,Oromia,Salaried,1546.99,536,74,Branch,3
+C01535,48,40-49,Dire Dawa,Salaried,501.41,609,61,Agent,0
+C01536,35,30-39,Addis Ababa,Contract,906.28,662,33,Mobile,1
+C01537,35,30-39,Oromia,Self-Employed,1326.98,713,62,Web,1
+C01538,43,40-49,Oromia,Contract,961.21,634,46,Mobile,2
+C01539,41,40-49,Oromia,Salaried,459.79,707,20,Branch,0
+C01540,28,21-29,Amhara,Self-Employed,434.9,738,60,Branch,1
+C01541,51,50+,Addis Ababa,Salaried,877.57,635,23,Branch,3
+C01542,39,30-39,Sidama,Contract,623.37,555,58,Branch,1
+C01543,23,21-29,Addis Ababa,Salaried,542.97,683,55,Mobile,1
+C01544,21,21-29,Oromia,Unemployed,728.66,588,5,Mobile,2
+C01545,40,40-49,Oromia,Self-Employed,194.29,604,26,Mobile,1
+C01546,44,40-49,Addis Ababa,Salaried,1078.26,736,25,Mobile,0
+C01547,39,30-39,Amhara,Salaried,757.86,762,12,Agent,1
+C01548,38,30-39,Addis Ababa,Salaried,1870.57,641,37,Web,0
+C01549,45,40-49,Oromia,Unemployed,787.66,658,80,Web,0
+C01550,39,30-39,Amhara,Salaried,902.29,647,79,Branch,2
+C01551,29,21-29,Addis Ababa,Self-Employed,923.6,658,33,Mobile,1
+C01552,25,21-29,Amhara,Self-Employed,1024.85,634,76,Branch,1
+C01553,43,40-49,Sidama,Contract,1729.86,535,19,Agent,1
+C01554,41,40-49,Amhara,Salaried,1864.84,670,53,Branch,1
+C01555,47,40-49,Addis Ababa,Unemployed,500.41,558,72,Branch,3
+C01556,34,30-39,Addis Ababa,Salaried,484.43,753,33,Web,2
+C01557,37,30-39,Oromia,Salaried,721.71,679,70,Branch,0
+C01558,58,50+,Addis Ababa,Salaried,1506.91,601,16,Agent,1
+C01559,36,30-39,Amhara,Unemployed,391.75,820,6,Branch,0
+C01560,45,40-49,Amhara,Contract,957.82,710,84,Mobile,0
+C01561,26,21-29,Addis Ababa,Unemployed,510.6,691,65,Web,1
+C01562,43,40-49,Amhara,Self-Employed,671.7,592,94,Agent,2
+C01563,36,30-39,Oromia,Salaried,255.77,599,74,Mobile,1
+C01564,33,30-39,Addis Ababa,Salaried,895.99,642,6,Mobile,0
+C01565,30,30-39,Dire Dawa,Self-Employed,678.99,674,67,Branch,0
+C01566,46,40-49,Addis Ababa,Salaried,4999.21,763,54,Mobile,1
+C01567,49,40-49,Oromia,Self-Employed,1306.14,643,36,Mobile,1
+C01568,21,21-29,Oromia,Contract,1389.16,621,61,Mobile,2
+C01569,25,21-29,Addis Ababa,Unemployed,418.04,652,53,Agent,1
+C01570,39,30-39,Oromia,Salaried,692.45,619,92,Branch,3
+C01571,50,50+,Amhara,Self-Employed,251.43,734,63,Mobile,3
+C01572,56,50+,Amhara,Salaried,1727.29,638,33,Mobile,0
+C01573,31,30-39,Oromia,Contract,2495.89,668,10,Agent,0
+C01574,29,21-29,Addis Ababa,Salaried,721.25,606,24,Branch,0
+C01575,22,21-29,Addis Ababa,Self-Employed,1265.94,624,83,Web,1
+C01576,35,30-39,Oromia,Salaried,1534.21,652,6,Mobile,1
+C01577,30,30-39,Addis Ababa,Salaried,890.0,571,66,Mobile,2
+C01578,27,21-29,Dire Dawa,Unemployed,153.21,656,48,Web,3
+C01579,21,21-29,Addis Ababa,Salaried,1784.84,736,73,Branch,3
+C01580,36,30-39,Amhara,Contract,1761.33,622,18,Agent,0
+C01581,38,30-39,Addis Ababa,Salaried,717.11,605,76,Branch,2
+C01582,48,40-49,Addis Ababa,Unemployed,323.15,668,89,Mobile,5
+C01583,32,30-39,Amhara,Self-Employed,1343.98,707,72,Branch,2
+C01584,30,30-39,Oromia,Salaried,778.79,699,77,Mobile,1
+C01585,49,40-49,Addis Ababa,Salaried,366.63,707,91,Branch,1
+C01586,33,30-39,Oromia,Contract,2467.24,777,7,Branch,1
+C01587,29,21-29,Addis Ababa,Contract,1282.27,727,46,Branch,1
+C01588,37,30-39,Addis Ababa,Salaried,978.5,709,78,Mobile,1
+C01589,40,40-49,Dire Dawa,Salaried,184.46,676,96,Branch,0
+C01590,36,30-39,Addis Ababa,Salaried,794.09,721,79,Branch,1
+C01591,38,30-39,Sidama,Salaried,449.1,742,52,Branch,2
+C01592,48,40-49,Amhara,Salaried,1218.44,592,54,Branch,3
+C01593,38,30-39,Addis Ababa,Self-Employed,1303.52,596,34,Branch,0
+C01594,40,40-49,Amhara,Salaried,573.23,530,68,Mobile,1
+C01595,38,30-39,Addis Ababa,Salaried,749.86,596,49,Web,1
+C01596,37,30-39,Addis Ababa,Salaried,479.8,653,17,Mobile,3
+C01597,28,21-29,Addis Ababa,Self-Employed,564.27,754,40,Web,2
+C01598,36,30-39,Amhara,Salaried,716.95,687,77,Branch,1
+C01599,54,50+,Oromia,Self-Employed,1492.27,765,75,Web,0
+C01600,52,50+,Amhara,Contract,373.43,546,41,Mobile,1
+C01601,32,30-39,Addis Ababa,Contract,745.54,635,45,Mobile,0
+C01602,44,40-49,Sidama,Self-Employed,646.65,698,2,Mobile,0
+C01603,45,40-49,Sidama,Contract,595.27,712,20,Agent,2
+C01604,26,21-29,Dire Dawa,Self-Employed,483.46,702,94,Web,2
+C01605,43,40-49,Sidama,Salaried,1170.97,689,12,Branch,0
+C01606,21,21-29,Dire Dawa,Salaried,885.47,682,47,Branch,2
+C01607,37,30-39,Oromia,Self-Employed,1679.09,703,87,Mobile,0
+C01608,47,40-49,Addis Ababa,Salaried,2395.66,712,74,Branch,1
+C01609,31,30-39,Oromia,Unemployed,183.71,679,61,Mobile,0
+C01610,48,40-49,Addis Ababa,Contract,839.37,770,69,Agent,3
+C01611,32,30-39,Addis Ababa,Self-Employed,564.36,695,91,Branch,2
+C01612,57,50+,Addis Ababa,Salaried,1283.53,766,65,Branch,0
+C01613,40,40-49,Sidama,Self-Employed,907.43,676,75,Web,1
+C01614,54,50+,Amhara,Contract,398.64,642,40,Agent,2
+C01615,34,30-39,Sidama,Contract,1096.91,588,42,Mobile,4
+C01616,21,21-29,Oromia,Self-Employed,1014.52,680,69,Branch,5
+C01617,36,30-39,Oromia,Salaried,1215.04,622,87,Mobile,0
+C01618,49,40-49,Addis Ababa,Salaried,764.55,561,5,Web,0
+C01619,37,30-39,Addis Ababa,Salaried,625.35,653,66,Branch,3
+C01620,28,21-29,Addis Ababa,Self-Employed,1084.56,681,13,Web,0
+C01621,33,30-39,Sidama,Salaried,795.17,641,41,Mobile,0
+C01622,41,40-49,Sidama,Contract,719.56,599,40,Mobile,1
+C01623,53,50+,Addis Ababa,Salaried,1475.12,802,82,Web,2
+C01624,39,30-39,Addis Ababa,Salaried,1372.6,660,12,Web,2
+C01625,37,30-39,Amhara,Salaried,487.19,753,58,Branch,1
+C01626,39,30-39,Amhara,Salaried,1285.49,699,51,Mobile,0
+C01627,42,40-49,Sidama,Salaried,2221.09,820,5,Agent,1
+C01628,21,21-29,Sidama,Salaried,1508.01,564,22,Mobile,0
+C01629,31,30-39,Amhara,Salaried,1414.78,629,82,Web,0
+C01630,39,30-39,Addis Ababa,Contract,861.62,797,87,Mobile,3
+C01631,39,30-39,Oromia,Contract,855.51,723,67,Agent,0
+C01632,37,30-39,Amhara,Salaried,847.98,616,62,Branch,2
+C01633,41,40-49,Dire Dawa,Self-Employed,1241.73,487,74,Branch,3
+C01634,36,30-39,Amhara,Salaried,2219.02,752,27,Mobile,1
+C01635,30,30-39,Amhara,Self-Employed,965.48,606,55,Mobile,0
+C01636,30,30-39,Addis Ababa,Salaried,957.03,681,63,Mobile,3
+C01637,21,21-29,Oromia,Salaried,803.31,606,42,Mobile,1
+C01638,45,40-49,Addis Ababa,Unemployed,1067.78,724,43,Web,0
+C01639,44,40-49,Amhara,Salaried,634.51,574,8,Agent,3
+C01640,22,21-29,Addis Ababa,Self-Employed,769.78,551,93,Agent,2
+C01641,55,50+,Amhara,Self-Employed,966.35,681,74,Mobile,2
+C01642,28,21-29,Oromia,Contract,546.71,633,4,Agent,0
+C01643,21,21-29,Sidama,Salaried,336.37,600,76,Branch,1
+C01644,21,21-29,Oromia,Salaried,766.63,668,68,Branch,3
+C01645,27,21-29,Addis Ababa,Self-Employed,1137.73,649,93,Mobile,0
+C01646,37,30-39,Oromia,Salaried,360.74,692,71,Branch,1
+C01647,31,30-39,Addis Ababa,Unemployed,298.55,709,91,Branch,1
+C01648,22,21-29,Addis Ababa,Self-Employed,1701.07,726,11,Mobile,0
+C01649,28,21-29,Addis Ababa,Salaried,306.27,661,63,Branch,4
+C01650,44,40-49,Addis Ababa,Contract,935.16,649,69,Mobile,2
+C01651,21,21-29,Addis Ababa,Salaried,1158.69,638,51,Agent,1
+C01652,40,40-49,Oromia,Salaried,789.3,601,38,Branch,0
+C01653,46,40-49,Amhara,Self-Employed,916.68,656,79,Agent,2
+C01654,55,50+,Amhara,Contract,620.21,670,29,Branch,1
+C01655,24,21-29,Addis Ababa,Self-Employed,1536.05,741,78,Branch,2
+C01656,21,21-29,Sidama,Salaried,953.1,510,73,Agent,2
+C01657,25,21-29,Amhara,Contract,1066.84,684,86,Agent,3
+C01658,63,50+,Oromia,Salaried,330.92,545,27,Branch,3
+C01659,33,30-39,Oromia,Salaried,932.32,640,89,Mobile,1
+C01660,39,30-39,Oromia,Unemployed,320.68,731,28,Mobile,1
+C01661,39,30-39,Addis Ababa,Contract,2567.28,681,96,Branch,0
+C01662,37,30-39,Oromia,Salaried,814.9,670,54,Agent,2
+C01663,58,50+,Amhara,Salaried,638.52,767,56,Mobile,1
+C01664,40,40-49,Oromia,Salaried,317.28,630,31,Agent,0
+C01665,25,21-29,Addis Ababa,Self-Employed,756.74,779,18,Branch,2
+C01666,55,50+,Addis Ababa,Salaried,486.06,593,79,Web,0
+C01667,21,21-29,Amhara,Salaried,1411.9,707,87,Web,1
+C01668,40,40-49,Addis Ababa,Contract,2571.15,575,84,Mobile,1
+C01669,34,30-39,Addis Ababa,Contract,450.01,727,58,Agent,0
+C01670,38,30-39,Addis Ababa,Self-Employed,648.71,587,2,Branch,3
+C01671,52,50+,Addis Ababa,Salaried,744.8,740,78,Mobile,1
+C01672,43,40-49,Oromia,Contract,809.02,569,6,Mobile,3
+C01673,32,30-39,Addis Ababa,Self-Employed,909.03,593,9,Mobile,4
+C01674,39,30-39,Dire Dawa,Self-Employed,1560.43,683,29,Mobile,1
+C01675,48,40-49,Oromia,Contract,1030.66,586,10,Web,0
+C01676,31,30-39,Oromia,Salaried,2546.86,665,64,Branch,1
+C01677,37,30-39,Addis Ababa,Salaried,927.78,688,62,Agent,1
+C01678,34,30-39,Sidama,Salaried,309.32,571,21,Mobile,1
+C01679,32,30-39,Amhara,Salaried,616.42,762,95,Mobile,1
+C01680,21,21-29,Dire Dawa,Contract,371.7,659,48,Mobile,0
+C01681,46,40-49,Oromia,Unemployed,250.81,597,29,Branch,2
+C01682,41,40-49,Dire Dawa,Salaried,580.68,608,20,Web,1
+C01683,44,40-49,Oromia,Contract,788.69,591,48,Mobile,0
+C01684,54,50+,Dire Dawa,Self-Employed,534.53,674,64,Branch,1
+C01685,21,21-29,Addis Ababa,Self-Employed,1480.84,584,75,Mobile,2
+C01686,30,30-39,Amhara,Unemployed,729.62,459,4,Mobile,1
+C01687,41,40-49,Oromia,Contract,545.08,734,7,Mobile,0
+C01688,34,30-39,Dire Dawa,Contract,528.41,616,88,Branch,0
+C01689,21,21-29,Addis Ababa,Salaried,1265.95,631,20,Branch,0
+C01690,26,21-29,Addis Ababa,Contract,1320.59,674,67,Mobile,0
+C01691,46,40-49,Addis Ababa,Salaried,1695.28,632,44,Agent,0
+C01692,43,40-49,Addis Ababa,Unemployed,275.46,624,32,Agent,0
+C01693,27,21-29,Addis Ababa,Contract,533.02,564,42,Web,0
+C01694,26,21-29,Addis Ababa,Unemployed,924.26,575,43,Web,2
+C01695,41,40-49,Amhara,Salaried,979.0,717,28,Branch,2
+C01696,39,30-39,Oromia,Salaried,779.52,617,63,Web,4
+C01697,50,50+,Oromia,Contract,1464.51,655,72,Web,2
+C01698,35,30-39,Addis Ababa,Unemployed,589.64,682,77,Mobile,2
+C01699,21,21-29,Sidama,Salaried,419.92,696,76,Mobile,3
+C01700,21,21-29,Oromia,Salaried,1385.75,603,96,Mobile,0
+C01701,43,40-49,Amhara,Salaried,763.47,742,50,Branch,2
+C01702,24,21-29,Addis Ababa,Self-Employed,215.67,559,46,Web,1
+C01703,38,30-39,Sidama,Salaried,1154.66,658,77,Branch,1
+C01704,35,30-39,Oromia,Unemployed,234.56,658,15,Mobile,2
+C01705,35,30-39,Sidama,Self-Employed,2449.96,728,11,Agent,2
+C01706,29,21-29,Addis Ababa,Salaried,207.7,670,89,Mobile,3
+C01707,62,50+,Addis Ababa,Salaried,1459.58,660,87,Branch,1
+C01708,24,21-29,Oromia,Contract,756.13,648,35,Branch,1
+C01709,32,30-39,Sidama,Salaried,359.56,802,6,Mobile,1
+C01710,45,40-49,Oromia,Self-Employed,432.65,593,12,Mobile,1
+C01711,46,40-49,Addis Ababa,Self-Employed,851.63,567,91,Web,2
+C01712,42,40-49,Amhara,Contract,468.0,775,74,Branch,0
+C01713,33,30-39,Amhara,Self-Employed,355.41,560,57,Web,2
+C01714,44,40-49,Sidama,Salaried,1252.97,525,49,Branch,0
+C01715,38,30-39,Sidama,Self-Employed,802.51,616,72,Mobile,1
+C01716,21,21-29,Addis Ababa,Self-Employed,2046.33,717,52,Web,1
+C01717,28,21-29,Addis Ababa,Salaried,878.75,583,59,Mobile,1
+C01718,34,30-39,Amhara,Self-Employed,1188.4,677,62,Branch,0
+C01719,52,50+,Addis Ababa,Salaried,489.27,711,96,Agent,0
+C01720,28,21-29,Dire Dawa,Self-Employed,912.65,785,83,Mobile,1
+C01721,30,30-39,Oromia,Self-Employed,908.2,566,84,Agent,0
+C01722,31,30-39,Amhara,Salaried,433.43,564,26,Mobile,2
+C01723,31,30-39,Oromia,Salaried,789.72,662,25,Agent,1
+C01724,39,30-39,Amhara,Salaried,1799.58,719,23,Branch,2
+C01725,29,21-29,Addis Ababa,Self-Employed,478.25,647,76,Web,0
+C01726,44,40-49,Amhara,Contract,2480.76,642,72,Agent,2
+C01727,32,30-39,Amhara,Salaried,940.84,721,38,Branch,0
+C01728,24,21-29,Addis Ababa,Salaried,460.54,633,92,Agent,1
+C01729,51,50+,Amhara,Self-Employed,593.86,616,29,Branch,2
+C01730,45,40-49,Oromia,Self-Employed,545.15,644,88,Branch,4
+C01731,36,30-39,Oromia,Self-Employed,471.51,550,67,Agent,2
+C01732,46,40-49,Addis Ababa,Salaried,438.29,540,54,Branch,0
+C01733,36,30-39,Amhara,Salaried,440.05,702,24,Web,2
+C01734,34,30-39,Addis Ababa,Contract,953.23,636,2,Branch,1
+C01735,47,40-49,Amhara,Self-Employed,878.95,679,26,Branch,1
+C01736,26,21-29,Sidama,Self-Employed,924.1,799,7,Mobile,2
+C01737,44,40-49,Addis Ababa,Self-Employed,1579.84,604,45,Agent,2
+C01738,40,40-49,Amhara,Contract,978.34,568,35,Agent,1
+C01739,34,30-39,Oromia,Salaried,1049.02,648,4,Web,1
+C01740,44,40-49,Addis Ababa,Self-Employed,729.95,691,96,Branch,3
+C01741,45,40-49,Oromia,Salaried,1025.37,770,17,Mobile,3
+C01742,43,40-49,Addis Ababa,Self-Employed,510.03,690,19,Agent,0
+C01743,56,50+,Dire Dawa,Salaried,951.62,795,32,Agent,1
+C01744,35,30-39,Amhara,Self-Employed,435.9,590,48,Branch,1
+C01745,41,40-49,Addis Ababa,Contract,180,602,74,Branch,0
+C01746,50,50+,Addis Ababa,Salaried,543.82,595,92,Mobile,3
+C01747,38,30-39,Sidama,Self-Employed,1544.4,582,53,Branch,0
+C01748,32,30-39,Sidama,Self-Employed,468.09,702,79,Branch,1
+C01749,44,40-49,Dire Dawa,Contract,2012.01,624,55,Agent,0
+C01750,26,21-29,Amhara,Salaried,1995.47,648,68,Branch,0
+C01751,30,30-39,Amhara,Salaried,520.15,648,40,Mobile,2
+C01752,36,30-39,Oromia,Self-Employed,2190.26,628,71,Web,0
+C01753,56,50+,Addis Ababa,Self-Employed,924.67,670,33,Mobile,2
+C01754,40,40-49,Addis Ababa,Salaried,1434.05,688,29,Branch,1
+C01755,30,30-39,Amhara,Self-Employed,842.09,689,27,Branch,2
+C01756,43,40-49,Oromia,Salaried,555.99,616,69,Agent,0
+C01757,43,40-49,Oromia,Self-Employed,1277.95,581,21,Mobile,2
+C01758,44,40-49,Addis Ababa,Contract,701.32,712,37,Web,1
+C01759,31,30-39,Addis Ababa,Salaried,2245.41,659,58,Agent,1
+C01760,32,30-39,Addis Ababa,Salaried,209.4,688,40,Mobile,1
+C01761,47,40-49,Addis Ababa,Salaried,1727.12,670,46,Branch,0
+C01762,36,30-39,Amhara,Salaried,1006.01,717,78,Branch,0
+C01763,37,30-39,Oromia,Salaried,1409.11,700,17,Mobile,1
+C01764,44,40-49,Oromia,Salaried,1466.29,651,30,Mobile,3
+C01765,51,50+,Addis Ababa,Self-Employed,1805.87,595,36,Branch,2
+C01766,53,50+,Addis Ababa,Self-Employed,905.71,585,12,Branch,4
+C01767,41,40-49,Addis Ababa,Salaried,725.27,588,82,Agent,1
+C01768,51,50+,Amhara,Salaried,1084.58,703,68,Branch,0
+C01769,48,40-49,Addis Ababa,Salaried,980.52,641,88,Agent,2
+C01770,32,30-39,Sidama,Self-Employed,968.58,712,88,Branch,0
+C01771,44,40-49,Addis Ababa,Contract,1880.23,723,74,Mobile,0
+C01772,21,21-29,Dire Dawa,Self-Employed,831.35,776,40,Agent,1
+C01773,48,40-49,Oromia,Self-Employed,1661.68,658,6,Branch,0
+C01774,30,30-39,Sidama,Self-Employed,768.35,732,20,Mobile,0
+C01775,41,40-49,Addis Ababa,Self-Employed,736.23,583,10,Mobile,3
+C01776,43,40-49,Amhara,Salaried,769.43,730,42,Mobile,2
+C01777,41,40-49,Oromia,Salaried,320.24,733,7,Mobile,1
+C01778,38,30-39,Amhara,Unemployed,318.88,541,90,Branch,2
+C01779,25,21-29,Amhara,Salaried,432.86,546,54,Agent,0
+C01780,30,30-39,Dire Dawa,Contract,895.11,747,92,Branch,1
+C01781,21,21-29,Addis Ababa,Unemployed,846.68,729,4,Branch,2
+C01782,35,30-39,Dire Dawa,Contract,1071.76,503,37,Web,0
+C01783,45,40-49,Addis Ababa,Salaried,1187.19,546,55,Web,3
+C01784,21,21-29,Oromia,Contract,1134.94,708,36,Agent,2
+C01785,36,30-39,Addis Ababa,Salaried,807.04,537,58,Mobile,4
+C01786,56,50+,Dire Dawa,Salaried,1253.97,629,49,Agent,1
+C01787,53,50+,Amhara,Contract,1025.34,618,52,Mobile,0
+C01788,21,21-29,Amhara,Unemployed,1272.52,598,85,Mobile,0
+C01789,52,50+,Amhara,Self-Employed,1836.8,630,61,Mobile,3
+C01790,27,21-29,Oromia,Self-Employed,804.77,714,4,Branch,1
+C01791,36,30-39,Oromia,Contract,1233.22,521,88,Mobile,0
+C01792,59,50+,Addis Ababa,Self-Employed,1280.8,653,55,Mobile,2
+C01793,31,30-39,Dire Dawa,Salaried,884.5,650,92,Web,0
+C01794,34,30-39,Dire Dawa,Contract,992.49,674,42,Mobile,1
+C01795,33,30-39,Addis Ababa,Salaried,1604.0,783,8,Branch,3
+C01796,38,30-39,Oromia,Salaried,484.83,649,52,Web,3
+C01797,44,40-49,Amhara,Salaried,2551.99,729,12,Agent,1
+C01798,32,30-39,Amhara,Salaried,1363.53,753,89,Mobile,0
+C01799,25,21-29,Amhara,Self-Employed,951.2,649,81,Web,0
+C01800,43,40-49,Amhara,Contract,681.01,500,11,Mobile,0
+C01801,51,50+,Addis Ababa,Salaried,2208.18,660,52,Branch,1
+C01802,48,40-49,Amhara,Contract,783.87,628,32,Branch,1
+C01803,46,40-49,Oromia,Contract,534.76,763,67,Agent,1
+C01804,33,30-39,Sidama,Salaried,533.38,527,26,Mobile,2
+C01805,40,40-49,Oromia,Self-Employed,1046.55,694,61,Mobile,2
+C01806,21,21-29,Addis Ababa,Self-Employed,1394.17,617,68,Mobile,3
+C01807,42,40-49,Addis Ababa,Contract,425.08,606,37,Branch,3
+C01808,41,40-49,Addis Ababa,Self-Employed,576.26,586,59,Branch,1
+C01809,46,40-49,Oromia,Contract,2897.79,820,42,Mobile,3
+C01810,34,30-39,Addis Ababa,Self-Employed,669.91,621,50,Web,0
+C01811,49,40-49,Amhara,Contract,623.06,635,62,Branch,0
+C01812,40,40-49,Oromia,Salaried,431.92,630,7,Agent,1
+C01813,40,40-49,Addis Ababa,Self-Employed,1306.77,599,77,Agent,3
+C01814,50,50+,Amhara,Unemployed,210.27,691,62,Branch,0
+C01815,45,40-49,Addis Ababa,Unemployed,496.5,670,50,Mobile,2
+C01816,58,50+,Amhara,Contract,1191.87,701,14,Mobile,0
+C01817,50,50+,Sidama,Contract,1182.75,733,72,Web,2
+C01818,21,21-29,Oromia,Unemployed,324.37,515,56,Agent,2
+C01819,51,50+,Dire Dawa,Salaried,585.5,640,88,Branch,4
+C01820,41,40-49,Sidama,Salaried,751.08,650,46,Mobile,4
+C01821,39,30-39,Dire Dawa,Contract,1782.08,637,76,Agent,0
+C01822,38,30-39,Dire Dawa,Contract,618.97,683,75,Branch,1
+C01823,37,30-39,Addis Ababa,Salaried,707.77,582,60,Branch,0
+C01824,41,40-49,Sidama,Contract,466.9,624,8,Web,2
+C01825,30,30-39,Oromia,Salaried,476.78,653,34,Agent,4
+C01826,34,30-39,Oromia,Salaried,989.79,609,89,Agent,1
+C01827,46,40-49,Oromia,Salaried,1219.0,654,73,Branch,2
+C01828,43,40-49,Oromia,Self-Employed,460.04,542,71,Web,1
+C01829,41,40-49,Amhara,Unemployed,981.89,663,36,Agent,2
+C01830,40,40-49,Addis Ababa,Salaried,593.62,645,53,Mobile,1
+C01831,52,50+,Oromia,Unemployed,925.96,639,21,Branch,0
+C01832,21,21-29,Addis Ababa,Salaried,1047.47,566,35,Mobile,3
+C01833,41,40-49,Sidama,Salaried,826.91,665,68,Web,0
+C01834,39,30-39,Addis Ababa,Salaried,1215.56,616,50,Web,0
+C01835,49,40-49,Oromia,Contract,1364.53,565,60,Branch,1
+C01836,55,50+,Amhara,Self-Employed,542.48,648,63,Mobile,1
+C01837,25,21-29,Amhara,Salaried,1538.34,599,12,Mobile,2
+C01838,48,40-49,Amhara,Salaried,918.5,598,57,Branch,0
+C01839,65,50+,Sidama,Salaried,540.36,649,32,Web,0
+C01840,49,40-49,Addis Ababa,Salaried,486.25,595,79,Agent,0
+C01841,39,30-39,Oromia,Salaried,279.58,653,76,Web,1
+C01842,38,30-39,Addis Ababa,Contract,496.88,659,16,Mobile,0
+C01843,26,21-29,Addis Ababa,Salaried,672.48,659,93,Branch,2
+C01844,52,50+,Addis Ababa,Contract,803.93,709,73,Mobile,1
+C01845,42,40-49,Addis Ababa,Self-Employed,855.91,580,18,Mobile,3
+C01846,37,30-39,Oromia,Salaried,1108.91,675,12,Agent,1
+C01847,24,21-29,Addis Ababa,Salaried,759.34,600,24,Branch,0
+C01848,31,30-39,Amhara,Salaried,1293.92,619,35,Mobile,3
+C01849,36,30-39,Oromia,Salaried,287.59,631,78,Mobile,1
+C01850,30,30-39,Sidama,Salaried,1199.89,681,12,Branch,1
+C01851,32,30-39,Addis Ababa,Salaried,597.68,657,63,Mobile,0
+C01852,25,21-29,Addis Ababa,Salaried,1360.94,560,4,Mobile,0
+C01853,32,30-39,Addis Ababa,Self-Employed,249.06,642,67,Agent,1
+C01854,46,40-49,Addis Ababa,Self-Employed,2053.89,553,42,Branch,2
+C01855,32,30-39,Addis Ababa,Salaried,932.74,631,8,Mobile,0
+C01856,21,21-29,Addis Ababa,Self-Employed,950.58,651,20,Branch,3
+C01857,38,30-39,Addis Ababa,Contract,538.0,602,92,Branch,0
+C01858,41,40-49,Addis Ababa,Salaried,868.97,711,93,Branch,1
+C01859,43,40-49,Oromia,Contract,1385.22,696,79,Branch,2
+C01860,29,21-29,Addis Ababa,Salaried,890.09,665,16,Branch,1
+C01861,42,40-49,Addis Ababa,Unemployed,1013.46,633,72,Agent,1
+C01862,41,40-49,Dire Dawa,Contract,667.38,617,49,Branch,1
+C01863,55,50+,Addis Ababa,Salaried,995.14,545,63,Branch,1
+C01864,33,30-39,Addis Ababa,Contract,542.05,820,21,Branch,3
+C01865,23,21-29,Oromia,Salaried,455.88,767,17,Branch,0
+C01866,52,50+,Oromia,Self-Employed,655.43,650,69,Branch,2
+C01867,46,40-49,Dire Dawa,Unemployed,607.5,567,39,Branch,2
+C01868,42,40-49,Addis Ababa,Salaried,1659.53,750,64,Agent,0
+C01869,39,30-39,Oromia,Self-Employed,1135.09,608,93,Mobile,1
+C01870,45,40-49,Dire Dawa,Self-Employed,954.8,772,82,Mobile,2
+C01871,30,30-39,Addis Ababa,Unemployed,376.75,458,77,Mobile,2
+C01872,21,21-29,Oromia,Salaried,356.48,501,90,Mobile,1
+C01873,21,21-29,Dire Dawa,Self-Employed,231.42,640,88,Web,1
+C01874,38,30-39,Oromia,Salaried,589.95,749,77,Branch,1
+C01875,28,21-29,Addis Ababa,Salaried,980.78,630,4,Web,2
+C01876,33,30-39,Addis Ababa,Salaried,438.11,539,77,Web,2
+C01877,22,21-29,Addis Ababa,Contract,284.76,762,59,Mobile,1
+C01878,53,50+,Oromia,Contract,908.94,654,34,Agent,0
+C01879,45,40-49,Amhara,Self-Employed,568.45,617,70,Web,0
+C01880,32,30-39,Oromia,Salaried,413.82,585,88,Mobile,2
+C01881,21,21-29,Addis Ababa,Salaried,665.4,703,76,Web,1
+C01882,39,30-39,Addis Ababa,Self-Employed,2097.16,650,94,Branch,3
+C01883,43,40-49,Oromia,Self-Employed,456.38,665,46,Mobile,1
+C01884,39,30-39,Dire Dawa,Salaried,1814.33,653,40,Mobile,0
+C01885,47,40-49,Addis Ababa,Salaried,2306.42,716,29,Mobile,0
+C01886,57,50+,Oromia,Contract,1932.86,608,95,Mobile,0
+C01887,22,21-29,Sidama,Contract,695.01,815,63,Branch,2
+C01888,26,21-29,Oromia,Salaried,827.29,639,38,Branch,1
+C01889,34,30-39,Sidama,Salaried,1136.67,609,35,Branch,2
+C01890,40,40-49,Addis Ababa,Salaried,1000.46,535,84,Mobile,0
+C01891,36,30-39,Oromia,Self-Employed,604.69,626,90,Mobile,2
+C01892,45,40-49,Oromia,Salaried,2623.01,817,82,Mobile,0
+C01893,39,30-39,Oromia,Salaried,458.97,664,75,Mobile,2
+C01894,40,40-49,Oromia,Salaried,1443.03,706,90,Branch,1
+C01895,28,21-29,Amhara,Salaried,512.37,729,78,Branch,1
+C01896,21,21-29,Addis Ababa,Salaried,1622.35,646,33,Mobile,1
+C01897,52,50+,Addis Ababa,Salaried,1947.78,616,48,Mobile,2
+C01898,42,40-49,Oromia,Salaried,2684.18,736,87,Mobile,0
+C01899,36,30-39,Addis Ababa,Self-Employed,983.9,699,40,Branch,1
+C01900,59,50+,Addis Ababa,Salaried,1236.7,592,36,Mobile,0
+C01901,32,30-39,Dire Dawa,Salaried,402.18,716,26,Mobile,0
+C01902,39,30-39,Oromia,Contract,1321.25,818,94,Mobile,2
+C01903,42,40-49,Amhara,Self-Employed,1402.14,618,70,Agent,0
+C01904,53,50+,Addis Ababa,Self-Employed,942.36,423,21,Web,4
+C01905,37,30-39,Oromia,Salaried,359.18,623,42,Mobile,1
+C01906,34,30-39,Addis Ababa,Self-Employed,1821.85,723,19,Mobile,1
+C01907,45,40-49,Dire Dawa,Salaried,2725.05,789,46,Branch,0
+C01908,21,21-29,Sidama,Self-Employed,1605.31,716,36,Web,0
+C01909,48,40-49,Oromia,Salaried,909.77,631,77,Web,0
+C01910,25,21-29,Addis Ababa,Contract,672.85,688,65,Branch,1
+C01911,23,21-29,Amhara,Salaried,583.88,579,66,Branch,1
+C01912,30,30-39,Amhara,Salaried,849.66,810,66,Web,1
+C01913,31,30-39,Amhara,Unemployed,111.01,543,9,Mobile,2
+C01914,21,21-29,Addis Ababa,Salaried,923.25,671,68,Mobile,1
+C01915,42,40-49,Addis Ababa,Salaried,567.79,694,47,Branch,0
+C01916,21,21-29,Addis Ababa,Salaried,637.65,745,70,Branch,2
+C01917,36,30-39,Oromia,Contract,1454.93,742,86,Web,3
+C01918,40,40-49,Addis Ababa,Self-Employed,931.42,676,83,Web,2
+C01919,50,50+,Amhara,Contract,1033.38,679,59,Web,4
+C01920,28,21-29,Dire Dawa,Self-Employed,861.48,627,31,Branch,0
+C01921,35,30-39,Sidama,Contract,824.15,604,33,Branch,1
+C01922,21,21-29,Addis Ababa,Contract,916.07,566,46,Web,1
+C01923,29,21-29,Addis Ababa,Self-Employed,981.23,819,95,Web,0
+C01924,27,21-29,Sidama,Self-Employed,712.94,753,53,Branch,4
+C01925,39,30-39,Addis Ababa,Salaried,1314.35,634,36,Branch,1
+C01926,40,40-49,Oromia,Salaried,984.36,727,19,Branch,2
+C01927,27,21-29,Addis Ababa,Salaried,1147.31,708,44,Mobile,0
+C01928,33,30-39,Amhara,Salaried,632.14,690,17,Web,0
+C01929,26,21-29,Addis Ababa,Salaried,538.51,636,15,Web,0
+C01930,21,21-29,Sidama,Contract,2027.65,699,38,Mobile,0
+C01931,43,40-49,Amhara,Contract,781.47,576,18,Agent,1
+C01932,49,40-49,Oromia,Self-Employed,1216.84,510,55,Mobile,3
+C01933,34,30-39,Oromia,Salaried,923.86,756,58,Mobile,1
+C01934,50,50+,Addis Ababa,Salaried,609.93,677,82,Branch,1
+C01935,21,21-29,Addis Ababa,Salaried,373.88,582,26,Agent,4
+C01936,57,50+,Addis Ababa,Salaried,1433.82,615,7,Mobile,1
+C01937,31,30-39,Amhara,Contract,180,623,60,Agent,0
+C01938,21,21-29,Addis Ababa,Self-Employed,476.27,744,28,Agent,2
+C01939,21,21-29,Amhara,Salaried,1374.34,535,79,Mobile,2
+C01940,31,30-39,Addis Ababa,Contract,1064.08,761,3,Web,1
+C01941,51,50+,Amhara,Self-Employed,597.06,729,54,Agent,2
+C01942,21,21-29,Addis Ababa,Contract,405.31,723,46,Branch,2
+C01943,31,30-39,Addis Ababa,Salaried,1155.66,664,90,Web,2
+C01944,39,30-39,Addis Ababa,Salaried,460.24,608,29,Mobile,2
+C01945,29,21-29,Dire Dawa,Contract,660.77,707,31,Agent,0
+C01946,36,30-39,Amhara,Self-Employed,1152.62,606,9,Web,1
+C01947,54,50+,Amhara,Salaried,558.83,688,30,Branch,1
+C01948,45,40-49,Addis Ababa,Contract,539.61,662,40,Branch,1
+C01949,39,30-39,Oromia,Salaried,503.47,682,59,Mobile,0
+C01950,29,21-29,Sidama,Self-Employed,2886.16,764,42,Branch,4
+C01951,32,30-39,Sidama,Self-Employed,412.92,639,54,Branch,3
+C01952,32,30-39,Dire Dawa,Self-Employed,541.06,600,84,Web,1
+C01953,32,30-39,Sidama,Self-Employed,687.93,703,85,Branch,2
+C01954,47,40-49,Oromia,Self-Employed,1508.58,640,9,Mobile,1
+C01955,43,40-49,Addis Ababa,Self-Employed,509.73,629,22,Branch,3
+C01956,25,21-29,Addis Ababa,Salaried,931.73,676,25,Mobile,0
+C01957,46,40-49,Sidama,Salaried,563.78,723,63,Branch,0
+C01958,46,40-49,Addis Ababa,Self-Employed,640.56,621,52,Branch,1
+C01959,39,30-39,Amhara,Salaried,679.68,591,64,Agent,0
+C01960,33,30-39,Addis Ababa,Self-Employed,1590.26,706,36,Agent,0
+C01961,38,30-39,Addis Ababa,Self-Employed,688.5,578,50,Mobile,3
+C01962,26,21-29,Addis Ababa,Contract,1151.5,626,40,Agent,1
+C01963,24,21-29,Dire Dawa,Contract,488.78,672,93,Agent,0
+C01964,46,40-49,Addis Ababa,Self-Employed,1709.46,689,51,Mobile,1
+C01965,49,40-49,Addis Ababa,Self-Employed,537.13,548,50,Web,1
+C01966,37,30-39,Amhara,Salaried,1071.44,663,85,Mobile,2
+C01967,39,30-39,Addis Ababa,Self-Employed,359.53,729,33,Branch,0
+C01968,32,30-39,Amhara,Contract,813.03,641,22,Branch,1
+C01969,21,21-29,Amhara,Contract,980.1,599,16,Branch,1
+C01970,31,30-39,Oromia,Unemployed,386.62,606,8,Web,4
+C01971,36,30-39,Oromia,Contract,980.62,659,93,Branch,0
+C01972,22,21-29,Sidama,Salaried,595.49,705,13,Mobile,2
+C01973,48,40-49,Addis Ababa,Salaried,819.76,766,7,Branch,1
+C01974,28,21-29,Addis Ababa,Self-Employed,1276.52,591,22,Web,3
+C01975,24,21-29,Amhara,Salaried,662.91,746,36,Branch,1
+C01976,37,30-39,Amhara,Salaried,1143.94,637,54,Mobile,1
+C01977,46,40-49,Dire Dawa,Salaried,1239.82,534,79,Web,1
+C01978,59,50+,Amhara,Contract,1123.3,718,6,Agent,1
+C01979,34,30-39,Dire Dawa,Salaried,856.91,702,50,Agent,1
+C01980,22,21-29,Amhara,Salaried,791.56,652,43,Mobile,1
+C01981,29,21-29,Addis Ababa,Self-Employed,849.17,644,2,Mobile,3
+C01982,29,21-29,Addis Ababa,Contract,830.76,597,3,Mobile,0
+C01983,23,21-29,Oromia,Self-Employed,834.44,658,52,Mobile,1
+C01984,64,50+,Addis Ababa,Contract,750.13,613,78,Branch,2
+C01985,39,30-39,Addis Ababa,Contract,1570.51,744,61,Branch,3
+C01986,43,40-49,Dire Dawa,Salaried,661.13,612,68,Web,1
+C01987,68,50+,Addis Ababa,Self-Employed,913.07,794,41,Web,2
+C01988,46,40-49,Sidama,Salaried,403.29,670,79,Branch,2
+C01989,30,30-39,Dire Dawa,Salaried,537.07,752,22,Agent,1
+C01990,21,21-29,Amhara,Self-Employed,1448.94,670,89,Branch,3
+C01991,33,30-39,Oromia,Unemployed,194.34,573,59,Mobile,1
+C01992,51,50+,Addis Ababa,Salaried,476.77,586,80,Web,1
+C01993,28,21-29,Addis Ababa,Contract,1036.19,697,55,Agent,2
+C01994,21,21-29,Addis Ababa,Contract,1103.13,769,87,Branch,1
+C01995,49,40-49,Sidama,Contract,460.78,601,31,Branch,4
+C01996,31,30-39,Oromia,Salaried,684.58,627,16,Mobile,0
+C01997,32,30-39,Dire Dawa,Unemployed,303.08,743,7,Mobile,1
+C01998,43,40-49,Dire Dawa,Salaried,1481.58,638,44,Mobile,1
+C01999,48,40-49,Addis Ababa,Salaried,2227.34,643,41,Mobile,2
+C02000,31,30-39,Amhara,Self-Employed,2363.93,681,14,Branch,2
+C02001,44,40-49,Oromia,Contract,579.62,695,9,Branch,1
+C02002,66,50+,Addis Ababa,Self-Employed,640.84,667,26,Mobile,2
+C02003,37,30-39,Addis Ababa,Salaried,582.12,820,42,Branch,2
+C02004,57,50+,Amhara,Contract,886.8,635,55,Web,0
+C02005,50,50+,Addis Ababa,Self-Employed,735.11,647,44,Branch,1
+C02006,26,21-29,Addis Ababa,Self-Employed,754.1,794,24,Mobile,5
+C02007,57,50+,Oromia,Self-Employed,394.35,611,55,Branch,0
+C02008,41,40-49,Oromia,Salaried,955.45,659,5,Branch,0
+C02009,57,50+,Addis Ababa,Self-Employed,671.03,505,22,Agent,1
+C02010,43,40-49,Oromia,Salaried,918.18,623,95,Mobile,1
+C02011,42,40-49,Addis Ababa,Self-Employed,358.67,632,10,Mobile,1
+C02012,30,30-39,Addis Ababa,Self-Employed,575.27,557,61,Mobile,0
+C02013,32,30-39,Amhara,Contract,1196.58,702,39,Web,0
+C02014,44,40-49,Oromia,Salaried,679.81,634,91,Branch,1
+C02015,32,30-39,Sidama,Salaried,586.78,575,42,Agent,0
+C02016,35,30-39,Dire Dawa,Self-Employed,1033.57,759,80,Mobile,1
+C02017,33,30-39,Sidama,Salaried,1139.34,778,24,Branch,0
+C02018,45,40-49,Oromia,Salaried,656.98,715,34,Branch,1
+C02019,30,30-39,Addis Ababa,Contract,708.39,685,81,Mobile,0
+C02020,47,40-49,Oromia,Contract,576.9,616,26,Branch,1
+C02021,41,40-49,Amhara,Salaried,732.27,571,60,Mobile,0
+C02022,31,30-39,Addis Ababa,Salaried,1777.51,731,82,Branch,0
+C02023,43,40-49,Amhara,Unemployed,415.9,532,53,Mobile,0
+C02024,47,40-49,Amhara,Salaried,930.3,550,36,Mobile,2
+C02025,36,30-39,Addis Ababa,Salaried,1093.21,780,50,Mobile,4
+C02026,30,30-39,Addis Ababa,Salaried,744.41,729,46,Branch,1
+C02027,55,50+,Addis Ababa,Salaried,991.57,724,5,Mobile,1
+C02028,31,30-39,Addis Ababa,Salaried,1307.19,583,90,Branch,3
+C02029,44,40-49,Oromia,Self-Employed,564.28,763,3,Mobile,0
+C02030,29,21-29,Dire Dawa,Salaried,356.55,724,93,Mobile,0
+C02031,26,21-29,Addis Ababa,Self-Employed,1222.94,585,24,Branch,3
+C02032,54,50+,Amhara,Salaried,2437.86,647,14,Mobile,1
+C02033,55,50+,Addis Ababa,Salaried,698.8,533,86,Branch,0
+C02034,53,50+,Addis Ababa,Self-Employed,459.85,801,63,Mobile,2
+C02035,26,21-29,Amhara,Contract,781.46,629,31,Branch,1
+C02036,36,30-39,Dire Dawa,Unemployed,322.48,609,50,Mobile,1
+C02037,21,21-29,Amhara,Self-Employed,1345.03,723,16,Mobile,4
+C02038,21,21-29,Addis Ababa,Self-Employed,1237.74,607,45,Web,2
+C02039,44,40-49,Addis Ababa,Unemployed,389.46,656,65,Mobile,1
+C02040,29,21-29,Oromia,Salaried,632.18,663,36,Web,1
+C02041,31,30-39,Addis Ababa,Salaried,568.46,641,16,Mobile,1
+C02042,42,40-49,Addis Ababa,Contract,1716.82,579,62,Branch,3
+C02043,42,40-49,Oromia,Self-Employed,1163.31,479,5,Agent,1
+C02044,21,21-29,Amhara,Salaried,1518.31,731,60,Mobile,1
+C02045,30,30-39,Dire Dawa,Self-Employed,1047.23,653,22,Mobile,0
+C02046,39,30-39,Amhara,Salaried,981.38,535,30,Branch,2
+C02047,28,21-29,Addis Ababa,Contract,1799.57,630,70,Agent,1
+C02048,21,21-29,Oromia,Salaried,692.61,630,42,Web,1
+C02049,34,30-39,Oromia,Self-Employed,1050.57,711,81,Branch,2
+C02050,49,40-49,Addis Ababa,Unemployed,268.09,705,69,Web,3
+C02051,45,40-49,Addis Ababa,Contract,645.91,619,34,Branch,1
+C02052,21,21-29,Oromia,Salaried,275.73,629,71,Mobile,0
+C02053,60,50+,Sidama,Salaried,881.74,615,61,Web,1
+C02054,27,21-29,Sidama,Unemployed,207.06,604,23,Agent,2
+C02055,30,30-39,Addis Ababa,Contract,1451.05,508,7,Branch,1
+C02056,26,21-29,Sidama,Contract,312.52,671,62,Agent,2
+C02057,32,30-39,Addis Ababa,Self-Employed,546.35,490,42,Branch,0
+C02058,39,30-39,Oromia,Self-Employed,666.39,657,6,Mobile,1
+C02059,44,40-49,Oromia,Self-Employed,614.45,599,40,Web,1
+C02060,39,30-39,Addis Ababa,Salaried,594.61,626,13,Agent,0
+C02061,36,30-39,Oromia,Contract,843.34,635,5,Branch,0
+C02062,22,21-29,Addis Ababa,Salaried,1133.37,693,72,Mobile,3
+C02063,61,50+,Addis Ababa,Self-Employed,2289.42,733,4,Mobile,0
+C02064,44,40-49,Oromia,Self-Employed,1228.87,647,60,Web,1
+C02065,41,40-49,Addis Ababa,Self-Employed,480.56,772,48,Branch,3
+C02066,22,21-29,Addis Ababa,Contract,1130.3,661,91,Mobile,1
+C02067,58,50+,Oromia,Salaried,1749.21,713,51,Mobile,1
+C02068,48,40-49,Addis Ababa,Salaried,730.67,651,35,Mobile,3
+C02069,47,40-49,Amhara,Unemployed,769.3,820,64,Branch,0
+C02070,29,21-29,Amhara,Salaried,937.19,570,42,Branch,1
+C02071,21,21-29,Addis Ababa,Self-Employed,328.95,764,93,Mobile,1
+C02072,25,21-29,Addis Ababa,Salaried,1252.97,731,81,Agent,0
+C02073,34,30-39,Addis Ababa,Contract,1376.97,649,26,Web,0
+C02074,37,30-39,Amhara,Salaried,307.56,653,42,Branch,0
+C02075,40,40-49,Oromia,Unemployed,304.96,651,92,Agent,0
+C02076,24,21-29,Oromia,Self-Employed,258.25,622,53,Mobile,1
+C02077,47,40-49,Addis Ababa,Self-Employed,778.46,635,71,Mobile,1
+C02078,21,21-29,Addis Ababa,Self-Employed,433.18,766,49,Branch,1
+C02079,41,40-49,Sidama,Self-Employed,749.6,758,8,Mobile,1
+C02080,49,40-49,Oromia,Salaried,1478.07,707,84,Mobile,0
+C02081,23,21-29,Oromia,Salaried,1280.85,634,28,Mobile,5
+C02082,35,30-39,Addis Ababa,Self-Employed,1093.89,643,75,Mobile,1
+C02083,37,30-39,Addis Ababa,Unemployed,134.21,611,18,Web,1
+C02084,44,40-49,Oromia,Unemployed,338.52,651,62,Mobile,1
+C02085,32,30-39,Addis Ababa,Contract,1705.38,640,28,Branch,0
+C02086,38,30-39,Amhara,Contract,341.25,718,57,Web,1
+C02087,23,21-29,Amhara,Self-Employed,280.09,615,27,Mobile,2
+C02088,24,21-29,Addis Ababa,Salaried,637.14,698,14,Mobile,2
+C02089,62,50+,Dire Dawa,Contract,534.6,546,17,Branch,0
+C02090,46,40-49,Addis Ababa,Self-Employed,716.57,610,78,Web,3
+C02091,38,30-39,Oromia,Salaried,430.65,674,81,Mobile,2
+C02092,35,30-39,Sidama,Contract,1329.86,650,24,Web,1
+C02093,47,40-49,Oromia,Self-Employed,1810.89,668,35,Branch,0
+C02094,44,40-49,Oromia,Salaried,889.38,569,33,Mobile,4
+C02095,21,21-29,Addis Ababa,Salaried,963.03,631,29,Web,1
+C02096,32,30-39,Amhara,Salaried,1552.87,595,80,Agent,2
+C02097,56,50+,Amhara,Self-Employed,425.39,494,22,Mobile,1
+C02098,47,40-49,Addis Ababa,Salaried,803.3,635,5,Mobile,1
+C02099,36,30-39,Amhara,Unemployed,728.61,587,51,Branch,1
+C02100,25,21-29,Addis Ababa,Self-Employed,318.96,572,62,Agent,0
+C02101,37,30-39,Addis Ababa,Contract,307.67,553,10,Agent,2
+C02102,29,21-29,Amhara,Salaried,2577.49,791,11,Agent,2
+C02103,34,30-39,Addis Ababa,Salaried,1774.72,602,84,Agent,0
+C02104,21,21-29,Addis Ababa,Contract,387.63,737,26,Branch,0
+C02105,50,50+,Oromia,Self-Employed,263.52,678,16,Branch,1
+C02106,33,30-39,Addis Ababa,Self-Employed,459.61,664,42,Mobile,1
+C02107,21,21-29,Addis Ababa,Self-Employed,1104.25,732,8,Mobile,1
+C02108,37,30-39,Addis Ababa,Self-Employed,582.1,747,55,Web,2
+C02109,64,50+,Addis Ababa,Salaried,1305.67,620,7,Agent,2
+C02110,28,21-29,Dire Dawa,Salaried,998.66,507,18,Mobile,2
+C02111,46,40-49,Oromia,Contract,556.26,688,86,Mobile,1
+C02112,51,50+,Sidama,Self-Employed,676.93,668,82,Web,2
+C02113,46,40-49,Oromia,Contract,2103.61,519,19,Branch,1
+C02114,44,40-49,Addis Ababa,Salaried,1690.37,711,40,Branch,1
+C02115,48,40-49,Amhara,Salaried,1538.61,708,24,Branch,1
+C02116,24,21-29,Dire Dawa,Contract,967.82,568,32,Branch,1
+C02117,38,30-39,Oromia,Salaried,1690.46,574,45,Branch,1
+C02118,47,40-49,Addis Ababa,Salaried,470.44,715,89,Mobile,1
+C02119,46,40-49,Sidama,Salaried,1517.74,568,45,Branch,1
+C02120,41,40-49,Addis Ababa,Salaried,356.11,579,15,Branch,1
+C02121,31,30-39,Amhara,Salaried,939.82,575,28,Web,1
+C02122,42,40-49,Amhara,Unemployed,308.11,679,95,Mobile,2
+C02123,42,40-49,Amhara,Self-Employed,1466.71,754,46,Mobile,0
+C02124,49,40-49,Oromia,Unemployed,287.69,531,64,Mobile,0
+C02125,25,21-29,Addis Ababa,Contract,876.55,590,38,Agent,0
+C02126,53,50+,Oromia,Salaried,586.61,752,64,Branch,1
+C02127,50,50+,Addis Ababa,Contract,690.84,641,75,Mobile,1
+C02128,34,30-39,Amhara,Salaried,499.63,581,41,Branch,2
+C02129,44,40-49,Addis Ababa,Self-Employed,368.8,581,87,Branch,1
+C02130,39,30-39,Oromia,Salaried,329.85,700,81,Branch,2
+C02131,21,21-29,Sidama,Salaried,1000.83,608,35,Branch,0
+C02132,42,40-49,Dire Dawa,Self-Employed,734.9,666,16,Mobile,2
+C02133,21,21-29,Sidama,Salaried,301.68,704,61,Mobile,1
+C02134,31,30-39,Sidama,Salaried,2792.04,593,69,Web,1
+C02135,21,21-29,Addis Ababa,Salaried,646.0,590,73,Branch,0
+C02136,39,30-39,Oromia,Contract,969.79,726,54,Branch,3
+C02137,25,21-29,Addis Ababa,Salaried,513.53,603,41,Mobile,2
+C02138,21,21-29,Addis Ababa,Self-Employed,382.99,704,44,Mobile,1
+C02139,34,30-39,Dire Dawa,Salaried,653.02,543,76,Agent,3
+C02140,30,30-39,Oromia,Salaried,1950.23,501,36,Mobile,3
+C02141,51,50+,Sidama,Salaried,598.28,729,14,Branch,1
+C02142,46,40-49,Amhara,Salaried,452.94,739,31,Branch,1
+C02143,50,50+,Oromia,Self-Employed,1145.94,725,70,Branch,0
+C02144,59,50+,Oromia,Salaried,540.92,683,8,Branch,1
+C02145,38,30-39,Amhara,Salaried,700.18,597,82,Agent,2
+C02146,26,21-29,Oromia,Salaried,545.92,655,2,Mobile,0
+C02147,33,30-39,Oromia,Salaried,728.37,776,19,Web,3
+C02148,21,21-29,Sidama,Unemployed,143.23,703,50,Mobile,0
+C02149,38,30-39,Addis Ababa,Salaried,423.25,611,84,Branch,0
+C02150,35,30-39,Oromia,Salaried,1031.98,669,49,Branch,0
+C02151,68,50+,Sidama,Unemployed,527.94,616,26,Agent,0
+C02152,56,50+,Addis Ababa,Contract,617.64,649,63,Web,1
+C02153,38,30-39,Amhara,Unemployed,792.36,766,64,Branch,1
+C02154,54,50+,Amhara,Salaried,563.73,779,88,Agent,2
+C02155,21,21-29,Oromia,Contract,1130.72,588,32,Agent,1
+C02156,51,50+,Sidama,Unemployed,869.87,557,28,Web,1
+C02157,52,50+,Addis Ababa,Salaried,467.24,775,93,Mobile,1
+C02158,34,30-39,Oromia,Self-Employed,755.77,585,48,Mobile,1
+C02159,33,30-39,Addis Ababa,Salaried,619.94,545,40,Mobile,3
+C02160,35,30-39,Amhara,Unemployed,514.35,686,43,Agent,2
+C02161,66,50+,Sidama,Unemployed,540.34,656,27,Branch,3
+C02162,23,21-29,Amhara,Unemployed,181.91,757,26,Branch,3
+C02163,36,30-39,Amhara,Salaried,679.63,617,84,Branch,1
+C02164,47,40-49,Amhara,Salaried,931.92,718,92,Branch,2
+C02165,25,21-29,Addis Ababa,Self-Employed,2304.6,559,34,Mobile,0
+C02166,21,21-29,Oromia,Self-Employed,824.6,668,20,Mobile,2
+C02167,43,40-49,Addis Ababa,Contract,528.96,705,73,Web,0
+C02168,27,21-29,Addis Ababa,Salaried,671.32,738,71,Agent,3
+C02169,38,30-39,Addis Ababa,Salaried,585.53,608,34,Mobile,1
+C02170,39,30-39,Sidama,Salaried,963.14,630,81,Branch,1
+C02171,46,40-49,Addis Ababa,Salaried,692.79,609,29,Web,0
+C02172,38,30-39,Dire Dawa,Salaried,1166.43,467,23,Agent,0
+C02173,33,30-39,Sidama,Contract,713.0,820,20,Mobile,0
+C02174,32,30-39,Oromia,Contract,279.47,682,57,Branch,1
+C02175,42,40-49,Addis Ababa,Self-Employed,1099.47,668,16,Mobile,0
+C02176,36,30-39,Oromia,Self-Employed,740.64,662,46,Mobile,0
+C02177,21,21-29,Addis Ababa,Salaried,989.8,615,25,Branch,1
+C02178,36,30-39,Addis Ababa,Salaried,449.51,598,18,Agent,0
+C02179,25,21-29,Oromia,Unemployed,189.51,663,17,Branch,3
+C02180,42,40-49,Oromia,Self-Employed,850.36,633,39,Mobile,2
+C02181,21,21-29,Oromia,Unemployed,492.46,569,40,Branch,3
+C02182,21,21-29,Amhara,Self-Employed,392.75,664,8,Branch,0
+C02183,26,21-29,Dire Dawa,Salaried,425.84,639,38,Branch,2
+C02184,52,50+,Oromia,Self-Employed,398.13,639,9,Agent,2
+C02185,24,21-29,Sidama,Contract,548.88,670,60,Mobile,0
+C02186,44,40-49,Addis Ababa,Salaried,737.8,605,54,Web,0
+C02187,48,40-49,Oromia,Contract,744.87,584,91,Agent,1
+C02188,36,30-39,Addis Ababa,Self-Employed,657.75,669,33,Branch,2
+C02189,32,30-39,Sidama,Contract,590.07,788,73,Mobile,0
+C02190,41,40-49,Addis Ababa,Self-Employed,370.45,606,62,Agent,4
+C02191,21,21-29,Amhara,Self-Employed,1234.77,596,49,Mobile,2
+C02192,27,21-29,Addis Ababa,Self-Employed,1468.1,652,18,Branch,1
+C02193,21,21-29,Sidama,Salaried,639.11,691,20,Branch,1
+C02194,38,30-39,Amhara,Self-Employed,607.03,589,85,Web,1
+C02195,26,21-29,Addis Ababa,Contract,1453.24,541,11,Web,1
+C02196,44,40-49,Dire Dawa,Contract,535.61,584,89,Branch,2
+C02197,32,30-39,Addis Ababa,Salaried,398.64,522,76,Mobile,2
+C02198,30,30-39,Sidama,Self-Employed,1050.46,664,34,Agent,3
+C02199,33,30-39,Amhara,Self-Employed,1546.26,556,9,Mobile,0
+C02200,53,50+,Oromia,Salaried,927.83,598,8,Mobile,1
+C02201,47,40-49,Dire Dawa,Salaried,552.52,578,20,Mobile,1
+C02202,46,40-49,Addis Ababa,Contract,825.17,622,47,Branch,0
+C02203,58,50+,Sidama,Salaried,505.17,648,31,Branch,0
+C02204,36,30-39,Oromia,Salaried,829.3,543,72,Agent,1
+C02205,40,40-49,Addis Ababa,Salaried,586.14,672,80,Agent,1
+C02206,42,40-49,Addis Ababa,Self-Employed,690.32,698,84,Agent,1
+C02207,36,30-39,Addis Ababa,Salaried,410.56,710,61,Branch,2
+C02208,58,50+,Oromia,Self-Employed,512.34,767,96,Agent,1
+C02209,28,21-29,Oromia,Self-Employed,868.0,616,14,Web,1
+C02210,54,50+,Addis Ababa,Salaried,3772.56,717,21,Web,0
+C02211,24,21-29,Dire Dawa,Salaried,851.13,600,46,Agent,1
+C02212,55,50+,Addis Ababa,Salaried,1484.55,531,40,Agent,2
+C02213,58,50+,Sidama,Contract,773.75,653,71,Mobile,0
+C02214,42,40-49,Oromia,Salaried,1124.51,635,89,Mobile,1
+C02215,27,21-29,Oromia,Salaried,473.21,550,3,Mobile,1
+C02216,38,30-39,Oromia,Salaried,565.89,761,69,Agent,0
+C02217,28,21-29,Addis Ababa,Salaried,574.22,664,68,Web,2
+C02218,38,30-39,Sidama,Self-Employed,1883.95,654,37,Branch,1
+C02219,25,21-29,Oromia,Salaried,538.04,669,32,Agent,1
+C02220,36,30-39,Oromia,Salaried,482.71,732,69,Branch,1
+C02221,41,40-49,Sidama,Contract,486.59,589,94,Branch,0
+C02222,47,40-49,Amhara,Salaried,804.28,655,85,Web,1
+C02223,47,40-49,Oromia,Salaried,1238.28,703,67,Mobile,2
+C02224,30,30-39,Amhara,Self-Employed,1258.23,678,78,Mobile,0
+C02225,36,30-39,Oromia,Salaried,597.84,613,28,Branch,0
+C02226,45,40-49,Oromia,Salaried,574.87,585,74,Agent,0
+C02227,34,30-39,Oromia,Self-Employed,629.27,625,22,Branch,2
+C02228,36,30-39,Sidama,Self-Employed,2347.74,753,27,Branch,4
+C02229,30,30-39,Sidama,Contract,792.76,562,35,Agent,0
+C02230,45,40-49,Oromia,Salaried,1700.71,578,10,Agent,2
+C02231,21,21-29,Oromia,Salaried,649.47,614,65,Mobile,1
+C02232,52,50+,Addis Ababa,Salaried,590.49,626,4,Web,1
+C02233,27,21-29,Addis Ababa,Self-Employed,713.07,638,71,Branch,1
+C02234,45,40-49,Oromia,Salaried,1814.11,568,20,Web,1
+C02235,40,40-49,Oromia,Salaried,1212.23,712,24,Branch,1
+C02236,32,30-39,Oromia,Salaried,1112.79,543,88,Branch,0
+C02237,31,30-39,Addis Ababa,Unemployed,775.75,615,9,Mobile,0
+C02238,28,21-29,Amhara,Contract,2066.3,703,67,Mobile,0
+C02239,63,50+,Addis Ababa,Contract,1598.87,612,37,Branch,1
+C02240,41,40-49,Oromia,Salaried,892.81,583,58,Mobile,0
+C02241,31,30-39,Dire Dawa,Self-Employed,702.59,588,30,Mobile,1
+C02242,32,30-39,Amhara,Salaried,812.96,589,56,Branch,2
+C02243,49,40-49,Amhara,Self-Employed,704.2,482,9,Branch,2
+C02244,47,40-49,Addis Ababa,Salaried,540.2,568,93,Web,2
+C02245,38,30-39,Oromia,Salaried,522.31,616,23,Agent,0
+C02246,49,40-49,Sidama,Salaried,947.96,620,31,Branch,1
+C02247,32,30-39,Amhara,Unemployed,259.36,669,10,Web,1
+C02248,43,40-49,Sidama,Contract,436.72,686,44,Mobile,0
+C02249,45,40-49,Amhara,Contract,882.12,665,96,Web,0
+C02250,42,40-49,Addis Ababa,Unemployed,227.46,683,79,Mobile,0
+C02251,34,30-39,Oromia,Salaried,456.08,669,80,Mobile,2
+C02252,39,30-39,Dire Dawa,Self-Employed,1253.93,719,31,Agent,2
+C02253,40,40-49,Dire Dawa,Self-Employed,730.27,775,64,Branch,3
+C02254,21,21-29,Sidama,Salaried,940.37,575,83,Mobile,1
+C02255,36,30-39,Amhara,Salaried,831.55,628,18,Mobile,0
+C02256,31,30-39,Addis Ababa,Contract,1274.94,568,34,Agent,0
+C02257,26,21-29,Addis Ababa,Unemployed,137.26,625,37,Branch,1
+C02258,35,30-39,Amhara,Self-Employed,1432.86,536,15,Mobile,0
+C02259,33,30-39,Sidama,Self-Employed,577.3,602,33,Mobile,3
+C02260,35,30-39,Addis Ababa,Self-Employed,1590.16,657,91,Agent,1
+C02261,39,30-39,Oromia,Self-Employed,861.86,582,60,Agent,0
+C02262,21,21-29,Addis Ababa,Self-Employed,472.29,657,7,Agent,1
+C02263,34,30-39,Addis Ababa,Salaried,724.88,491,23,Mobile,1
+C02264,34,30-39,Amhara,Salaried,1000.83,572,43,Mobile,2
+C02265,26,21-29,Oromia,Self-Employed,666.9,574,41,Mobile,1
+C02266,57,50+,Addis Ababa,Unemployed,383.78,678,44,Web,0
+C02267,39,30-39,Dire Dawa,Self-Employed,580.66,551,34,Web,2
+C02268,21,21-29,Addis Ababa,Salaried,1497.59,798,66,Web,1
+C02269,54,50+,Amhara,Unemployed,335.94,674,20,Branch,0
+C02270,38,30-39,Oromia,Salaried,977.54,597,70,Web,2
+C02271,56,50+,Amhara,Self-Employed,554.62,622,15,Mobile,2
+C02272,21,21-29,Addis Ababa,Salaried,901.62,615,83,Mobile,2
+C02273,32,30-39,Addis Ababa,Salaried,1153.92,701,56,Web,1
+C02274,39,30-39,Dire Dawa,Salaried,1610.28,667,52,Mobile,0
+C02275,43,40-49,Addis Ababa,Self-Employed,435.32,756,25,Branch,4
+C02276,42,40-49,Dire Dawa,Contract,1163.89,741,88,Web,1
+C02277,45,40-49,Sidama,Salaried,1137.14,816,8,Mobile,3
+C02278,44,40-49,Oromia,Salaried,4181.32,670,42,Mobile,5
+C02279,28,21-29,Addis Ababa,Salaried,798.15,639,31,Mobile,1
+C02280,39,30-39,Addis Ababa,Self-Employed,1821.86,638,20,Branch,1
+C02281,30,30-39,Oromia,Salaried,1076.3,770,6,Agent,2
+C02282,28,21-29,Addis Ababa,Contract,2025.21,726,71,Mobile,0
+C02283,50,50+,Addis Ababa,Contract,982.45,737,14,Agent,4
+C02284,29,21-29,Oromia,Salaried,720.49,653,11,Branch,0
+C02285,40,40-49,Addis Ababa,Salaried,498.29,703,83,Branch,1
+C02286,21,21-29,Addis Ababa,Unemployed,192.69,638,76,Web,1
+C02287,35,30-39,Dire Dawa,Salaried,2897.37,758,7,Mobile,0
+C02288,24,21-29,Amhara,Contract,1936.82,757,7,Branch,0
+C02289,35,30-39,Addis Ababa,Salaried,1602.96,652,92,Agent,0
+C02290,56,50+,Oromia,Salaried,384.05,664,72,Mobile,0
+C02291,50,50+,Addis Ababa,Self-Employed,296.78,567,94,Branch,2
+C02292,21,21-29,Oromia,Salaried,195.53,667,10,Mobile,0
+C02293,44,40-49,Oromia,Self-Employed,989.47,609,64,Mobile,0
+C02294,28,21-29,Amhara,Salaried,1767.27,688,85,Mobile,1
+C02295,21,21-29,Amhara,Contract,358.72,767,64,Agent,3
+C02296,21,21-29,Dire Dawa,Salaried,1217.29,657,59,Web,2
+C02297,42,40-49,Amhara,Self-Employed,509.56,614,48,Agent,0
+C02298,30,30-39,Sidama,Salaried,892.52,627,94,Agent,0
+C02299,33,30-39,Addis Ababa,Self-Employed,530.69,641,7,Branch,1
+C02300,35,30-39,Oromia,Self-Employed,733.98,603,54,Branch,1
+C02301,36,30-39,Sidama,Salaried,1529.32,692,35,Branch,1
+C02302,56,50+,Sidama,Self-Employed,289.37,541,94,Web,0
+C02303,39,30-39,Oromia,Salaried,279.93,533,31,Branch,1
+C02304,38,30-39,Addis Ababa,Unemployed,147.49,731,78,Mobile,0
+C02305,52,50+,Oromia,Salaried,663.19,714,71,Branch,1
+C02306,44,40-49,Addis Ababa,Salaried,1896.47,531,2,Branch,1
+C02307,42,40-49,Addis Ababa,Contract,2977.07,779,7,Branch,2
+C02308,21,21-29,Sidama,Salaried,1822.31,620,59,Branch,2
+C02309,45,40-49,Addis Ababa,Salaried,661.95,561,77,Agent,2
+C02310,46,40-49,Amhara,Unemployed,221.77,622,33,Agent,1
+C02311,21,21-29,Addis Ababa,Self-Employed,528.17,617,57,Web,2
+C02312,49,40-49,Addis Ababa,Salaried,1224.71,640,96,Web,1
+C02313,52,50+,Oromia,Self-Employed,595.19,609,72,Branch,1
+C02314,35,30-39,Addis Ababa,Self-Employed,954.65,598,42,Branch,1
+C02315,21,21-29,Oromia,Salaried,1703.07,640,23,Web,1
+C02316,41,40-49,Addis Ababa,Salaried,557.35,645,17,Branch,0
+C02317,49,40-49,Addis Ababa,Self-Employed,425.76,635,62,Mobile,1
+C02318,39,30-39,Oromia,Salaried,729.14,465,78,Mobile,1
+C02319,47,40-49,Sidama,Self-Employed,615.79,516,24,Mobile,0
+C02320,41,40-49,Amhara,Salaried,587.11,615,91,Branch,2
+C02321,37,30-39,Oromia,Salaried,702.2,656,81,Branch,0
+C02322,58,50+,Addis Ababa,Unemployed,567.24,640,51,Branch,0
+C02323,25,21-29,Oromia,Unemployed,699.35,728,4,Branch,1
+C02324,43,40-49,Addis Ababa,Self-Employed,758.91,703,43,Branch,0
+C02325,28,21-29,Amhara,Unemployed,220.18,679,56,Mobile,1
+C02326,32,30-39,Addis Ababa,Salaried,1113.87,667,12,Mobile,0
+C02327,49,40-49,Oromia,Salaried,1705.37,469,55,Mobile,0
+C02328,33,30-39,Amhara,Self-Employed,1415.79,633,82,Mobile,1
+C02329,38,30-39,Oromia,Salaried,434.18,575,16,Mobile,1
+C02330,21,21-29,Oromia,Unemployed,2458.3,763,43,Branch,0
+C02331,56,50+,Oromia,Contract,592.07,437,70,Agent,0
+C02332,56,50+,Addis Ababa,Contract,2876.72,684,67,Web,1
+C02333,35,30-39,Addis Ababa,Salaried,1068.11,580,77,Branch,3
+C02334,24,21-29,Amhara,Salaried,972.25,646,69,Mobile,1
+C02335,39,30-39,Oromia,Self-Employed,2712.92,632,10,Mobile,2
+C02336,37,30-39,Addis Ababa,Salaried,889.84,715,2,Branch,1
+C02337,53,50+,Amhara,Salaried,731.08,496,33,Branch,1
+C02338,21,21-29,Dire Dawa,Salaried,783.83,673,67,Mobile,1
+C02339,21,21-29,Sidama,Self-Employed,866.47,687,7,Mobile,1
+C02340,32,30-39,Addis Ababa,Salaried,520.54,686,42,Mobile,2
+C02341,34,30-39,Dire Dawa,Salaried,265.91,680,48,Web,2
+C02342,37,30-39,Amhara,Salaried,961.98,579,65,Branch,2
+C02343,41,40-49,Dire Dawa,Self-Employed,2060.35,652,89,Branch,0
+C02344,40,40-49,Oromia,Salaried,526.14,683,24,Mobile,3
+C02345,31,30-39,Oromia,Salaried,492.02,608,39,Branch,0
+C02346,21,21-29,Sidama,Contract,1752.75,730,48,Branch,1
+C02347,37,30-39,Oromia,Self-Employed,950.9,559,10,Web,1
+C02348,25,21-29,Amhara,Salaried,585.59,616,74,Mobile,0
+C02349,37,30-39,Addis Ababa,Self-Employed,387.6,675,62,Agent,0
+C02350,34,30-39,Amhara,Contract,350.76,635,60,Agent,2
+C02351,43,40-49,Addis Ababa,Salaried,725.8,591,61,Mobile,1
+C02352,21,21-29,Addis Ababa,Self-Employed,514.27,707,77,Mobile,0
+C02353,33,30-39,Dire Dawa,Salaried,595.14,620,27,Agent,0
+C02354,45,40-49,Oromia,Unemployed,274.86,565,12,Branch,1
+C02355,27,21-29,Oromia,Salaried,1139.34,696,80,Agent,3
+C02356,21,21-29,Addis Ababa,Unemployed,237.33,714,16,Mobile,1
+C02357,35,30-39,Addis Ababa,Salaried,721.79,548,94,Branch,0
+C02358,21,21-29,Oromia,Salaried,594.24,681,15,Agent,0
+C02359,36,30-39,Oromia,Self-Employed,767.48,657,22,Agent,1
+C02360,39,30-39,Oromia,Self-Employed,419.78,639,9,Agent,1
+C02361,31,30-39,Amhara,Salaried,541.77,644,12,Agent,1
+C02362,42,40-49,Addis Ababa,Contract,454.31,643,75,Mobile,3
+C02363,48,40-49,Addis Ababa,Salaried,2345.62,681,33,Branch,0
+C02364,23,21-29,Amhara,Self-Employed,763.9,755,94,Branch,1
+C02365,41,40-49,Sidama,Self-Employed,1348.09,614,85,Branch,2
+C02366,33,30-39,Addis Ababa,Self-Employed,1084.41,679,7,Branch,0
+C02367,21,21-29,Oromia,Contract,2048.78,712,15,Agent,0
+C02368,42,40-49,Amhara,Contract,1095.86,591,93,Mobile,1
+C02369,53,50+,Addis Ababa,Salaried,715.22,682,73,Agent,1
+C02370,39,30-39,Addis Ababa,Self-Employed,628.56,655,24,Agent,0
+C02371,34,30-39,Oromia,Contract,547.11,580,85,Mobile,1
+C02372,39,30-39,Addis Ababa,Self-Employed,2564.9,704,55,Mobile,0
+C02373,43,40-49,Addis Ababa,Contract,850.64,658,29,Agent,3
+C02374,46,40-49,Amhara,Contract,350.33,631,66,Branch,0
+C02375,30,30-39,Addis Ababa,Self-Employed,2436.28,711,8,Branch,1
+C02376,32,30-39,Addis Ababa,Unemployed,166.32,646,23,Mobile,1
+C02377,38,30-39,Amhara,Salaried,650.26,770,8,Branch,0
+C02378,39,30-39,Sidama,Self-Employed,662.51,612,10,Branch,0
+C02379,31,30-39,Oromia,Self-Employed,1556.53,627,45,Branch,0
+C02380,48,40-49,Amhara,Contract,1403.24,712,4,Mobile,2
+C02381,46,40-49,Oromia,Self-Employed,658.51,585,54,Web,3
+C02382,65,50+,Oromia,Unemployed,214.73,568,21,Mobile,1
+C02383,21,21-29,Oromia,Self-Employed,468.74,597,32,Agent,0
+C02384,48,40-49,Amhara,Unemployed,541.72,689,6,Mobile,2
+C02385,27,21-29,Oromia,Salaried,1409.36,699,42,Branch,1
+C02386,46,40-49,Addis Ababa,Salaried,429.13,612,25,Mobile,2
+C02387,32,30-39,Addis Ababa,Contract,608.01,613,73,Mobile,2
+C02388,29,21-29,Addis Ababa,Salaried,449.68,690,57,Agent,1
+C02389,41,40-49,Dire Dawa,Self-Employed,583.04,716,58,Branch,1
+C02390,36,30-39,Addis Ababa,Unemployed,190.83,693,94,Branch,2
+C02391,45,40-49,Oromia,Self-Employed,1076.31,643,22,Branch,1
+C02392,38,30-39,Dire Dawa,Salaried,880.66,597,12,Mobile,2
+C02393,55,50+,Addis Ababa,Salaried,1288.99,617,88,Mobile,0
+C02394,45,40-49,Addis Ababa,Self-Employed,900.4,682,80,Branch,0
+C02395,45,40-49,Addis Ababa,Contract,401.29,485,8,Agent,1
+C02396,33,30-39,Addis Ababa,Contract,1985.21,678,31,Web,2
+C02397,29,21-29,Addis Ababa,Unemployed,1096.55,655,46,Mobile,7
+C02398,39,30-39,Addis Ababa,Salaried,648.53,623,74,Branch,0
+C02399,54,50+,Amhara,Self-Employed,1123.5,774,32,Mobile,1
+C02400,39,30-39,Amhara,Unemployed,385.71,561,4,Agent,1
+C02401,27,21-29,Addis Ababa,Self-Employed,515.19,758,77,Mobile,0
+C02402,39,30-39,Addis Ababa,Self-Employed,861.73,548,77,Web,3
+C02403,53,50+,Oromia,Self-Employed,834.37,621,38,Mobile,0
+C02404,48,40-49,Addis Ababa,Salaried,830.23,628,85,Branch,2
+C02405,48,40-49,Oromia,Salaried,1390.71,674,48,Web,0
+C02406,43,40-49,Addis Ababa,Salaried,561.21,699,33,Branch,1
+C02407,39,30-39,Dire Dawa,Contract,787.2,576,65,Branch,0
+C02408,33,30-39,Sidama,Salaried,536.24,693,4,Mobile,3
+C02409,31,30-39,Amhara,Salaried,406.65,478,5,Mobile,0
+C02410,34,30-39,Sidama,Self-Employed,240.07,547,39,Web,0
+C02411,21,21-29,Addis Ababa,Self-Employed,491.42,669,21,Mobile,3
+C02412,46,40-49,Amhara,Salaried,397.84,797,50,Agent,2
+C02413,35,30-39,Addis Ababa,Self-Employed,535.31,683,23,Branch,2
+C02414,36,30-39,Oromia,Self-Employed,1603.95,750,9,Mobile,1
+C02415,22,21-29,Oromia,Self-Employed,1185.38,608,58,Agent,1
+C02416,35,30-39,Oromia,Salaried,366.18,673,72,Branch,1
+C02417,38,30-39,Oromia,Salaried,841.58,594,39,Agent,1
+C02418,33,30-39,Oromia,Contract,379.18,619,17,Web,1
+C02419,44,40-49,Addis Ababa,Salaried,511.02,732,95,Branch,0
+C02420,24,21-29,Amhara,Contract,714.02,729,91,Branch,1
+C02421,28,21-29,Addis Ababa,Salaried,180,735,80,Agent,1
+C02422,44,40-49,Addis Ababa,Salaried,1134.97,535,37,Agent,0
+C02423,43,40-49,Addis Ababa,Contract,644.27,521,12,Mobile,1
+C02424,41,40-49,Amhara,Contract,572.78,641,93,Branch,2
+C02425,43,40-49,Addis Ababa,Self-Employed,1055.29,659,31,Branch,1
+C02426,40,40-49,Amhara,Self-Employed,838.72,663,87,Agent,1
+C02427,29,21-29,Addis Ababa,Unemployed,330.12,598,78,Mobile,0
+C02428,31,30-39,Oromia,Contract,2166.69,600,88,Agent,1
+C02429,38,30-39,Oromia,Unemployed,212.89,614,93,Mobile,1
+C02430,30,30-39,Addis Ababa,Salaried,530.45,762,35,Mobile,1
+C02431,21,21-29,Amhara,Salaried,837.4,627,53,Agent,1
+C02432,44,40-49,Dire Dawa,Salaried,789.81,755,26,Web,0
+C02433,31,30-39,Oromia,Salaried,835.31,582,12,Mobile,0
+C02434,29,21-29,Oromia,Self-Employed,927.17,683,14,Web,1
+C02435,21,21-29,Sidama,Contract,180,717,53,Branch,0
+C02436,49,40-49,Addis Ababa,Salaried,1102.57,709,67,Mobile,1
+C02437,32,30-39,Addis Ababa,Contract,461.17,583,76,Agent,3
+C02438,30,30-39,Addis Ababa,Self-Employed,558.14,697,95,Mobile,5
+C02439,47,40-49,Oromia,Salaried,1455.85,717,61,Mobile,2
+C02440,35,30-39,Dire Dawa,Contract,768.82,487,87,Branch,2
+C02441,27,21-29,Addis Ababa,Salaried,941.88,777,78,Web,1
+C02442,52,50+,Oromia,Self-Employed,831.81,691,31,Mobile,3
+C02443,27,21-29,Oromia,Contract,295.02,521,8,Agent,0
+C02444,29,21-29,Addis Ababa,Self-Employed,492.63,748,93,Mobile,2
+C02445,29,21-29,Addis Ababa,Salaried,1333.56,691,65,Branch,0
+C02446,35,30-39,Addis Ababa,Self-Employed,1458.78,755,15,Agent,0
+C02447,59,50+,Oromia,Salaried,513.71,552,96,Branch,2
+C02448,45,40-49,Addis Ababa,Contract,280.67,654,95,Branch,1
+C02449,41,40-49,Oromia,Salaried,1929.81,700,12,Web,1
+C02450,22,21-29,Amhara,Self-Employed,1822.01,709,62,Mobile,2
+C02451,61,50+,Oromia,Salaried,1056.45,573,58,Mobile,0
+C02452,38,30-39,Oromia,Salaried,1561.52,616,13,Branch,2
+C02453,62,50+,Oromia,Salaried,1145.23,616,86,Web,0
+C02454,48,40-49,Addis Ababa,Contract,915.91,649,68,Branch,1
+C02455,36,30-39,Addis Ababa,Unemployed,216.83,658,4,Mobile,0
+C02456,34,30-39,Oromia,Salaried,1468.82,548,59,Branch,0
+C02457,30,30-39,Addis Ababa,Self-Employed,1212.36,663,28,Web,1
+C02458,34,30-39,Amhara,Salaried,810.41,576,45,Branch,1
+C02459,36,30-39,Oromia,Contract,650.3,641,68,Mobile,1
+C02460,40,40-49,Oromia,Self-Employed,614.2,769,75,Branch,1
+C02461,48,40-49,Addis Ababa,Salaried,484.34,689,33,Branch,3
+C02462,21,21-29,Addis Ababa,Salaried,1034.67,603,77,Branch,2
+C02463,44,40-49,Dire Dawa,Self-Employed,180,682,17,Agent,2
+C02464,44,40-49,Addis Ababa,Salaried,1350.25,820,80,Agent,0
+C02465,31,30-39,Sidama,Unemployed,237.77,572,90,Mobile,1
+C02466,27,21-29,Oromia,Self-Employed,604.49,596,24,Agent,4
+C02467,41,40-49,Amhara,Self-Employed,833.08,695,43,Web,0
+C02468,37,30-39,Addis Ababa,Salaried,626.12,725,19,Web,2
+C02469,43,40-49,Oromia,Contract,836.46,759,45,Web,3
+C02470,37,30-39,Addis Ababa,Salaried,331.4,581,73,Mobile,0
+C02471,24,21-29,Oromia,Self-Employed,424.31,662,60,Mobile,1
+C02472,51,50+,Amhara,Salaried,322.59,571,74,Agent,2
+C02473,29,21-29,Amhara,Self-Employed,1906.11,700,2,Branch,2
+C02474,21,21-29,Addis Ababa,Self-Employed,756.89,596,90,Branch,2
+C02475,39,30-39,Oromia,Salaried,553.41,565,88,Mobile,3
+C02476,21,21-29,Dire Dawa,Salaried,1705.22,641,52,Web,1
+C02477,49,40-49,Amhara,Self-Employed,513.43,682,57,Agent,1
+C02478,35,30-39,Addis Ababa,Self-Employed,608.57,809,94,Branch,0
+C02479,28,21-29,Amhara,Self-Employed,217.7,629,13,Agent,0
+C02480,35,30-39,Addis Ababa,Self-Employed,4985.05,678,14,Branch,1
+C02481,41,40-49,Oromia,Salaried,1032.01,603,62,Mobile,1
+C02482,54,50+,Amhara,Salaried,660.15,754,24,Mobile,1
+C02483,23,21-29,Addis Ababa,Contract,526.76,590,70,Agent,2
+C02484,43,40-49,Oromia,Self-Employed,1527.39,730,90,Branch,1
+C02485,39,30-39,Sidama,Self-Employed,911.49,678,72,Branch,2
+C02486,38,30-39,Oromia,Salaried,960.43,702,17,Web,1
+C02487,43,40-49,Amhara,Self-Employed,834.2,646,91,Agent,1
+C02488,38,30-39,Oromia,Salaried,472.62,639,73,Branch,1
+C02489,51,50+,Dire Dawa,Contract,1928.9,669,58,Mobile,2
+C02490,45,40-49,Addis Ababa,Salaried,960.2,723,53,Branch,1
+C02491,45,40-49,Addis Ababa,Self-Employed,371.51,673,82,Branch,0
+C02492,34,30-39,Oromia,Contract,368.05,635,30,Mobile,0
+C02493,45,40-49,Dire Dawa,Salaried,1398.47,573,32,Agent,0
+C02494,37,30-39,Addis Ababa,Salaried,581.66,684,18,Mobile,2
+C02495,36,30-39,Oromia,Salaried,215.7,642,8,Branch,0
+C02496,58,50+,Addis Ababa,Contract,428.82,696,68,Mobile,1
+C02497,42,40-49,Addis Ababa,Salaried,1076.11,820,81,Branch,0
+C02498,43,40-49,Oromia,Salaried,1555.66,583,4,Mobile,0
+C02499,52,50+,Oromia,Salaried,841.2,497,29,Mobile,0
+C02500,21,21-29,Oromia,Salaried,823.26,734,20,Mobile,0
+C02501,36,30-39,Amhara,Contract,648.16,606,12,Agent,3
+C02502,45,40-49,Addis Ababa,Salaried,1774.03,686,48,Web,1
+C02503,41,40-49,Addis Ababa,Salaried,865.27,634,90,Branch,0
+C02504,44,40-49,Oromia,Salaried,2100.15,685,78,Mobile,1
+C02505,33,30-39,Addis Ababa,Contract,460.22,618,39,Branch,3
+C02506,33,30-39,Amhara,Salaried,852.79,680,93,Agent,2
+C02507,36,30-39,Oromia,Salaried,1019.58,622,28,Branch,2
+C02508,30,30-39,Oromia,Unemployed,365.87,655,76,Agent,1
+C02509,21,21-29,Oromia,Salaried,579.0,616,27,Agent,2
+C02510,26,21-29,Amhara,Self-Employed,996.4,695,36,Agent,2
+C02511,37,30-39,Addis Ababa,Salaried,1054.7,616,93,Branch,1
+C02512,43,40-49,Oromia,Self-Employed,1042.38,605,80,Mobile,0
+C02513,36,30-39,Addis Ababa,Self-Employed,1087.57,764,63,Mobile,1
+C02514,29,21-29,Sidama,Contract,1542.88,608,49,Mobile,2
+C02515,34,30-39,Addis Ababa,Self-Employed,890.88,679,21,Agent,1
+C02516,22,21-29,Oromia,Salaried,298.29,641,36,Mobile,1
+C02517,33,30-39,Oromia,Salaried,482.32,590,69,Agent,2
+C02518,44,40-49,Amhara,Self-Employed,1562.39,738,86,Mobile,1
+C02519,50,50+,Addis Ababa,Salaried,1236.03,574,36,Mobile,2
+C02520,39,30-39,Oromia,Salaried,917.08,639,5,Branch,0
+C02521,47,40-49,Amhara,Unemployed,125.73,644,39,Branch,0
+C02522,54,50+,Sidama,Salaried,657.59,528,76,Branch,2
+C02523,32,30-39,Addis Ababa,Contract,710.46,630,15,Web,1
+C02524,31,30-39,Amhara,Contract,335.92,707,19,Mobile,0
+C02525,62,50+,Addis Ababa,Self-Employed,341.95,661,91,Agent,1
+C02526,22,21-29,Sidama,Salaried,815.0,683,53,Web,1
+C02527,21,21-29,Addis Ababa,Salaried,2399.46,687,63,Branch,1
+C02528,30,30-39,Amhara,Contract,401.77,589,25,Branch,1
+C02529,29,21-29,Addis Ababa,Salaried,826.3,598,93,Mobile,3
+C02530,39,30-39,Addis Ababa,Salaried,1322.28,676,89,Branch,2
+C02531,43,40-49,Addis Ababa,Salaried,241.93,564,53,Branch,1
+C02532,40,40-49,Oromia,Salaried,3093.71,573,5,Mobile,1
+C02533,45,40-49,Sidama,Unemployed,642.52,653,91,Web,1
+C02534,35,30-39,Oromia,Salaried,416.6,650,8,Branch,0
+C02535,21,21-29,Oromia,Salaried,969.13,773,15,Mobile,0
+C02536,40,40-49,Sidama,Self-Employed,1184.25,644,7,Branch,4
+C02537,38,30-39,Oromia,Self-Employed,748.04,712,28,Mobile,1
+C02538,68,50+,Addis Ababa,Contract,398.51,723,27,Branch,1
+C02539,41,40-49,Amhara,Salaried,1119.24,725,39,Branch,0
+C02540,46,40-49,Oromia,Contract,717.64,678,83,Agent,3
+C02541,34,30-39,Amhara,Contract,602.49,655,58,Mobile,0
+C02542,34,30-39,Addis Ababa,Self-Employed,1418.4,706,8,Agent,1
+C02543,24,21-29,Addis Ababa,Contract,497.14,594,39,Web,2
+C02544,26,21-29,Sidama,Salaried,683.97,596,52,Agent,2
+C02545,37,30-39,Addis Ababa,Salaried,959.93,683,47,Mobile,2
+C02546,42,40-49,Oromia,Unemployed,394.96,633,14,Mobile,0
+C02547,45,40-49,Dire Dawa,Self-Employed,648.09,542,94,Branch,4
+C02548,43,40-49,Addis Ababa,Salaried,750.84,682,49,Agent,0
+C02549,34,30-39,Addis Ababa,Salaried,679.3,615,80,Branch,0
+C02550,38,30-39,Addis Ababa,Contract,475.06,636,30,Web,0
+C02551,33,30-39,Addis Ababa,Salaried,1236.22,581,93,Mobile,1
+C02552,24,21-29,Addis Ababa,Salaried,587.89,690,28,Agent,0
+C02553,28,21-29,Addis Ababa,Contract,275.61,588,66,Agent,2
+C02554,26,21-29,Oromia,Contract,1278.69,742,79,Branch,1
+C02555,27,21-29,Addis Ababa,Contract,948.34,616,71,Mobile,0
+C02556,62,50+,Addis Ababa,Contract,865.24,735,84,Branch,1
+C02557,25,21-29,Oromia,Self-Employed,692.3,628,38,Branch,0
+C02558,49,40-49,Addis Ababa,Salaried,431.19,655,85,Branch,0
+C02559,23,21-29,Addis Ababa,Salaried,723.87,645,24,Web,0
+C02560,43,40-49,Oromia,Salaried,1208.83,697,65,Branch,0
+C02561,51,50+,Addis Ababa,Self-Employed,1624.08,557,37,Branch,3
+C02562,42,40-49,Oromia,Salaried,1442.47,674,87,Branch,1
+C02563,21,21-29,Addis Ababa,Contract,856.22,622,34,Branch,1
+C02564,41,40-49,Oromia,Salaried,1051.8,669,76,Web,3
+C02565,21,21-29,Oromia,Salaried,681.69,587,41,Mobile,0
+C02566,22,21-29,Addis Ababa,Salaried,1129.52,681,68,Branch,3
+C02567,49,40-49,Amhara,Salaried,814.84,528,72,Mobile,3
+C02568,42,40-49,Oromia,Self-Employed,534.64,628,36,Mobile,2
+C02569,40,40-49,Amhara,Salaried,663.39,535,52,Mobile,1
+C02570,56,50+,Amhara,Salaried,1942.93,664,20,Branch,0
+C02571,43,40-49,Oromia,Self-Employed,216.65,724,56,Mobile,2
+C02572,39,30-39,Dire Dawa,Salaried,965.95,654,27,Mobile,2
+C02573,53,50+,Addis Ababa,Salaried,1006.45,587,57,Branch,3
+C02574,44,40-49,Oromia,Self-Employed,3290.53,679,81,Mobile,1
+C02575,40,40-49,Amhara,Contract,353.42,680,82,Mobile,1
+C02576,30,30-39,Oromia,Salaried,726.63,555,89,Branch,2
+C02577,22,21-29,Amhara,Salaried,1395.36,698,84,Branch,2
+C02578,35,30-39,Addis Ababa,Salaried,696.54,680,6,Mobile,1
+C02579,26,21-29,Oromia,Salaried,657.82,692,36,Mobile,1
+C02580,21,21-29,Addis Ababa,Contract,750.88,673,53,Mobile,0
+C02581,35,30-39,Oromia,Contract,1490.24,663,57,Agent,0
+C02582,40,40-49,Addis Ababa,Self-Employed,2226.22,557,77,Branch,1
+C02583,42,40-49,Addis Ababa,Self-Employed,2054.43,652,94,Web,2
+C02584,21,21-29,Addis Ababa,Salaried,1291.59,703,13,Agent,0
+C02585,38,30-39,Oromia,Contract,1286.94,627,89,Branch,2
+C02586,42,40-49,Addis Ababa,Self-Employed,251.61,569,50,Web,0
+C02587,60,50+,Addis Ababa,Contract,343.19,654,59,Mobile,3
+C02588,33,30-39,Amhara,Self-Employed,1448.59,721,87,Branch,1
+C02589,45,40-49,Sidama,Salaried,541.01,626,15,Branch,0
+C02590,56,50+,Addis Ababa,Self-Employed,572.38,644,53,Branch,1
+C02591,48,40-49,Amhara,Salaried,543.73,652,83,Mobile,0
+C02592,29,21-29,Addis Ababa,Salaried,854.27,582,76,Branch,1
+C02593,34,30-39,Amhara,Contract,366.0,728,42,Agent,2
+C02594,45,40-49,Oromia,Self-Employed,940.9,523,6,Branch,2
+C02595,36,30-39,Amhara,Contract,873.65,606,14,Mobile,3
+C02596,51,50+,Oromia,Self-Employed,594.65,612,89,Web,0
+C02597,47,40-49,Sidama,Salaried,1176.91,784,56,Branch,1
+C02598,56,50+,Addis Ababa,Self-Employed,933.49,654,24,Agent,0
+C02599,39,30-39,Addis Ababa,Unemployed,720.33,586,15,Mobile,0
+C02600,59,50+,Sidama,Salaried,399.57,763,5,Branch,0

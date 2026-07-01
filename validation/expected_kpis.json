@@ -1,0 +1,7 @@
+{
+  "total_loans": 3600,
+  "default_rate": 0.0439,
+  "potential_churn_rate": 0.1256,
+  "net_profit_usd": 3708350.05,
+  "high_risk_default_rate": 0.1519
+}
